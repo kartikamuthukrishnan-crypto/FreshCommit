@@ -6,6 +6,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 export const ROOT_DIR = path.resolve(__dirname, '..', '..');
 export const INDEXING_QUEUE_PATH = path.join(ROOT_DIR, '.sync-indexing-queue.json');
+export const SNAPSHOT_CACHE_PATH = path.join(ROOT_DIR, '.sync-firestore-cache.json');
 
 const RETRYABLE_STATUS = new Set([408, 425, 429, 500, 502, 503, 504]);
 
@@ -120,6 +121,38 @@ export function clearIndexingQueue() {
   try {
     if (fs.existsSync(INDEXING_QUEUE_PATH)) {
       fs.unlinkSync(INDEXING_QUEUE_PATH);
+    }
+  } catch {
+    // ignore
+  }
+}
+
+export function readSnapshotCache() {
+  try {
+    if (!fs.existsSync(SNAPSHOT_CACHE_PATH)) return null;
+    const raw = JSON.parse(fs.readFileSync(SNAPSHOT_CACHE_PATH, 'utf8'));
+    if (Array.isArray(raw?.jobs)) {
+      return raw.jobs;
+    }
+    return null;
+  } catch {
+    return null;
+  }
+}
+
+export function writeSnapshotCache(jobs) {
+  if (!Array.isArray(jobs)) return;
+  const payload = {
+    updatedAt: new Date().toISOString(),
+    jobs,
+  };
+  fs.writeFileSync(SNAPSHOT_CACHE_PATH, JSON.stringify(payload), 'utf8');
+}
+
+export function clearSnapshotCache() {
+  try {
+    if (fs.existsSync(SNAPSHOT_CACHE_PATH)) {
+      fs.unlinkSync(SNAPSHOT_CACHE_PATH);
     }
   } catch {
     // ignore

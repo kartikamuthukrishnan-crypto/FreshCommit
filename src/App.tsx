@@ -42,6 +42,7 @@ import { getFocusKeywordForJob, stripSyntheticSpamBoilerplate } from './utils/te
 import { disableAnalyticsForAdmin, trackPageView } from './utils/analytics';
 import {
   subscribeToLiveJobs,
+  fetchJobsFromCloud,
   batchSaveJobsToCloud,
   testFirebaseConnection,
   subscribeToAdConfig,
@@ -173,20 +174,24 @@ export default function App() {
     return DEFAULT_ADSENSE_CONFIG;
   });
 
-  // 3. Hydrate static /data/jobs.json cache immediately + connect real-time Firestore synchronization
+  // 3. Hydrate static /data/jobs.json cache from Cloudflare CDN immediately (0 Firestore reads for public traffic)
   const cloudJobsLoadedRef = useRef(false);
   useEffect(() => {
     let mounted = true;
-    testFirebaseConnection();
 
-    // Async static jobs hydration (keeps initial JS bundle lightweight)
-    fetch('/data/jobs.json')
+    fetch('/data/jobs.json', { cache: 'no-cache' })
       .then((res) => (res.ok ? res.json() : null))
       .then((staticList) => {
         if (!mounted || !Array.isArray(staticList) || staticList.length === 0) return;
         const sanitizedStatic = staticList.filter((j) => j && j.id).map(sanitizeJobPosting);
+        sanitizedStatic.sort(compareJobsLatestFirst);
         if (!cloudJobsLoadedRef.current) {
-          setJobs((prev) => (prev.length === 0 ? sanitizedStatic : prev));
+          setJobs(sanitizedStatic);
+          try {
+            localStorage.setItem(STORAGE_KEY_JOBS, JSON.stringify(sanitizedStatic));
+          } catch {
+            // ignore storage quota errors
+          }
         }
 
         // Hydrate active /job/:id deep link immediately if selectedJob isn't resolved yet
@@ -202,69 +207,23 @@ export default function App() {
           }
         } catch {}
       })
-      .catch(() => {});
-
-    // Subscribe to live cloud jobs (Firestore is authoritative source of truth)
-    const unsubscribeJobs = subscribeToLiveJobs((cloudJobs) => {
-      if (cloudJobs && cloudJobs.length > 0) {
-        cloudJobsLoadedRef.current = true;
-        const expiredToSync: JobPosting[] = [];
-        const sanitizedCloudJobs = cloudJobs.map((rawJob) => {
-          const j = sanitizeJobPosting(rawJob);
-          const isPulse = isJobPulseExtractedJob(j);
-          const isEditorial = isJobUsingEditorialLeadParagraph(j);
-          const isMicrosoft = isJobUsingMicrosoftPattern(j);
-          if (
-            (isPulse || isEditorial || isMicrosoft) &&
-            (j.status !== 'EXPIRED' || !j.validThrough || j.validThrough >= '2026-01-01')
-          ) {
-            const updated = {
-              ...j,
-              status: 'EXPIRED' as const,
-              validThrough: '2025-01-01',
-              healthStatus: 'DEAD_LINK' as const
-            };
-            expiredToSync.push(updated);
-            return updated;
+      .catch(() => {
+        // Emergency fallback to one-time Firestore read ONLY if static CDN feed fails and local state is empty
+        if (!mounted || cloudJobsLoadedRef.current) return;
+        setJobs((prev) => {
+          if (prev.length === 0) {
+            fetchJobsFromCloud().then((cloudJobs) => {
+              if (!mounted || !cloudJobs || cloudJobs.length === 0) return;
+              const sanitized = cloudJobs.map(sanitizeJobPosting).sort(compareJobsLatestFirst);
+              setJobs(sanitized);
+            });
           }
-          return j;
+          return prev;
         });
-        if (expiredToSync.length > 0) {
-          batchSaveJobsToCloud(expiredToSync).catch((err) => console.warn('Could not sync expired jobs to cloud:', err));
-        }
-        setJobs(sanitizedCloudJobs);
-        try {
-          localStorage.setItem(STORAGE_KEY_JOBS, JSON.stringify(sanitizedCloudJobs));
-        } catch {
-          // ignore
-        }
-
-        try {
-          const urlParams = new URLSearchParams(window.location.search);
-          const targetJobId = urlParams.get('job') || urlParams.get('jobId');
-          if (targetJobId) {
-            const matchedCloudJob = sanitizedCloudJobs.find((j) => j.id.toLowerCase() === targetJobId.toLowerCase());
-            if (matchedCloudJob) {
-              setSelectedJob(matchedCloudJob);
-              document.title = `${sanitizeJobTitle(matchedCloudJob.title)} at ${matchedCloudJob.company} | FreshCommits`;
-            }
-          }
-        } catch {
-          // ignore
-        }
-      }
-    });
-
-    const unsubscribeAds = subscribeToAdConfig((cloudAdConfig) => {
-      if (cloudAdConfig) {
-        setAdConfig((prev) => ({ ...prev, ...cloudAdConfig }));
-      }
-    });
+      });
 
     return () => {
       mounted = false;
-      unsubscribeJobs();
-      unsubscribeAds();
     };
   }, []);
 
@@ -522,6 +481,60 @@ export default function App() {
       return DEFAULT_ADMIN_PASSCODE;
     }
   });
+
+  // Connect real-time Firestore listeners ONLY in Admin sessions so public visits & crawlers use 0 Firestore reads
+  useEffect(() => {
+    if (activeTab !== 'admin' && !isAdminAuthenticated) return;
+
+    testFirebaseConnection();
+
+    const unsubscribeJobs = subscribeToLiveJobs((cloudJobs) => {
+      if (cloudJobs && cloudJobs.length > 0) {
+        cloudJobsLoadedRef.current = true;
+        const expiredToSync: JobPosting[] = [];
+        const sanitizedCloudJobs = cloudJobs.map((rawJob) => {
+          const j = sanitizeJobPosting(rawJob);
+          const isPulse = isJobPulseExtractedJob(j);
+          const isEditorial = isJobUsingEditorialLeadParagraph(j);
+          const isMicrosoft = isJobUsingMicrosoftPattern(j);
+          if (
+            (isPulse || isEditorial || isMicrosoft) &&
+            (j.status !== 'EXPIRED' || !j.validThrough || j.validThrough >= '2026-01-01')
+          ) {
+            const updated = {
+              ...j,
+              status: 'EXPIRED' as const,
+              validThrough: '2025-01-01',
+              healthStatus: 'DEAD_LINK' as const
+            };
+            expiredToSync.push(updated);
+            return updated;
+          }
+          return j;
+        });
+        if (expiredToSync.length > 0) {
+          batchSaveJobsToCloud(expiredToSync).catch((err) => console.warn('Could not sync expired jobs to cloud:', err));
+        }
+        setJobs(sanitizedCloudJobs);
+        try {
+          localStorage.setItem(STORAGE_KEY_JOBS, JSON.stringify(sanitizedCloudJobs));
+        } catch {
+          // ignore
+        }
+      }
+    });
+
+    const unsubscribeAds = subscribeToAdConfig((cloudAdConfig) => {
+      if (cloudAdConfig) {
+        setAdConfig((prev) => ({ ...prev, ...cloudAdConfig }));
+      }
+    });
+
+    return () => {
+      unsubscribeJobs();
+      unsubscribeAds();
+    };
+  }, [activeTab, isAdminAuthenticated]);
 
   // Enforce analytics exclusion if admin is authenticated
   useEffect(() => {

@@ -3,6 +3,8 @@ import {
   fetchWithRetry,
   canonicalJobUrl,
   appendIndexingQueue,
+  readSnapshotCache,
+  writeSnapshotCache,
 } from './lib/retry-and-queue.mjs';
 
 const FIRESTORE_PROJECT = 'centered-module-9smzh';
@@ -101,7 +103,10 @@ async function loadAllFirestoreJobs() {
     },
     { timeoutMs: 20000, maxAttempts: 4, baseDelayMs: 2000, label: 'Firestore runQuery (verify-links)' }
   );
-  if (!res.ok) throw new Error(`Firestore runQuery failed: ${res.status}`);
+  if (!res.ok) {
+    const errText = await res.text().catch(() => '');
+    throw new Error(`Firestore runQuery failed: ${res.status} ${res.statusText} ${errText.slice(0, 300)}`);
+  }
   const rows = await res.json();
   const docs = [];
   for (const row of rows) {
@@ -271,9 +276,12 @@ async function main() {
   const todayIso = new Date().toISOString().split('T')[0];
   console.log(`[LinkVerify] Auditing active Firestore jobs (today=${todayIso}, DRY_RUN=${DRY_RUN})...`);
 
-  const allJobs = await loadAllFirestoreJobs();
+  const cachedJobs = readSnapshotCache();
+  const allJobs = cachedJobs ? cachedJobs : await loadAllFirestoreJobs();
   const activeJobs = allJobs.filter((j) => !j.status || j.status === 'ACTIVE');
-  console.log(`[LinkVerify] Loaded ${allJobs.length} total jobs (${activeJobs.length} currently ACTIVE).`);
+  console.log(
+    `[LinkVerify] Loaded ${allJobs.length} total jobs (${activeJobs.length} currently ACTIVE) from ${cachedJobs ? 'shared sync cache (0 Firestore reads)' : 'Firestore'}.`
+  );
 
   const deadJobs = [];
   await runPool(activeJobs, CONCURRENCY, async (job) => {
@@ -298,19 +306,27 @@ async function main() {
   let updatedCount = 0;
   const deletedUrls = [];
   const nowIso = new Date().toISOString();
+  const expiredMap = new Map();
   for (const { job } of deadJobs) {
+    const expiredJob = {
+      ...job,
+      status: 'EXPIRED',
+      healthStatus: 'DEAD_LINK',
+      lastHealthCheckedAt: nowIso,
+    };
     try {
-      await patchFirestoreJob({
-        ...job,
-        status: 'EXPIRED',
-        healthStatus: 'DEAD_LINK',
-        lastHealthCheckedAt: nowIso,
-      });
+      await patchFirestoreJob(expiredJob);
       updatedCount++;
       deletedUrls.push(canonicalJobUrl(job.id));
+      expiredMap.set(job.id, expiredJob);
     } catch (err) {
       console.error(`[LinkVerify] Failed to expire ${job.id}:`, err.message);
     }
+  }
+
+  if (cachedJobs && expiredMap.size > 0) {
+    const updatedCache = allJobs.map((j) => expiredMap.get(j.id) || j);
+    writeSnapshotCache(updatedCache);
   }
 
   if (deletedUrls.length > 0) {

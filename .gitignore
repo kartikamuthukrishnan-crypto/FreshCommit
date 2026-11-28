@@ -8,4 +8,5 @@ coverage/
 !.env.example
 bun.lock*
 .sync-indexing-queue.json
+.sync-firestore-cache.json
 

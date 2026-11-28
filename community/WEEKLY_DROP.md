@@ -1,46 +1,46 @@
-# Weekly Fresh-Job Drops & Data Insights (2026-11-27)
+# Weekly Fresh-Job Drops & Data Insights (2026-11-28)
 
-Ready-to-post community drops generated automatically from **320 verified active US 0–2 YoE roles** (dead links pruned before generation).
+Ready-to-post community drops generated automatically from **324 verified active US 0–2 YoE roles** (dead links pruned before generation).
 
 ---
 
 ## 1. Reddit Post (r/csMajors / r/cscareerquestions)
 
 **Suggested Title:**
-`[2026-11-27 Data] Analyzed 320 live US Entry-Level & 2027 Intern SWE openings across 131 direct ATS boards (74% disclose pay)`
+`[2026-11-28 Data] Analyzed 324 live US Entry-Level & 2027 Intern SWE openings across 130 direct ATS boards (73% disclose pay)`
 
 **Body (copy & paste):**
 
 ```markdown
-We audit direct employer ATS boards (Greenhouse, Ashby, Lever, SmartRecruiters) every 6 hours for strict 0–2 YoE US software roles and automatically prune 404/closed postings. Here is this week's snapshot (2026-11-27):
+We audit direct employer ATS boards (Greenhouse, Ashby, Lever, SmartRecruiters) every 6 hours for strict 0–2 YoE US software roles and automatically prune 404/closed postings. Here is this week's snapshot (2026-11-28):
 
-### Market Snapshot (2026-11-27)
-- **Active 0–2 YoE US roles:** 320 across 131 companies (40 posted in the last 7 days)
-- **Full-Time New Grad / Entry-Level:** 255 — median disclosed base midpoint: **$157,500/yr**
+### Market Snapshot (2026-11-28)
+- **Active 0–2 YoE US roles:** 324 across 130 companies (32 posted in the last 7 days)
+- **Full-Time New Grad / Entry-Level:** 259 — median disclosed base midpoint: **$157,500/yr**
 - **2027 Internships / Co-ops:** 65 — median disclosed pay: **$37/hr**
-- **Pay transparency:** 74% of live postings include verified salary bands
-- **Work mode split:** 67% On-site · 12% Hybrid · 22% Remote (US)
-- **Most active employers this week:** Anduril (37), Roblox (14), Zoox (12), Palantir (12), Twitch (11), Baseten (10), Stripe (10), ElevenLabs (10)
-- **Top requested stack:** Python (155), Go (98), C++ (71), Java (63), AWS (59), JavaScript (50)
+- **Pay transparency:** 73% of live postings include verified salary bands
+- **Work mode split:** 67% On-site · 11% Hybrid · 22% Remote (US)
+- **Most active employers this week:** Anduril (40), Roblox (15), Zoox (12), Palantir (12), Stripe (11), Twitch (11), Baseten (10), ElevenLabs (10)
+- **Top requested stack:** Python (160), Go (98), C++ (73), Java (63), AWS (61), JavaScript (53)
 
 ### 12 Freshest Verified Openings (Direct ATS Links)
 
 | Company | Role | Location | Disclosed Pay | Posted |
 | :--- | :--- | :--- | :--- | :--- |
+| Stripe | [Software Engineer](https://www.freshcommits.com/job/sync-greenhouse-stripe-8421452) | South San Francisco, CA | $193k–$286k/yr | 2026-11-27 |
 | Discord | [Data Engineer](https://www.freshcommits.com/job/sync-greenhouse-discord-8942144002) | San Francisco Bay Area | $160k–$200k/yr | 2026-11-26 |
 | Anduril | [Systems Engineer, Space Imaging](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5309791007) | Boulder, Colorado | $126k–$167k/yr | 2026-11-25 |
 | Robinhood | [Software Engineer, Web, Government Products](https://www.freshcommits.com/job/sync-greenhouse-robinhood-8355577) | Menlo Park, CA (+1) | $166k–$195k/yr | 2026-11-25 |
 | Coinbase | [Security Engineer Intern](https://www.freshcommits.com/job/sync-greenhouse-coinbase-8415869) | Hybrid - New York, NY | — | 2026-11-25 |
 | Reddit | [Software Engineer, Ads](https://www.freshcommits.com/job/sync-greenhouse-reddit-8415553) | San Francisco, CA | $165k–$230k/yr | 2026-11-25 |
 | Brex | [Embedded Implementation Consultant](https://www.freshcommits.com/job/sync-greenhouse-brex-8962370002) | Seattle, Washington | $119k–$182k/yr | 2026-11-25 |
+| Roblox | [Developer Engagement Team (Contract)](https://www.freshcommits.com/job/sync-greenhouse-roblox-8417328) | Remote, US | — | 2026-11-25 |
 | Twitch | [Data Scientist, Discovery & Recommendations](https://www.freshcommits.com/job/sync-greenhouse-twitch-8953490002) | San Francisco, CA | $157k–$213k/yr | 2026-11-25 |
 | Baseten | [Site Reliability / Cloud Platform Engineer (Agent Infra)](https://www.freshcommits.com/job/sync-ashby-baseten-cfc186d9-261a-46c6-87a9-fb001edf57e1) | San Francisco | $200k–$400k/yr | 2026-11-24 |
-| Stripe | [Analytics Engineer](https://www.freshcommits.com/job/sync-greenhouse-stripe-8415333) | York | — | 2026-11-24 |
 | Rubrik | [Software Engineer - Data Protection](https://www.freshcommits.com/job/sync-greenhouse-rubrik-8314058) | Palo Alto, CA | $131k–$197k/yr | 2026-11-24 |
 | Render | [Software Engineer, Platform Security (All Levels)](https://www.freshcommits.com/job/sync-ashby-render-566c3a20-bfc3-4ba0-a6f4-d378e05a5525) | Remote (Remote: United States) | $170k–$290k/yr | 2026-11-24 |
-| Dropbox | [Security Engineer, Offensive Security](https://www.freshcommits.com/job/sync-greenhouse-dropbox-8328568) | Remote - US: Select locations | $194k–$262k/yr | 2026-11-23 |
 
-Full searchable list (all 320 roles, updated every 6h with dead-link checks): https://www.freshcommits.com/jobs
+Full searchable list (all 324 roles, updated every 6h with dead-link checks): https://www.freshcommits.com/jobs
 
 Happy to pull salary or wave breakdowns for specific companies/roles if anyone wants them in the comments.
 ```
@@ -50,25 +50,25 @@ Happy to pull salary or wave breakdowns for specific companies/roles if anyone w
 ## 2. LinkedIn Post
 
 ```text
-Weekly US Entry-Level & 2027 SWE Hiring Pulse (2026-11-27)
+Weekly US Entry-Level & 2027 SWE Hiring Pulse (2026-11-28)
 
-We scanned 131 direct employer ATS boards today and filtered strictly for 0–2 YoE engineering roles (removing expired links and senior 3+ YoE clutter).
+We scanned 130 direct employer ATS boards today and filtered strictly for 0–2 YoE engineering roles (removing expired links and senior 3+ YoE clutter).
 
 Here is what the live numbers show right now:
-• 320 verified active roles (40 added in the last 7 days)
-• 255 Full-Time Entry-Level / New Grad roles (median disclosed base midpoint: $157,500/yr)
+• 324 verified active roles (32 added in the last 7 days)
+• 259 Full-Time Entry-Level / New Grad roles (median disclosed base midpoint: $157,500/yr)
 • 65 Summer/Spring 2027 Internships (median disclosed pay: $37/hr)
-• 74% publish verified compensation bands
-• Top hiring teams this week: Anduril, Roblox, Zoox, Palantir, Twitch
+• 73% publish verified compensation bands
+• Top hiring teams this week: Anduril, Roblox, Zoox, Palantir, Stripe
 
 5 fresh openings live right now:
+→ Stripe — Software Engineer (South San Francisco, CA, $193k–$286k/yr)
 → Discord — Data Engineer (San Francisco Bay Area, $160k–$200k/yr)
 → Anduril — Systems Engineer, Space Imaging (Boulder, Colorado, $126k–$167k/yr)
 → Robinhood — Software Engineer, Web, Government Products (Menlo Park, CA (+1), $166k–$195k/yr)
 → Coinbase — Security Engineer Intern (Hybrid - New York, NY)
-→ Reddit — Software Engineer, Ads (San Francisco, CA, $165k–$230k/yr)
 
-All 320 verified roles + direct ATS links: https://www.freshcommits.com/jobs
+All 324 verified roles + direct ATS links: https://www.freshcommits.com/jobs
 
 #SoftwareEngineering #NewGrad #EntryLevelJobs #CSInternships #TechHiring
 ```
@@ -78,18 +78,18 @@ All 320 verified roles + direct ATS links: https://www.freshcommits.com/jobs
 ## 3. X / Twitter Drop
 
 ```text
-US 0–2 YoE Tech Hiring Pulse (2026-11-27):
+US 0–2 YoE Tech Hiring Pulse (2026-11-28):
 
-• 320 verified live ATS roles (40 added this week)
-• 255 New Grad / Entry-Level (median disclosed: $157,500/yr)
+• 324 verified live ATS roles (32 added this week)
+• 259 New Grad / Entry-Level (median disclosed: $157,500/yr)
 • 65 2027 Internships
-• 74% disclose salary bands
+• 73% disclose salary bands
 
 Freshest drops:
+- Stripe: Software Engineer ($193k–$286k/yr)
 - Discord: Data Engineer ($160k–$200k/yr)
 - Anduril: Systems Engineer, Space Imaging ($126k–$167k/yr)
 - Robinhood: Software Engineer, Web, Government Products ($166k–$195k/yr)
-- Coinbase: Security Engineer Intern (Hybrid - New York, NY)
 
 Direct ATS links (zero ghost jobs): https://www.freshcommits.com/jobs
 ```

@@ -34,8 +34,8 @@ jobs:
         with:
           node-version: '24'
 
-      - name: Reset transient indexing delta queue
-        run: rm -f .sync-indexing-queue.json
+      - name: Reset transient indexing delta queue & sync cache
+        run: rm -f .sync-indexing-queue.json .sync-firestore-cache.json
 
       - name: Run 6-Hour ATS Job Sync & Lifecycle Check
         env:

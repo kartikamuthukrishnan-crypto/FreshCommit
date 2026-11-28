@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { fetchWithRetry } from './lib/retry-and-queue.mjs';
+import { fetchWithRetry, readSnapshotCache } from './lib/retry-and-queue.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -342,55 +342,71 @@ async function pullFirestoreJobs() {
   const initialJobsPath = path.join(rootDir, 'src', 'data', 'initialJobs.ts');
   fs.mkdirSync(publicDataDir, { recursive: true });
 
-  let res;
-  try {
-    res = await fetchWithRetry(
-      'https://firestore.googleapis.com/v1/projects/centered-module-9smzh/databases/ai-studio-juniordevhubentr-9fce9c23-e540-412e-ae3f-aca1eaf015f5/documents:runQuery',
-      {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          structuredQuery: {
-            from: [{ collectionId: 'jobs' }],
-          },
-        }),
-      },
-      { timeoutMs: 20000, maxAttempts: 4, baseDelayMs: 2000, label: 'Firestore runQuery (pull)' }
-    );
-  } catch (err) {
-    res = { ok: false, status: 0, statusText: err?.message || 'Network error' };
-  }
-
-  if (!res.ok) {
-    if (fs.existsSync(publicJobsJsonPath)) {
-      console.warn(`Firestore query returned ${res.status} ${res.statusText}. Retaining existing public/data/jobs.json and proceeding with build...`);
-      try {
-        const existingJobs = JSON.parse(fs.readFileSync(publicJobsJsonPath, 'utf8'));
-        if (Array.isArray(existingJobs)) {
-          generateSitemap(existingJobs);
-        }
-      } catch {}
-      return;
-    }
-    throw new Error(`Failed to query Firestore: ${res.status} ${res.statusText}`);
-  }
-
   const todayIso = new Date().toISOString().split('T')[0];
-  const queryResults = await res.json();
+  const cachedJobs = readSnapshotCache();
+  const rawJobs = [];
+
+  if (cachedJobs) {
+    console.log(`Loaded ${cachedJobs.length} jobs from shared sync cache (0 Firestore reads).`);
+    for (const item of cachedJobs) {
+      if (item && typeof item === 'object') {
+        rawJobs.push({ ...item });
+      }
+    }
+  } else {
+    let res;
+    try {
+      res = await fetchWithRetry(
+        'https://firestore.googleapis.com/v1/projects/centered-module-9smzh/databases/ai-studio-juniordevhubentr-9fce9c23-e540-412e-ae3f-aca1eaf015f5/documents:runQuery',
+        {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            structuredQuery: {
+              from: [{ collectionId: 'jobs' }],
+            },
+          }),
+        },
+        { timeoutMs: 20000, maxAttempts: 4, baseDelayMs: 2000, label: 'Firestore runQuery (pull)' }
+      );
+    } catch (err) {
+      res = { ok: false, status: 0, statusText: err?.message || 'Network error' };
+    }
+
+    if (!res.ok) {
+      const errText = typeof res.text === 'function' ? await res.text().catch(() => '') : '';
+      if (fs.existsSync(publicJobsJsonPath)) {
+        console.warn(`Firestore query returned ${res.status} ${res.statusText} ${errText.slice(0, 200)}. Retaining existing public/data/jobs.json and proceeding with build...`);
+        try {
+          const existingJobs = JSON.parse(fs.readFileSync(publicJobsJsonPath, 'utf8'));
+          if (Array.isArray(existingJobs)) {
+            generateSitemap(existingJobs);
+          }
+        } catch {}
+        return;
+      }
+      throw new Error(`Failed to query Firestore: ${res.status} ${res.statusText} ${errText.slice(0, 300)}`);
+    }
+
+    const queryResults = await res.json();
+    for (const item of queryResults) {
+      if (!item.document || !item.document.fields) continue;
+      const doc = item.document;
+      const fields = doc.fields;
+      const jobObj = {};
+      for (const f in fields) {
+        jobObj[f] = parseFirestoreVal(fields[f]);
+      }
+      const docId = doc.name.split('/').pop();
+      jobObj.id = jobObj.id || docId;
+      rawJobs.push(jobObj);
+    }
+  }
+
   const cloudJobs = [];
   let prunedExpiredCount = 0;
 
-  for (const item of queryResults) {
-    if (!item.document || !item.document.fields) continue;
-    const doc = item.document;
-    const fields = doc.fields;
-    const jobObj = {};
-    for (const f in fields) {
-      jobObj[f] = parseFirestoreVal(fields[f]);
-    }
-    const docId = doc.name.split('/').pop();
-    jobObj.id = jobObj.id || docId;
-
+  for (const jobObj of rawJobs) {
     sanitizeJobRecord(jobObj);
 
     if (isJobExpiredRecord(jobObj, todayIso)) {

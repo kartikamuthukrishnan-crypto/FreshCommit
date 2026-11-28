@@ -5,6 +5,7 @@ import {
   fetchWithRetry,
   canonicalJobUrl,
   appendIndexingQueue,
+  writeSnapshotCache,
 } from './lib/retry-and-queue.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -114,7 +115,8 @@ async function loadExistingFirestoreJobs() {
   );
 
   if (!res.ok) {
-    throw new Error(`Firestore runQuery failed: ${res.status} ${res.statusText}`);
+    const errText = await res.text().catch(() => '');
+    throw new Error(`Firestore runQuery failed: ${res.status} ${res.statusText} ${errText.slice(0, 300)}`);
   }
 
   const rows = await res.json();
@@ -1211,7 +1213,14 @@ async function main() {
     return;
   }
 
-  // 5. Commit live writes to Firestore
+  // 5. Commit live writes to Firestore and update local snapshot cache for downstream steps
+  const snapshotMap = new Map();
+  for (const doc of existingDocs) {
+    const cleanDoc = { ...doc };
+    delete cleanDoc._docId;
+    snapshotMap.set(cleanDoc.id, cleanDoc);
+  }
+
   let writtenNew = 0;
   const updatedUrls = [];
   for (const job of selectedNewJobs) {
@@ -1219,6 +1228,7 @@ async function main() {
       await writeFirestoreJob(job);
       writtenNew++;
       updatedUrls.push(canonicalJobUrl(job.id));
+      snapshotMap.set(job.id, job);
     } catch (err) {
       console.error(`[Sync] Failed to write new job ${job.id}:`, err.message);
     }
@@ -1231,10 +1241,15 @@ async function main() {
       await writeFirestoreJob(expJob);
       writtenExpired++;
       deletedUrls.push(canonicalJobUrl(expJob.id));
+      const cleanExp = { ...expJob };
+      delete cleanExp._docId;
+      snapshotMap.set(cleanExp.id, cleanExp);
     } catch (err) {
       console.error(`[Sync] Failed to mark expired job ${expJob.id}:`, err.message);
     }
   }
+
+  writeSnapshotCache(Array.from(snapshotMap.values()));
 
   if (updatedUrls.length > 0 || deletedUrls.length > 0) {
     appendIndexingQueue({ updatedUrls, deletedUrls });
