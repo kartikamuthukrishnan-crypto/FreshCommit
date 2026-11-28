@@ -1,13 +1,13 @@
 # Weekly Fresh-Job Drops & Data Insights (2026-11-28)
 
-Ready-to-post community drops generated automatically from **324 verified active US 0–2 YoE roles** (dead links pruned before generation).
+Ready-to-post community drops generated automatically from **329 verified active US 0–2 YoE roles** (dead links pruned before generation).
 
 ---
 
 ## 1. Reddit Post (r/csMajors / r/cscareerquestions)
 
 **Suggested Title:**
-`[2026-11-28 Data] Analyzed 324 live US Entry-Level & 2027 Intern SWE openings across 130 direct ATS boards (73% disclose pay)`
+`[2026-11-28 Data] Analyzed 329 live US Entry-Level & 2027 Intern SWE openings across 130 direct ATS boards (74% disclose pay)`
 
 **Body (copy & paste):**
 
@@ -15,13 +15,13 @@ Ready-to-post community drops generated automatically from **324 verified active
 We audit direct employer ATS boards (Greenhouse, Ashby, Lever, SmartRecruiters) every 6 hours for strict 0–2 YoE US software roles and automatically prune 404/closed postings. Here is this week's snapshot (2026-11-28):
 
 ### Market Snapshot (2026-11-28)
-- **Active 0–2 YoE US roles:** 324 across 130 companies (32 posted in the last 7 days)
-- **Full-Time New Grad / Entry-Level:** 259 — median disclosed base midpoint: **$157,500/yr**
+- **Active 0–2 YoE US roles:** 329 across 130 companies (34 posted in the last 7 days)
+- **Full-Time New Grad / Entry-Level:** 264 — median disclosed base midpoint: **$158,250/yr**
 - **2027 Internships / Co-ops:** 65 — median disclosed pay: **$37/hr**
-- **Pay transparency:** 73% of live postings include verified salary bands
-- **Work mode split:** 67% On-site · 11% Hybrid · 22% Remote (US)
-- **Most active employers this week:** Anduril (40), Roblox (15), Zoox (12), Palantir (12), Stripe (11), Twitch (11), Baseten (10), ElevenLabs (10)
-- **Top requested stack:** Python (160), Go (98), C++ (73), Java (63), AWS (61), JavaScript (53)
+- **Pay transparency:** 74% of live postings include verified salary bands
+- **Work mode split:** 68% On-site · 11% Hybrid · 21% Remote (US)
+- **Most active employers this week:** Anduril (43), Roblox (15), Stripe (13), Zoox (12), Palantir (12), Twitch (11), Baseten (10), ElevenLabs (10)
+- **Top requested stack:** Python (160), Go (98), C++ (73), Java (64), AWS (61), JavaScript (53)
 
 ### 12 Freshest Verified Openings (Direct ATS Links)
 
@@ -40,7 +40,7 @@ We audit direct employer ATS boards (Greenhouse, Ashby, Lever, SmartRecruiters) 
 | Rubrik | [Software Engineer - Data Protection](https://www.freshcommits.com/job/sync-greenhouse-rubrik-8314058) | Palo Alto, CA | $131k–$197k/yr | 2026-11-24 |
 | Render | [Software Engineer, Platform Security (All Levels)](https://www.freshcommits.com/job/sync-ashby-render-566c3a20-bfc3-4ba0-a6f4-d378e05a5525) | Remote (Remote: United States) | $170k–$290k/yr | 2026-11-24 |
 
-Full searchable list (all 324 roles, updated every 6h with dead-link checks): https://www.freshcommits.com/jobs
+Full searchable list (all 329 roles, updated every 6h with dead-link checks): https://www.freshcommits.com/jobs
 
 Happy to pull salary or wave breakdowns for specific companies/roles if anyone wants them in the comments.
 ```
@@ -55,11 +55,11 @@ Weekly US Entry-Level & 2027 SWE Hiring Pulse (2026-11-28)
 We scanned 130 direct employer ATS boards today and filtered strictly for 0–2 YoE engineering roles (removing expired links and senior 3+ YoE clutter).
 
 Here is what the live numbers show right now:
-• 324 verified active roles (32 added in the last 7 days)
-• 259 Full-Time Entry-Level / New Grad roles (median disclosed base midpoint: $157,500/yr)
+• 329 verified active roles (34 added in the last 7 days)
+• 264 Full-Time Entry-Level / New Grad roles (median disclosed base midpoint: $158,250/yr)
 • 65 Summer/Spring 2027 Internships (median disclosed pay: $37/hr)
-• 73% publish verified compensation bands
-• Top hiring teams this week: Anduril, Roblox, Zoox, Palantir, Stripe
+• 74% publish verified compensation bands
+• Top hiring teams this week: Anduril, Roblox, Stripe, Zoox, Palantir
 
 5 fresh openings live right now:
 → Stripe — Software Engineer (South San Francisco, CA, $193k–$286k/yr)
@@ -68,7 +68,7 @@ Here is what the live numbers show right now:
 → Robinhood — Software Engineer, Web, Government Products (Menlo Park, CA (+1), $166k–$195k/yr)
 → Coinbase — Security Engineer Intern (Hybrid - New York, NY)
 
-All 324 verified roles + direct ATS links: https://www.freshcommits.com/jobs
+All 329 verified roles + direct ATS links: https://www.freshcommits.com/jobs
 
 #SoftwareEngineering #NewGrad #EntryLevelJobs #CSInternships #TechHiring
 ```
@@ -80,10 +80,10 @@ All 324 verified roles + direct ATS links: https://www.freshcommits.com/jobs
 ```text
 US 0–2 YoE Tech Hiring Pulse (2026-11-28):
 
-• 324 verified live ATS roles (32 added this week)
-• 259 New Grad / Entry-Level (median disclosed: $157,500/yr)
+• 329 verified live ATS roles (34 added this week)
+• 264 New Grad / Entry-Level (median disclosed: $158,250/yr)
 • 65 2027 Internships
-• 73% disclose salary bands
+• 74% disclose salary bands
 
 Freshest drops:
 - Stripe: Software Engineer ($193k–$286k/yr)
