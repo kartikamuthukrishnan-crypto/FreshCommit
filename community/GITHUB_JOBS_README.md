@@ -10,12 +10,12 @@
 
 | Metric | Verified Value |
 | :--- | :--- |
-| **Active 0–2 YoE Openings** | **328** across **126** employers |
+| **Active 0–2 YoE Openings** | **330** across **126** employers |
 | **Added in Last 7 Days** | **30** fresh openings |
-| **Full-Time Entry / New Grad** | **263** roles (Median disclosed midpoint: **$161,300/yr**) |
-| **2027 Internships & Co-ops** | **65** roles (Median disclosed hourly: **$37/hr**) |
+| **Full-Time Entry / New Grad** | **264** roles (Median disclosed midpoint: **$161,300/yr**) |
+| **2027 Internships & Co-ops** | **66** roles (Median disclosed hourly: **$37/hr**) |
 | **Salary Transparency Rate** | **74%** include verified employer pay bands |
-| **Work Mode Split** | 222 On-site · 36 Hybrid · 70 Remote (US) |
+| **Work Mode Split** | 224 On-site · 36 Hybrid · 70 Remote (US) |
 
 ---
 
@@ -56,7 +56,7 @@
 
 ---
 
-## 2027 Software Engineering Internships & Co-ops (65)
+## 2027 Software Engineering Internships & Co-ops (66)
 
 | Company | Role & Details | Location | Disclosed Pay | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -114,6 +114,7 @@
 | **Twitch** | [Undergrad Software Engineering Intern (Grad Year: Spring 2028)](https://www.freshcommits.com/job/sync-greenhouse-twitch-8886748002) | San Francisco, CA | — | 2026-10-22 | [Direct ATS](https://job-boards.greenhouse.io/twitch/jobs/8886748002) |
 | **Palantir** | [Software Engineer, Internship - Query Engines](https://www.freshcommits.com/job/sync-lever-palantir-da774f81-c98c-4dcf-9b9c-949fd7d90a13) | York, NY | — | 2026-10-19 | [Direct ATS](https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13) |
 | **Waymo** | [2027 Summer Intern, PhD, Machine Learning - Simulation & Closed-Loop Training](https://www.freshcommits.com/job/sync-greenhouse-waymo-8283558) | Mountain View, California | — | 2026-10-19 | [Direct ATS](https://careers.withwaymo.com/jobs?gh_jid=8283558) |
+| **Anduril** | [2027 Field Test Engineer Intern](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5268689007) | Costa Mesa, California (+1) | — | 2026-10-19 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5268689007?gh_jid=5268689007) |
 | **Scale AI** | [Machine Learning Research Intern (Summer 2027)](https://www.freshcommits.com/job/sync-greenhouse-scaleai-4735665005) | York, NY (+1) | $120k–$150k/yr | 2026-10-19 | [Direct ATS](https://job-boards.greenhouse.io/scaleai/jobs/4735665005) |
 | **Duolingo** | [Data Scientist, Intern (PhD)](https://www.freshcommits.com/job/sync-greenhouse-duolingo-8888848002) | York, NY (+1) | — | 2026-10-15 | [Direct ATS](https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002) |
 | **Waymo** | [2027 Summer Intern, MS/PhD, Machine Learning, Planning/Prediction](https://www.freshcommits.com/job/sync-greenhouse-waymo-8279620) | Mountain View, CA, USA | — | 2026-10-13 | [Direct ATS](https://careers.withwaymo.com/jobs?gh_jid=8279620) |
@@ -128,7 +129,7 @@
 
 ---
 
-## Entry-Level & New Grad Full-Time Roles — 0–2 YoE (263)
+## Entry-Level & New Grad Full-Time Roles — 0–2 YoE (264)
 
 | Company | Role & Details | Location | Disclosed Pay | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
