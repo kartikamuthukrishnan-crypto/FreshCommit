@@ -6,16 +6,16 @@
 
 ---
 
-### Live Market Snapshot (2026-11-28)
+### Live Market Snapshot (2026-11-29)
 
 | Metric | Verified Value |
 | :--- | :--- |
-| **Active 0–2 YoE Openings** | **329** across **130** employers |
-| **Added in Last 7 Days** | **34** fresh openings |
-| **Full-Time Entry / New Grad** | **264** roles (Median disclosed midpoint: **$158,250/yr**) |
+| **Active 0–2 YoE Openings** | **328** across **126** employers |
+| **Added in Last 7 Days** | **30** fresh openings |
+| **Full-Time Entry / New Grad** | **263** roles (Median disclosed midpoint: **$161,300/yr**) |
 | **2027 Internships & Co-ops** | **65** roles (Median disclosed hourly: **$37/hr**) |
 | **Salary Transparency Rate** | **74%** include verified employer pay bands |
-| **Work Mode Split** | 223 On-site · 36 Hybrid · 70 Remote (US) |
+| **Work Mode Split** | 222 On-site · 36 Hybrid · 70 Remote (US) |
 
 ---
 
@@ -53,10 +53,6 @@
 | **Toast** | [Software Engineer II, Consumer](https://www.freshcommits.com/job/sync-greenhouse-toast-8164283) | Remote, US | $133k–$213k/yr | 2026-11-23 | [Direct ATS](https://careers.toasttab.com/jobs?gh_jid=8164283) |
 | **GitLab** | [Intermediate Security Engineer, Security Incident Response Team (SIRT)](https://www.freshcommits.com/job/sync-greenhouse-gitlab-8950027002) | Remote, United States | $115k–$165k/yr | 2026-11-23 | [Direct ATS](https://job-boards.greenhouse.io/gitlab/jobs/8950027002) |
 | **Roblox** | [Software Engineer, Data Tooling](https://www.freshcommits.com/job/sync-greenhouse-roblox-8395051) | San Mateo, CA | $153k–$197k/yr | 2026-11-23 | [Direct ATS](https://careers.roblox.com/jobs/8395051?gh_jid=8395051) |
-| **Anthropic** | [Research Engineer, Finetuning](https://www.freshcommits.com/job/sync-greenhouse-anthropic-5489567008) | San Francisco, CA \| New York City, … | — | 2026-11-21 | [Direct ATS](https://job-boards.greenhouse.io/anthropic/jobs/5489567008) |
-| **Affirm** | [Software Engineer I, Backend (Streaming Infra)](https://www.freshcommits.com/job/sync-greenhouse-affirm-8201469003) | Remote US | $130k–$180k/yr | 2026-11-21 | [Direct ATS](https://job-boards.greenhouse.io/affirm/jobs/8201469003) |
-| **ServiceNow** | [Assoc Software Engineer](https://www.freshcommits.com/job/sync-smartrecruiters-servicenow-744000162837679) | Santa Clara, CALIFORNIA | $121k–$136k/yr | 2026-11-21 | [Direct ATS](https://jobs.smartrecruiters.com/ServiceNow/744000162837679-assoc-software-engineer) |
-| **Anduril** | [Systems Engineer, EW](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5304457007) | Costa Mesa, California | $147k–$196k/yr | 2026-11-21 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5304457007?gh_jid=5304457007) |
 
 ---
 
@@ -132,7 +128,7 @@
 
 ---
 
-## Entry-Level & New Grad Full-Time Roles — 0–2 YoE (264)
+## Entry-Level & New Grad Full-Time Roles — 0–2 YoE (263)
 
 | Company | Role & Details | Location | Disclosed Pay | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
