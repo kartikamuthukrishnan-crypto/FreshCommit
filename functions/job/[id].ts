@@ -491,11 +491,17 @@ export const onRequest: any = async (context: any) => {
           )};</script>`
         );
 
-        // 3. Replace initial #root spinner shell with full semantic SSR job markup (hydrated seamlessly by React)
-        html = html.replace(
-          /<div\s+id=["']root["']>[\s\S]*?<\/div>\s*(?=<!--\s*Crawlable)/i,
-          `${ssrRootHtml}\n\n    `
-        );
+        // 3. Replace initial #root spinner shell (and strip homepage <noscript> fallback) with full semantic SSR job markup
+        const rootAndNoscriptRegex =
+          /<div\s+id=["']root["']>[\s\S]*?<\/div>\s*<!--\s*Crawlable[\s\S]*?<\/noscript>/i;
+        if (rootAndNoscriptRegex.test(html)) {
+          html = html.replace(rootAndNoscriptRegex, () => ssrRootHtml);
+        } else {
+          html = html.replace(
+            /<div\s+id=["']root["']>[\s\S]*?<\/div>\s*(?=<!--\s*Crawlable)/i,
+            () => `${ssrRootHtml}\n\n    `
+          );
+        }
 
         return new Response(html, {
           status: 200,
