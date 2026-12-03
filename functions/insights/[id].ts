@@ -8,6 +8,14 @@ import {
   renderSsrPage,
 } from '../../src/utils/ssrHelpers';
 
+interface ExportedArticleImage {
+  src: string;
+  alt: string;
+  caption?: string;
+  width?: number;
+  height?: number;
+}
+
 interface ExportedArticle {
   id: string;
   title: string;
@@ -17,10 +25,12 @@ interface ExportedArticle {
   readTime: string;
   publishedDate: string;
   lastUpdatedDate?: string;
+  heroImage?: ExportedArticleImage | null;
   highlights: string[];
   sections: Array<{
     heading: string;
     content: string[];
+    image?: ExportedArticleImage;
     codeBlock?: {
       language: string;
       code: string;
@@ -76,20 +86,36 @@ function renderParagraphs(paragraphs: string[]): string {
       const trimmed = p.trim();
       const lines = trimmed.split('\n').map((l) => l.trim()).filter(Boolean);
       const isBulletList = lines.length > 1 && lines.every((l) => /^[•\-*]\s+/.test(l));
+      const isNumberedList = lines.length > 1 && lines.every((l) => /^\d+\.\s+/.test(l));
       if (isBulletList) {
         return `<ul style="margin:0 0 16px 0;padding-left:22px;color:#334155;line-height:1.7;">${lines
           .map((l) => `<li style="margin-bottom:6px;">${escapeHtml(l.replace(/^[•\-*]\s+/, ''))}</li>`)
           .join('')}</ul>`;
+      }
+      if (isNumberedList) {
+        return `<ol style="margin:0 0 16px 0;padding-left:22px;color:#334155;line-height:1.7;">${lines
+          .map((l) => `<li style="margin-bottom:6px;">${escapeHtml(l.replace(/^\d+\.\s+/, ''))}</li>`)
+          .join('')}</ol>`;
       }
       return `<p style="margin:0 0 16px 0;color:#334155;line-height:1.75;font-size:16px;">${escapeHtml(trimmed).replace(/\n/g, '<br />')}</p>`;
     })
     .join('');
 }
 
+function renderFigure(image: ExportedArticleImage, eager = false): string {
+  const width = image.width || 1376;
+  const height = image.height || 768;
+  const captionHtml = image.caption
+    ? `<figcaption style="padding:10px 14px;font-size:13px;color:#475569;background:#f8fafc;border-top:1px solid #e2e8f0;line-height:1.5;">${escapeHtml(image.caption)}</figcaption>`
+    : '';
+  return `<figure style="margin:24px 0;border:1px solid #e2e8f0;border-radius:12px;overflow:hidden;background:#f8fafc;"><img src="${escapeHtml(image.src)}" alt="${escapeHtml(image.alt)}" width="${width}" height="${height}" loading="${eager ? 'eager' : 'lazy'}" decoding="async" referrerpolicy="no-referrer" style="width:100%;height:auto;display:block;" />${captionHtml}</figure>`;
+}
+
 function renderArticleSections(sections: ExportedArticle['sections']): string {
   return (sections || [])
     .map((sec) => {
       const paragraphsHtml = renderParagraphs(sec.content || []);
+      const imageHtml = sec.image ? renderFigure(sec.image, false) : '';
 
       let tableHtml = '';
       if (sec.table && Array.isArray(sec.table.headers) && Array.isArray(sec.table.rows)) {
@@ -132,7 +158,7 @@ function renderArticleSections(sections: ExportedArticle['sections']): string {
 
       return `<section style="margin-bottom:32px;">
   <h2 style="font-size:22px;font-weight:800;color:#0f172a;margin:0 0 12px 0;line-height:1.3;">${escapeHtml(sec.heading)}</h2>
-  ${paragraphsHtml}${tableHtml}${codeHtml}${calloutHtml}
+  ${paragraphsHtml}${imageHtml}${tableHtml}${codeHtml}${calloutHtml}
 </section>`;
     })
     .join('\n');
@@ -189,6 +215,7 @@ function buildArticleSsrBody(article: ExportedArticle, related: ExportedArticle[
       </p>
     </header>
 
+    ${article.heroImage ? renderFigure(article.heroImage, true) : ''}
     <p style="font-size:16px;color:#1e293b;line-height:1.75;margin:0 0 24px 0;">${escapeHtml(article.summary)}</p>
 
     ${highlightsHtml}
@@ -246,6 +273,17 @@ ${renderSiteFooter()}`;
   const datePublished = formatIsoDate(article.publishedDate, '2026-10-15T08:00:00Z');
   const dateModified = formatIsoDate(article.lastUpdatedDate || article.publishedDate, datePublished);
 
+  const heroImageUrl = article.heroImage ? `${SITE_ORIGIN}${article.heroImage.src}` : `${SITE_ORIGIN}/og-image.svg`;
+  const schemaImage = article.heroImage
+    ? {
+        '@type': 'ImageObject',
+        url: heroImageUrl,
+        width: article.heroImage.width || 1376,
+        height: article.heroImage.height || 768,
+        caption: article.heroImage.caption || article.heroImage.alt,
+      }
+    : heroImageUrl;
+
   const techArticleNode: Record<string, unknown> = {
     '@type': 'TechArticle',
     '@id': `${canonicalUrl}#article`,
@@ -257,7 +295,7 @@ ${renderSiteFooter()}`;
       '@type': 'WebPage',
       '@id': canonicalUrl,
     },
-    image: `${SITE_ORIGIN}/og-image.svg`,
+    image: schemaImage,
     datePublished,
     dateModified,
     inLanguage: 'en-US',
@@ -354,6 +392,11 @@ ${renderSiteFooter()}`;
     description: metaDesc,
     canonicalUrl,
     ogType: 'article',
+    ogImage: article.heroImage ? heroImageUrl : undefined,
+    ogImageWidth: article.heroImage?.width || 1376,
+    ogImageHeight: article.heroImage?.height || 768,
+    ogImageAlt: article.heroImage?.alt || article.title,
+    ogImageType: 'image/jpeg',
     schemaId: 'google-article-eeat-schema',
     schemaGraph: {
       '@context': 'https://schema.org',

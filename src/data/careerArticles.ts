@@ -1,6 +1,15 @@
+export interface ArticleImage {
+  src: string;
+  alt: string;
+  caption?: string;
+  width?: number;
+  height?: number;
+}
+
 export interface ArticleSection {
   heading: string;
   content: string[];
+  image?: ArticleImage;
   codeBlock?: {
     language: string;
     code: string;
@@ -31,6 +40,7 @@ export interface CareerArticle {
   title: string;
   subtitle: string;
   summary: string;
+  heroImage?: ArticleImage;
   highlights: string[];
   sections: ArticleSection[];
 }
@@ -51,8 +61,10 @@ import { BEST_TECH_STACKS_ENTRY_LEVEL_ARTICLE } from './articles/bestTechStacksE
 import { CONTRACT_TO_HIRE_TECH_STAFFING_ARTICLE } from './articles/contractToHireTechStaffingArticle';
 import { SOFTWARE_ENGINEERING_INTERNSHIP_2027_ARTICLE } from './articles/softwareEngineeringInternship2027Article';
 import { SOFTWARE_ENGINEER_EMPLOYMENT_GAP_ARTICLE } from './articles/softwareEngineerEmploymentGapArticle';
+import { GOOGLE_ENTRY_LEVEL_SWE_GUIDE_ARTICLE } from './articles/googleEntryLevelSweGuideArticle';
 
 export const CAREER_ARTICLES: CareerArticle[] = [
+  GOOGLE_ENTRY_LEVEL_SWE_GUIDE_ARTICLE,
   SOFTWARE_ENGINEER_EMPLOYMENT_GAP_ARTICLE,
   SOFTWARE_ENGINEERING_INTERNSHIP_2027_ARTICLE,
   CONTRACT_TO_HIRE_TECH_STAFFING_ARTICLE,

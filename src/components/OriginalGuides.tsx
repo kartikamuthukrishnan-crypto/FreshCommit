@@ -982,6 +982,20 @@ export const CareerInsightsView: React.FC<CareerInsightsViewProps> = ({
               onClick={() => handleSelectArticle(art.id)}
             >
               <div>
+                {art.heroImage && (
+                  <div className="mb-4 -mx-2 -mt-2 overflow-hidden rounded-xl border border-slate-200/80 bg-slate-100">
+                    <img
+                      src={art.heroImage.src}
+                      alt={art.heroImage.alt}
+                      width={art.heroImage.width || 1376}
+                      height={art.heroImage.height || 768}
+                      loading="lazy"
+                      decoding="async"
+                      referrerPolicy="no-referrer"
+                      className="w-full h-auto aspect-[16/9] object-cover group-hover:scale-[1.02] transition-transform duration-300 block"
+                    />
+                  </div>
+                )}
                 <div className="flex items-center justify-between text-xs mb-3">
                   <span className="font-bold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-100">
                     {art.tag}

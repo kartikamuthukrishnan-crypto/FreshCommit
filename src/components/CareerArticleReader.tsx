@@ -80,14 +80,30 @@ export const CareerArticleReader: React.FC<CareerArticleReaderProps> = ({
       document.head.appendChild(schemaScript);
     }
 
-    const isoPublished = '2026-09-01T08:00:00Z';
-    const isoModified = '2026-10-06T12:00:00Z';
+    const toIso = (d?: string, fallback = '2026-11-20T08:00:00Z') => {
+      if (!d) return fallback;
+      const parsed = Date.parse(`15 ${d}`);
+      return Number.isNaN(parsed) ? fallback : new Date(parsed).toISOString();
+    };
+    const isoPublished = toIso(article.publishedDate, '2026-11-20T08:00:00Z');
+    const isoModified = toIso(article.lastUpdatedDate || article.publishedDate, isoPublished);
+
+    const imageSchema = article.heroImage
+      ? {
+          '@type': 'ImageObject',
+          url: `https://www.freshcommits.com${article.heroImage.src}`,
+          width: article.heroImage.width || 1376,
+          height: article.heroImage.height || 768,
+          caption: article.heroImage.caption || article.heroImage.alt,
+        }
+      : 'https://www.freshcommits.com/og-image.svg';
 
     const techArticleObj = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       'headline': article.title,
       'description': article.summary,
+      'image': imageSchema,
       'mainEntityOfPage': {
         '@type': 'WebPage',
         '@id': `https://www.freshcommits.com/insights/${article.id}`
@@ -291,6 +307,27 @@ export const CareerArticleReader: React.FC<CareerArticleReaderProps> = ({
         </div>
       </header>
 
+      {/* Featured Editorial Hero Image (Google Discover & Image SEO >= 1200px wide) */}
+      {article.heroImage && (
+        <figure className="my-6 overflow-hidden rounded-2xl border border-slate-200 bg-slate-100 shadow-sm">
+          <img
+            src={article.heroImage.src}
+            alt={article.heroImage.alt}
+            width={article.heroImage.width || 1376}
+            height={article.heroImage.height || 768}
+            fetchPriority="high"
+            decoding="async"
+            referrerPolicy="no-referrer"
+            className="w-full h-auto aspect-[16/9] object-cover block"
+          />
+          {article.heroImage.caption && (
+            <figcaption className="px-4 py-2.5 text-[11px] sm:text-xs text-slate-600 bg-slate-50 border-t border-slate-200/80 leading-relaxed">
+              {article.heroImage.caption}
+            </figcaption>
+          )}
+        </figure>
+      )}
+
       {/* Editorial & Verification Standards Disclosure */}
       <div className="my-6 p-4 bg-slate-50/90 border border-slate-200/90 rounded-2xl flex items-start gap-3 shadow-2xs">
         <ShieldCheck className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" />
@@ -352,11 +389,56 @@ export const CareerArticleReader: React.FC<CareerArticleReaderProps> = ({
               </h2>
             )}
 
-            {section.content.map((paragraph, pIdx) => (
-              <p key={pIdx} className="text-xs sm:text-sm leading-relaxed text-slate-700">
-                {paragraph}
-              </p>
-            ))}
+            {section.content.map((paragraph, pIdx) => {
+              const lines = paragraph.split('\n').map((l) => l.trim()).filter(Boolean);
+              const isBulletList = lines.length > 1 && lines.every((l) => /^[•\-*]\s+/.test(l));
+              const isNumberedList = lines.length > 1 && lines.every((l) => /^\d+\.\s+/.test(l));
+
+              if (isBulletList) {
+                return (
+                  <ul key={pIdx} className="list-disc pl-5 space-y-1.5 text-xs sm:text-sm leading-relaxed text-slate-700">
+                    {lines.map((line, lIdx) => (
+                      <li key={lIdx}>{line.replace(/^[•\-*]\s+/, '')}</li>
+                    ))}
+                  </ul>
+                );
+              }
+              if (isNumberedList) {
+                return (
+                  <ol key={pIdx} className="list-decimal pl-5 space-y-1.5 text-xs sm:text-sm leading-relaxed text-slate-700">
+                    {lines.map((line, lIdx) => (
+                      <li key={lIdx}>{line.replace(/^\d+\.\s+/, '')}</li>
+                    ))}
+                  </ol>
+                );
+              }
+              return (
+                <p key={pIdx} className="text-xs sm:text-sm leading-relaxed text-slate-700">
+                  {paragraph}
+                </p>
+              );
+            })}
+
+            {/* Inline Editorial Illustration / Photograph if Present */}
+            {section.image && (
+              <figure className="my-5 overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 shadow-sm">
+                <img
+                  src={section.image.src}
+                  alt={section.image.alt}
+                  width={section.image.width || 1376}
+                  height={section.image.height || 768}
+                  loading="lazy"
+                  decoding="async"
+                  referrerPolicy="no-referrer"
+                  className="w-full h-auto aspect-[16/9] object-cover block"
+                />
+                {section.image.caption && (
+                  <figcaption className="px-4 py-2.5 text-[11px] sm:text-xs text-slate-600 bg-slate-50 border-t border-slate-200/80 leading-relaxed">
+                    {section.image.caption}
+                  </figcaption>
+                )}
+              </figure>
+            )}
 
             {/* Code Block if Present */}
             {section.codeBlock && (

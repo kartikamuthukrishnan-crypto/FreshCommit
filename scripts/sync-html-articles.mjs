@@ -57,6 +57,7 @@ async function syncArticles() {
         readTime: art.readTime,
         publishedDate: art.publishedDate,
         lastUpdatedDate: art.lastUpdatedDate || art.publishedDate || 'November 2026',
+        heroImage: art.heroImage || null,
         highlights: art.highlights || [],
         sections: art.sections || [],
         faqs,

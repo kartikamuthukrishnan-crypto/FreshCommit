@@ -129,6 +129,11 @@ export interface RenderSsrPageOptions {
   description: string;
   canonicalUrl: string;
   ogType?: 'website' | 'article';
+  ogImage?: string;
+  ogImageWidth?: number;
+  ogImageHeight?: number;
+  ogImageAlt?: string;
+  ogImageType?: string;
   robots?: string;
   schemaId?: string;
   schemaGraph: Record<string, unknown>;
@@ -144,6 +149,8 @@ function buildStandaloneFallbackHtml(options: RenderSsrPageOptions): string {
     description,
     canonicalUrl,
     ogType = 'website',
+    ogImage = `${SITE_ORIGIN}/og-image.svg`,
+    ogImageAlt = title,
     robots = 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
     schemaId = 'route-structured-data',
     schemaGraph,
@@ -165,11 +172,13 @@ function buildStandaloneFallbackHtml(options: RenderSsrPageOptions): string {
   <meta property="og:title" content="${escapeHtml(title)}" />
   <meta property="og:description" content="${escapeHtml(description)}" />
   <meta property="og:url" content="${escapeHtml(canonicalUrl)}" />
-  <meta property="og:image" content="${SITE_ORIGIN}/og-image.svg" />
+  <meta property="og:image" content="${escapeHtml(ogImage)}" />
+  <meta property="og:image:alt" content="${escapeHtml(ogImageAlt)}" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${escapeHtml(title)}" />
   <meta name="twitter:description" content="${escapeHtml(description)}" />
-  <meta name="twitter:image" content="${SITE_ORIGIN}/og-image.svg" />
+  <meta name="twitter:image" content="${escapeHtml(ogImage)}" />
+  <meta name="twitter:image:alt" content="${escapeHtml(ogImageAlt)}" />
   <script id="${escapeHtml(schemaId)}" type="application/ld+json">
 ${safeJsonForScript(schemaGraph)}
   </script>
@@ -188,6 +197,11 @@ export async function renderSsrPage(options: RenderSsrPageOptions): Promise<Resp
     description,
     canonicalUrl,
     ogType = 'website',
+    ogImage,
+    ogImageWidth,
+    ogImageHeight,
+    ogImageAlt,
+    ogImageType,
     robots,
     schemaId = 'route-structured-data',
     schemaGraph,
@@ -250,6 +264,43 @@ export async function renderSsrPage(options: RenderSsrPageOptions): Promise<Resp
             /<meta\s+name=["']twitter:description["'][^>]*>/i,
             () => `<meta name="twitter:description" content="${escapeHtml(description)}" />`
           );
+
+        if (ogImage) {
+          const safeAlt = escapeHtml(ogImageAlt || title);
+          html = html
+            .replace(
+              /<meta\s+property=["']og:image["'][^>]*>/i,
+              () => `<meta property="og:image" content="${escapeHtml(ogImage)}" />`
+            )
+            .replace(
+              /<meta\s+property=["']og:image:secure_url["'][^>]*>/i,
+              () => `<meta property="og:image:secure_url" content="${escapeHtml(ogImage)}" />`
+            )
+            .replace(
+              /<meta\s+property=["']og:image:type["'][^>]*>/i,
+              () => `<meta property="og:image:type" content="${escapeHtml(ogImageType || 'image/jpeg')}" />`
+            )
+            .replace(
+              /<meta\s+property=["']og:image:width["'][^>]*>/i,
+              () => `<meta property="og:image:width" content="${escapeHtml(ogImageWidth || 1376)}" />`
+            )
+            .replace(
+              /<meta\s+property=["']og:image:height["'][^>]*>/i,
+              () => `<meta property="og:image:height" content="${escapeHtml(ogImageHeight || 768)}" />`
+            )
+            .replace(
+              /<meta\s+property=["']og:image:alt["'][^>]*>/i,
+              () => `<meta property="og:image:alt" content="${safeAlt}" />`
+            )
+            .replace(
+              /<meta\s+name=["']twitter:image["'][^>]*>/i,
+              () => `<meta name="twitter:image" content="${escapeHtml(ogImage)}" />`
+            )
+            .replace(
+              /<meta\s+name=["']twitter:image:alt["'][^>]*>/i,
+              () => `<meta name="twitter:image:alt" content="${safeAlt}" />`
+            );
+        }
 
         if (robots) {
           html = html.replace(
