@@ -1,46 +1,46 @@
-# Weekly Fresh-Job Drops & Data Insights (2026-12-04)
+# Weekly Fresh-Job Drops & Data Insights (2026-12-05)
 
-Ready-to-post community drops generated automatically from **313 verified active US 0–2 YoE roles** (dead links pruned before generation).
+Ready-to-post community drops generated automatically from **310 verified active US 0–2 YoE roles** (dead links pruned before generation).
 
 ---
 
 ## 1. Reddit Post (r/csMajors / r/cscareerquestions)
 
 **Suggested Title:**
-`[2026-12-04 Data] Analyzed 313 live US Entry-Level & 2027 Intern SWE openings across 105 direct ATS boards (72% disclose pay)`
+`[2026-12-05 Data] Analyzed 310 live US Entry-Level & 2027 Intern SWE openings across 98 direct ATS boards (72% disclose pay)`
 
 **Body (copy & paste):**
 
 ```markdown
-We audit direct employer ATS boards (Greenhouse, Ashby, Lever, SmartRecruiters) every 6 hours for strict 0–2 YoE US software roles and automatically prune 404/closed postings. Here is this week's snapshot (2026-12-04):
+We audit direct employer ATS boards (Greenhouse, Ashby, Lever, SmartRecruiters) every 6 hours for strict 0–2 YoE US software roles and automatically prune 404/closed postings. Here is this week's snapshot (2026-12-05):
 
-### Market Snapshot (2026-12-04)
-- **Active 0–2 YoE US roles:** 313 across 105 companies (30 posted in the last 7 days)
+### Market Snapshot (2026-12-05)
+- **Active 0–2 YoE US roles:** 310 across 98 companies (33 posted in the last 7 days)
 - **Full-Time New Grad / Entry-Level:** 252 — median disclosed base midpoint: **$161,300/yr**
-- **2027 Internships / Co-ops:** 61 — median disclosed pay: **$38/hr**
+- **2027 Internships / Co-ops:** 58 — median disclosed pay: **$35/hr**
 - **Pay transparency:** 72% of live postings include verified salary bands
-- **Work mode split:** 66% On-site · 12% Hybrid · 21% Remote (US)
-- **Most active employers this week:** Anduril (56), Zoox (13), Roblox (13), Twitch (12), Palantir (12), Waymo (9), Stripe (9), DoorDash (9)
-- **Top requested stack:** Python (152), Go (96), C++ (64), AWS (60), Java (53), TypeScript (52)
+- **Work mode split:** 65% On-site · 13% Hybrid · 21% Remote (US)
+- **Most active employers this week:** Anduril (58), Zoox (13), Roblox (13), Twitch (12), Palantir (12), DoorDash (10), Baseten (10), Waymo (9)
+- **Top requested stack:** Python (154), Go (96), C++ (66), AWS (60), Java (51), TypeScript (50)
 
 ### 12 Freshest Verified Openings (Direct ATS Links)
 
 | Company | Role | Location | Disclosed Pay | Posted |
 | :--- | :--- | :--- | :--- | :--- |
+| DoorDash | [Software Engineer, Compute](https://www.freshcommits.com/job/sync-greenhouse-doordashusa-8448683) | San Francisco, CA (+1) | $131k–$192k/yr | 2026-12-05 |
+| Anduril | [Fluids Systems Engineer, Space Emerging Talent](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5317205007) | Costa Mesa, California | $101k–$135k/yr | 2026-12-05 |
+| Baseten | [Systems Engineer, Fleet Infrastructure](https://www.freshcommits.com/job/sync-ashby-baseten-3911c239-deab-42e3-b435-eb983ffa11b4) | San Francisco | $200k–$300k/yr | 2026-12-04 |
 | Toast | [Software Engineer, Toast Delivery Services](https://www.freshcommits.com/job/sync-greenhouse-toast-8167216) | Remote, US | $133k–$213k/yr | 2026-12-04 |
 | Affirm | [Software Engineer I, Backend](https://www.freshcommits.com/job/sync-greenhouse-affirm-8222697003) | Remote US | — | 2026-12-04 |
 | Twitch | [Software Engineer I, Ads](https://www.freshcommits.com/job/sync-greenhouse-twitch-8971865002) | San Francisco, CA | $127k–$185k/yr | 2026-12-04 |
-| Anduril | [Product Data Engineer](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5311919007) | Quincy, Massachusetts | $117k–$154k/yr | 2026-12-04 |
 | Coinbase | [Software Engineer](https://www.freshcommits.com/job/sync-greenhouse-coinbase-8431792) | Remote - USA | — | 2026-12-03 |
 | Reddit | [Full-Stack Software Engineer, Signals](https://www.freshcommits.com/job/sync-greenhouse-reddit-8415139) | Remote - United States | $191k–$267k/yr | 2026-12-03 |
 | Robinhood | [Software Engineer, Agentic Trading](https://www.freshcommits.com/job/sync-greenhouse-robinhood-8406591) | Menlo Park, CA (+1) | $166k–$195k/yr | 2026-12-02 |
 | OpenAI | [Software Engineer, Workload Validation](https://www.freshcommits.com/job/sync-ashby-openai-e9cf36bb-7663-4dd7-a3a4-f18628bb4703) | San Francisco | — | 2026-12-02 |
 | Waymo | [Machine Learning Engineer, DRV, Scenes](https://www.freshcommits.com/job/sync-greenhouse-waymo-8435392) | Mountain View, California, United S… | $175k–$215k/yr | 2026-12-01 |
 | Spotify | [Security Engineer - Incident Management](https://www.freshcommits.com/job/sync-lever-spotify-b6214bce-71f6-4368-b4eb-055ff3742e86) | York, NY | — | 2026-12-01 |
-| Plaid | [Technical Sourcer - Data Science/Machine Learning](https://www.freshcommits.com/job/sync-ashby-plaid-a4957047-cdb0-4cfc-86f4-635c8bfcf764) | Remote (Remote United States) | $110k–$150k/yr | 2026-12-01 |
-| Stripe | [Analytics Engineer](https://www.freshcommits.com/job/sync-greenhouse-stripe-8430938) | York or San Francisco | — | 2026-11-30 |
 
-Full searchable list (all 313 roles, updated every 6h with dead-link checks): https://www.freshcommits.com/jobs
+Full searchable list (all 310 roles, updated every 6h with dead-link checks): https://www.freshcommits.com/jobs
 
 Happy to pull salary or wave breakdowns for specific companies/roles if anyone wants them in the comments.
 ```
@@ -50,25 +50,25 @@ Happy to pull salary or wave breakdowns for specific companies/roles if anyone w
 ## 2. LinkedIn Post
 
 ```text
-Weekly US Entry-Level & 2027 SWE Hiring Pulse (2026-12-04)
+Weekly US Entry-Level & 2027 SWE Hiring Pulse (2026-12-05)
 
-We scanned 105 direct employer ATS boards today and filtered strictly for 0–2 YoE engineering roles (removing expired links and senior 3+ YoE clutter).
+We scanned 98 direct employer ATS boards today and filtered strictly for 0–2 YoE engineering roles (removing expired links and senior 3+ YoE clutter).
 
 Here is what the live numbers show right now:
-• 313 verified active roles (30 added in the last 7 days)
+• 310 verified active roles (33 added in the last 7 days)
 • 252 Full-Time Entry-Level / New Grad roles (median disclosed base midpoint: $161,300/yr)
-• 61 Summer/Spring 2027 Internships (median disclosed pay: $38/hr)
+• 58 Summer/Spring 2027 Internships (median disclosed pay: $35/hr)
 • 72% publish verified compensation bands
 • Top hiring teams this week: Anduril, Zoox, Roblox, Twitch, Palantir
 
 5 fresh openings live right now:
+→ DoorDash — Software Engineer, Compute (San Francisco, CA (+1), $131k–$192k/yr)
+→ Anduril — Fluids Systems Engineer, Space Emerging Talent (Costa Mesa, California, $101k–$135k/yr)
+→ Baseten — Systems Engineer, Fleet Infrastructure (San Francisco, $200k–$300k/yr)
 → Toast — Software Engineer, Toast Delivery Services (Remote, US, $133k–$213k/yr)
 → Affirm — Software Engineer I, Backend (Remote US)
-→ Twitch — Software Engineer I, Ads (San Francisco, CA, $127k–$185k/yr)
-→ Anduril — Product Data Engineer (Quincy, Massachusetts, $117k–$154k/yr)
-→ Coinbase — Software Engineer (Remote - USA)
 
-All 313 verified roles + direct ATS links: https://www.freshcommits.com/jobs
+All 310 verified roles + direct ATS links: https://www.freshcommits.com/jobs
 
 #SoftwareEngineering #NewGrad #EntryLevelJobs #CSInternships #TechHiring
 ```
@@ -78,18 +78,18 @@ All 313 verified roles + direct ATS links: https://www.freshcommits.com/jobs
 ## 3. X / Twitter Drop
 
 ```text
-US 0–2 YoE Tech Hiring Pulse (2026-12-04):
+US 0–2 YoE Tech Hiring Pulse (2026-12-05):
 
-• 313 verified live ATS roles (30 added this week)
+• 310 verified live ATS roles (33 added this week)
 • 252 New Grad / Entry-Level (median disclosed: $161,300/yr)
-• 61 2027 Internships
+• 58 2027 Internships
 • 72% disclose salary bands
 
 Freshest drops:
+- DoorDash: Software Engineer, Compute ($131k–$192k/yr)
+- Anduril: Fluids Systems Engineer, Space Emerging Talent ($101k–$135k/yr)
+- Baseten: Systems Engineer, Fleet Infrastructure ($200k–$300k/yr)
 - Toast: Software Engineer, Toast Delivery Services ($133k–$213k/yr)
-- Affirm: Software Engineer I, Backend (Remote US)
-- Twitch: Software Engineer I, Ads ($127k–$185k/yr)
-- Anduril: Product Data Engineer ($117k–$154k/yr)
 
 Direct ATS links (zero ghost jobs): https://www.freshcommits.com/jobs
 ```

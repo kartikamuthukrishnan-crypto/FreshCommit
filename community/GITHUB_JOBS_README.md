@@ -6,16 +6,16 @@
 
 ---
 
-### Live Market Snapshot (2026-12-04)
+### Live Market Snapshot (2026-12-05)
 
 | Metric | Verified Value |
 | :--- | :--- |
-| **Active 0–2 YoE Openings** | **313** across **105** employers |
-| **Added in Last 7 Days** | **30** fresh openings |
+| **Active 0–2 YoE Openings** | **310** across **98** employers |
+| **Added in Last 7 Days** | **33** fresh openings |
 | **Full-Time Entry / New Grad** | **252** roles (Median disclosed midpoint: **$161,300/yr**) |
-| **2027 Internships & Co-ops** | **61** roles (Median disclosed hourly: **$38/hr**) |
+| **2027 Internships & Co-ops** | **58** roles (Median disclosed hourly: **$35/hr**) |
 | **Salary Transparency Rate** | **72%** include verified employer pay bands |
-| **Work Mode Split** | 207 On-site · 39 Hybrid · 67 Remote (US) |
+| **Work Mode Split** | 203 On-site · 41 Hybrid · 66 Remote (US) |
 
 ---
 
@@ -23,6 +23,10 @@
 
 | Company | Role & Details | Location | Disclosed Pay | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **DoorDash** | [Software Engineer, Compute](https://www.freshcommits.com/job/sync-greenhouse-doordashusa-8448683) | San Francisco, CA (+1) | $131k–$192k/yr | 2026-12-05 | [Direct ATS](https://job-boards.greenhouse.io/doordashusa/jobs/8448683) |
+| **Anduril** | [Fluids Systems Engineer, Space Emerging Talent](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5317205007) | Costa Mesa, California | $101k–$135k/yr | 2026-12-05 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5317205007?gh_jid=5317205007) |
+| **Anduril** | [Fluids Systems Engineer, Space](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5236389007) | Costa Mesa, California | $101k–$135k/yr | 2026-12-05 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5236389007?gh_jid=5236389007) |
+| **Baseten** | [Systems Engineer, Fleet Infrastructure](https://www.freshcommits.com/job/sync-ashby-baseten-3911c239-deab-42e3-b435-eb983ffa11b4) | San Francisco | $200k–$300k/yr | 2026-12-04 | [Direct ATS](https://jobs.ashbyhq.com/baseten/3911c239-deab-42e3-b435-eb983ffa11b4) |
 | **Toast** | [Software Engineer, Toast Delivery Services](https://www.freshcommits.com/job/sync-greenhouse-toast-8167216) | Remote, US | $133k–$213k/yr | 2026-12-04 | [Direct ATS](https://careers.toasttab.com/jobs?gh_jid=8167216) |
 | **Affirm** | [Software Engineer I, Backend](https://www.freshcommits.com/job/sync-greenhouse-affirm-8222697003) | Remote US | — | 2026-12-04 | [Direct ATS](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
 | **Twitch** | [Software Engineer I, Ads](https://www.freshcommits.com/job/sync-greenhouse-twitch-8971865002) | San Francisco, CA | $127k–$185k/yr | 2026-12-04 | [Direct ATS](https://job-boards.greenhouse.io/twitch/jobs/8971865002) |
@@ -52,11 +56,10 @@
 | **Gusto** | [Software Engineer Internship (Summer 2027)](https://www.freshcommits.com/job/sync-greenhouse-gusto-8415853) | York, NY - Hybrid (+1) | — | 2026-11-30 | [Direct ATS](https://job-boards.greenhouse.io/gusto/jobs/8415853) |
 | **Anduril** | [2027 Business Systems Engineer Intern - AES](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5275848007) | Costa Mesa, California | — | 2026-11-30 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007) |
 | **Elastic** | [Site Reliability Engineer - Platform Infrastructure](https://www.freshcommits.com/job/sync-greenhouse-elastic-8412096) | United States | $133k–$167k/yr | 2026-11-30 | [Direct ATS](https://jobs.elastic.co/jobs?gh_jid=8412096&gh_jid=8412096) |
-| **Stripe** | [Software Engineer](https://www.freshcommits.com/job/sync-greenhouse-stripe-8421452) | South San Francisco, CA | $193k–$286k/yr | 2026-11-27 | [Direct ATS](https://stripe.com/jobs/search?gh_jid=8421452) |
 
 ---
 
-## 2027 Software Engineering Internships & Co-ops (61)
+## 2027 Software Engineering Internships & Co-ops (58)
 
 | Company | Role & Details | Location | Disclosed Pay | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -93,9 +96,6 @@
 | **Palantir** | [Software Engineer, Intern - Connectivity Platform and Product](https://www.freshcommits.com/job/sync-lever-palantir-130ee501-bd22-4d44-b651-39581ef97743) | York, NY | — | 2026-11-04 | [Direct ATS](https://jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743) |
 | **Palantir** | [Software Engineer, Internship - Data Connectors](https://www.freshcommits.com/job/sync-lever-palantir-45e4617d-d658-4b30-8dc9-378ca84a027a) | York, NY | — | 2026-11-04 | [Direct ATS](https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a) |
 | **Figma** | [PhD Intern, Software Engineer - Interaction Design (2027)](https://www.freshcommits.com/job/sync-greenhouse-figma-6241542004) | San Francisco, CA • New York, NY | — | 2026-11-04 | [Direct ATS](https://boards.greenhouse.io/figma/jobs/6241542004?gh_jid=6241542004) |
-| **Harriscomputer** | [QA Engineer](https://www.freshcommits.com/job/manual-1793800843748) | Remote (US) | $70k–$80k/yr | 2026-11-04 | [Direct ATS](https://harriscomputer.wd3.myworkdayjobs.com/en-US/1/job/Remote---North-Carolina/QA-Engineer_R0047310-1) |
-| **Starbucks** | [engineer I - ST - Partner Technology (Nashville, TN - U.S.)](https://www.freshcommits.com/job/manual-1793800643918) | Nashville, TN | $83k–$139k/yr | 2026-11-03 | [Direct ATS](https://apply.starbucks.com/careers/job/481081685995) |
-| **Americanexpress** | [Campus Undergraduate Summer Internship Program - 2027 Software Engineer, Enterprise Technology Services- Sunnyvale, CA](https://www.freshcommits.com/job/manual-1793792717521) | Sunnyvale, CA | $38–$58/hr | 2026-11-04 | [Direct ATS](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015722) |
 | **Zoox** | [Software Engineer Intern, Software Systems [Summer 2027]](https://www.freshcommits.com/job/sync-lever-zoox-8b32157b-ab44-4078-85ea-1d8d7b747a20) | Foster City, CA | — | 2026-10-30 | [Direct ATS](https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20) |
 | **Zoox** | [Software Engineer Intern, Software Platforms & Product [Summer 2027]](https://www.freshcommits.com/job/sync-lever-zoox-88f6cb68-1534-44af-80db-10e43c203520) | Foster City, CA | — | 2026-10-30 | [Direct ATS](https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520) |
 | **Zoox** | [Software Engineer Intern, Autonomy Software [Summer 2027]](https://www.freshcommits.com/job/sync-lever-zoox-7b20b929-d9a4-4995-a472-16cd4925a877) | Foster City, CA | — | 2026-10-30 | [Direct ATS](https://jobs.lever.co/zoox/7b20b929-d9a4-4995-a472-16cd4925a877) |
@@ -128,6 +128,10 @@
 
 | Company | Role & Details | Location | Disclosed Pay | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **DoorDash** | [Software Engineer, Compute](https://www.freshcommits.com/job/sync-greenhouse-doordashusa-8448683) | San Francisco, CA (+1) | $131k–$192k/yr | 2026-12-05 | [Direct ATS](https://job-boards.greenhouse.io/doordashusa/jobs/8448683) |
+| **Anduril** | [Fluids Systems Engineer, Space Emerging Talent](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5317205007) | Costa Mesa, California | $101k–$135k/yr | 2026-12-05 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5317205007?gh_jid=5317205007) |
+| **Anduril** | [Fluids Systems Engineer, Space](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5236389007) | Costa Mesa, California | $101k–$135k/yr | 2026-12-05 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5236389007?gh_jid=5236389007) |
+| **Baseten** | [Systems Engineer, Fleet Infrastructure](https://www.freshcommits.com/job/sync-ashby-baseten-3911c239-deab-42e3-b435-eb983ffa11b4) | San Francisco | $200k–$300k/yr | 2026-12-04 | [Direct ATS](https://jobs.ashbyhq.com/baseten/3911c239-deab-42e3-b435-eb983ffa11b4) |
 | **Toast** | [Software Engineer, Toast Delivery Services](https://www.freshcommits.com/job/sync-greenhouse-toast-8167216) | Remote, US | $133k–$213k/yr | 2026-12-04 | [Direct ATS](https://careers.toasttab.com/jobs?gh_jid=8167216) |
 | **Affirm** | [Software Engineer I, Backend](https://www.freshcommits.com/job/sync-greenhouse-affirm-8222697003) | Remote US | — | 2026-12-04 | [Direct ATS](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
 | **Twitch** | [Software Engineer I, Ads](https://www.freshcommits.com/job/sync-greenhouse-twitch-8971865002) | San Francisco, CA | $127k–$185k/yr | 2026-12-04 | [Direct ATS](https://job-boards.greenhouse.io/twitch/jobs/8971865002) |
@@ -264,10 +268,6 @@
 | **Qnity** | [Manufacturing Software Developer](https://www.freshcommits.com/job/manual-1793964363129) | Newark, DELAWARE | $86k–$120k/yr | 2026-11-06 | [Direct ATS](https://careers.qnityelectronics.com/us/en/job/DEJDEGUS253717WEXTERNALENUS/Manufacturing-Software-Developer) |
 | **CITI** | [Technology, Production Support, Full Time Analyst, Tampa - USA, 2027](https://www.freshcommits.com/job/manual-1793964026610) | Tampa, FL | $80k–$115k/yr | 2026-11-06 | [Direct ATS](https://jobs.citi.com/job/-/-/287/102340905312?source=APPLICANT_SOURCE-3-354) |
 | **Modivcare** | [SDET I](https://www.freshcommits.com/job/manual-1793963907843) | Remote (US) | $68k–$93k/yr | 2026-11-06 | [Direct ATS](https://modivcare.wd1.myworkdayjobs.com/careers/job/Remote/SDET-I_JR103995) |
-| **Westinghousenuclear** | [It specialist i](https://www.freshcommits.com/job/manual-1793963431981) | Cranberry Township | — | 2026-11-06 | [Direct ATS](https://careers.westinghousenuclear.com/job/Cranberry-Township-IT-Specialist-I-Early-Career-Leadership-Development-Program-NC/1448364900/) |
-| **Dell Technologies** | [AI Performance Engineer](https://www.freshcommits.com/job/manual-1793963226021) | Austin, TX | $112k–$145k/yr | 2026-10-23 | [Direct ATS](https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/300879) |
-| **Anthropic** | [Research Engineer, Cybersecurity RL (Reinforcement Learning)](https://www.freshcommits.com/job/sync-greenhouse-anthropic-5463598008) | San Francisco, CA \| New York City, NY | — | 2026-11-06 | [Direct ATS](https://job-boards.greenhouse.io/anthropic/jobs/5463598008) |
-| **Roblox** | [Software Engineer, Engine Harmony](https://www.freshcommits.com/job/sync-greenhouse-roblox-8243631) | San Mateo, CA | $153k–$197k/yr | 2026-11-05 | [Direct ATS](https://careers.roblox.com/jobs/8243631?gh_jid=8243631) |
 
 ---
 
