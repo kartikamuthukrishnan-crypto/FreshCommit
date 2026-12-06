@@ -6,16 +6,16 @@
 
 ---
 
-### Live Market Snapshot (2026-12-05)
+### Live Market Snapshot (2026-12-06)
 
 | Metric | Verified Value |
 | :--- | :--- |
-| **Active 0–2 YoE Openings** | **310** across **98** employers |
+| **Active 0–2 YoE Openings** | **303** across **91** employers |
 | **Added in Last 7 Days** | **33** fresh openings |
-| **Full-Time Entry / New Grad** | **252** roles (Median disclosed midpoint: **$161,300/yr**) |
+| **Full-Time Entry / New Grad** | **245** roles (Median disclosed midpoint: **$161,938/yr**) |
 | **2027 Internships & Co-ops** | **58** roles (Median disclosed hourly: **$35/hr**) |
 | **Salary Transparency Rate** | **72%** include verified employer pay bands |
-| **Work Mode Split** | 203 On-site · 41 Hybrid · 66 Remote (US) |
+| **Work Mode Split** | 197 On-site · 41 Hybrid · 65 Remote (US) |
 
 ---
 
@@ -124,7 +124,7 @@
 
 ---
 
-## Entry-Level & New Grad Full-Time Roles — 0–2 YoE (252)
+## Entry-Level & New Grad Full-Time Roles — 0–2 YoE (245)
 
 | Company | Role & Details | Location | Disclosed Pay | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |

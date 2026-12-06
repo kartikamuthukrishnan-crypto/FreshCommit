@@ -1,27 +1,27 @@
-# Weekly Fresh-Job Drops & Data Insights (2026-12-05)
+# Weekly Fresh-Job Drops & Data Insights (2026-12-06)
 
-Ready-to-post community drops generated automatically from **310 verified active US 0–2 YoE roles** (dead links pruned before generation).
+Ready-to-post community drops generated automatically from **303 verified active US 0–2 YoE roles** (dead links pruned before generation).
 
 ---
 
 ## 1. Reddit Post (r/csMajors / r/cscareerquestions)
 
 **Suggested Title:**
-`[2026-12-05 Data] Analyzed 310 live US Entry-Level & 2027 Intern SWE openings across 98 direct ATS boards (72% disclose pay)`
+`[2026-12-06 Data] Analyzed 303 live US Entry-Level & 2027 Intern SWE openings across 91 direct ATS boards (72% disclose pay)`
 
 **Body (copy & paste):**
 
 ```markdown
-We audit direct employer ATS boards (Greenhouse, Ashby, Lever, SmartRecruiters) every 6 hours for strict 0–2 YoE US software roles and automatically prune 404/closed postings. Here is this week's snapshot (2026-12-05):
+We audit direct employer ATS boards (Greenhouse, Ashby, Lever, SmartRecruiters) every 6 hours for strict 0–2 YoE US software roles and automatically prune 404/closed postings. Here is this week's snapshot (2026-12-06):
 
-### Market Snapshot (2026-12-05)
-- **Active 0–2 YoE US roles:** 310 across 98 companies (33 posted in the last 7 days)
-- **Full-Time New Grad / Entry-Level:** 252 — median disclosed base midpoint: **$161,300/yr**
+### Market Snapshot (2026-12-06)
+- **Active 0–2 YoE US roles:** 303 across 91 companies (33 posted in the last 7 days)
+- **Full-Time New Grad / Entry-Level:** 245 — median disclosed base midpoint: **$161,938/yr**
 - **2027 Internships / Co-ops:** 58 — median disclosed pay: **$35/hr**
 - **Pay transparency:** 72% of live postings include verified salary bands
-- **Work mode split:** 65% On-site · 13% Hybrid · 21% Remote (US)
+- **Work mode split:** 65% On-site · 14% Hybrid · 21% Remote (US)
 - **Most active employers this week:** Anduril (58), Zoox (13), Roblox (13), Twitch (12), Palantir (12), DoorDash (10), Baseten (10), Waymo (9)
-- **Top requested stack:** Python (154), Go (96), C++ (66), AWS (60), Java (51), TypeScript (50)
+- **Top requested stack:** Python (152), Go (96), C++ (65), AWS (60), Java (51), TypeScript (49)
 
 ### 12 Freshest Verified Openings (Direct ATS Links)
 
@@ -40,7 +40,7 @@ We audit direct employer ATS boards (Greenhouse, Ashby, Lever, SmartRecruiters) 
 | Waymo | [Machine Learning Engineer, DRV, Scenes](https://www.freshcommits.com/job/sync-greenhouse-waymo-8435392) | Mountain View, California, United S… | $175k–$215k/yr | 2026-12-01 |
 | Spotify | [Security Engineer - Incident Management](https://www.freshcommits.com/job/sync-lever-spotify-b6214bce-71f6-4368-b4eb-055ff3742e86) | York, NY | — | 2026-12-01 |
 
-Full searchable list (all 310 roles, updated every 6h with dead-link checks): https://www.freshcommits.com/jobs
+Full searchable list (all 303 roles, updated every 6h with dead-link checks): https://www.freshcommits.com/jobs
 
 Happy to pull salary or wave breakdowns for specific companies/roles if anyone wants them in the comments.
 ```
@@ -50,13 +50,13 @@ Happy to pull salary or wave breakdowns for specific companies/roles if anyone w
 ## 2. LinkedIn Post
 
 ```text
-Weekly US Entry-Level & 2027 SWE Hiring Pulse (2026-12-05)
+Weekly US Entry-Level & 2027 SWE Hiring Pulse (2026-12-06)
 
-We scanned 98 direct employer ATS boards today and filtered strictly for 0–2 YoE engineering roles (removing expired links and senior 3+ YoE clutter).
+We scanned 91 direct employer ATS boards today and filtered strictly for 0–2 YoE engineering roles (removing expired links and senior 3+ YoE clutter).
 
 Here is what the live numbers show right now:
-• 310 verified active roles (33 added in the last 7 days)
-• 252 Full-Time Entry-Level / New Grad roles (median disclosed base midpoint: $161,300/yr)
+• 303 verified active roles (33 added in the last 7 days)
+• 245 Full-Time Entry-Level / New Grad roles (median disclosed base midpoint: $161,938/yr)
 • 58 Summer/Spring 2027 Internships (median disclosed pay: $35/hr)
 • 72% publish verified compensation bands
 • Top hiring teams this week: Anduril, Zoox, Roblox, Twitch, Palantir
@@ -68,7 +68,7 @@ Here is what the live numbers show right now:
 → Toast — Software Engineer, Toast Delivery Services (Remote, US, $133k–$213k/yr)
 → Affirm — Software Engineer I, Backend (Remote US)
 
-All 310 verified roles + direct ATS links: https://www.freshcommits.com/jobs
+All 303 verified roles + direct ATS links: https://www.freshcommits.com/jobs
 
 #SoftwareEngineering #NewGrad #EntryLevelJobs #CSInternships #TechHiring
 ```
@@ -78,10 +78,10 @@ All 310 verified roles + direct ATS links: https://www.freshcommits.com/jobs
 ## 3. X / Twitter Drop
 
 ```text
-US 0–2 YoE Tech Hiring Pulse (2026-12-05):
+US 0–2 YoE Tech Hiring Pulse (2026-12-06):
 
-• 310 verified live ATS roles (33 added this week)
-• 252 New Grad / Entry-Level (median disclosed: $161,300/yr)
+• 303 verified live ATS roles (33 added this week)
+• 245 New Grad / Entry-Level (median disclosed: $161,938/yr)
 • 58 2027 Internships
 • 72% disclose salary bands
 
