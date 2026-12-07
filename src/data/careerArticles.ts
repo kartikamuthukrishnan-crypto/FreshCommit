@@ -62,8 +62,10 @@ import { CONTRACT_TO_HIRE_TECH_STAFFING_ARTICLE } from './articles/contractToHir
 import { SOFTWARE_ENGINEERING_INTERNSHIP_2027_ARTICLE } from './articles/softwareEngineeringInternship2027Article';
 import { SOFTWARE_ENGINEER_EMPLOYMENT_GAP_ARTICLE } from './articles/softwareEngineerEmploymentGapArticle';
 import { GOOGLE_ENTRY_LEVEL_SWE_GUIDE_ARTICLE } from './articles/googleEntryLevelSweGuideArticle';
+import { DEFENSE_TECH_SECURITY_CLEARANCE_SWE_ARTICLE } from './articles/defenseTechSecurityClearanceSweArticle';
 
 export const CAREER_ARTICLES: CareerArticle[] = [
+  DEFENSE_TECH_SECURITY_CLEARANCE_SWE_ARTICLE,
   GOOGLE_ENTRY_LEVEL_SWE_GUIDE_ARTICLE,
   SOFTWARE_ENGINEER_EMPLOYMENT_GAP_ARTICLE,
   SOFTWARE_ENGINEERING_INTERNSHIP_2027_ARTICLE,
