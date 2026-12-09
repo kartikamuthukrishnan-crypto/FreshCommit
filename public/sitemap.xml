@@ -438,6 +438,30 @@
 
   <!-- Verified Job Postings (Google Search & Google for Jobs Direct Indexing) -->
   <url>
+    <loc>https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5322046007</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.freshcommits.com/job/sync-greenhouse-waymo-8465430</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.freshcommits.com/job/sync-smartrecruiters-boschgroup-744000166268159</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.freshcommits.com/job/sync-greenhouse-reddit-8460679</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
     <loc>https://www.freshcommits.com/job/sync-greenhouse-anthropic-5506000008</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
@@ -636,6 +660,12 @@
     <priority>0.95</priority>
   </url>
   <url>
+    <loc>https://www.freshcommits.com/job/sync-greenhouse-twilio-8419044</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
     <loc>https://www.freshcommits.com/job/sync-lever-spotify-b6214bce-71f6-4368-b4eb-055ff3742e86</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
@@ -649,6 +679,18 @@
   </url>
   <url>
     <loc>https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5313371007</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5311791007</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5311800007</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
@@ -829,12 +871,6 @@
   </url>
   <url>
     <loc>https://www.freshcommits.com/job/sync-greenhouse-affirm-8201469003</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://www.freshcommits.com/job/sync-smartrecruiters-servicenow-744000162837679</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
@@ -1368,12 +1404,6 @@
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://www.freshcommits.com/job/sync-greenhouse-rubrik-8366954</loc>
-    <lastmod>2026-11-09</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
     <loc>https://www.freshcommits.com/job/sync-ashby-notion-06c2599d-4dd5-4f97-843f-7194b546f042</loc>
     <lastmod>2026-11-09</lastmod>
     <changefreq>daily</changefreq>
@@ -1573,12 +1603,6 @@
   </url>
   <url>
     <loc>https://www.freshcommits.com/job/sync-lever-palantir-6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a</loc>
-    <lastmod>2026-11-02</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://www.freshcommits.com/job/sync-greenhouse-stripe-8346831</loc>
     <lastmod>2026-11-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
