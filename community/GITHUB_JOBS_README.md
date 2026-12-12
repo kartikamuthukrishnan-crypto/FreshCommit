@@ -10,12 +10,12 @@
 
 | Metric | Verified Value |
 | :--- | :--- |
-| **Active 0–2 YoE Openings** | **219** across **57** employers |
+| **Active 0–2 YoE Openings** | **218** across **57** employers |
 | **Added in Last 7 Days** | **31** fresh openings |
-| **Full-Time Entry / New Grad** | **179** roles (Median disclosed midpoint: **$165,000/yr**) |
+| **Full-Time Entry / New Grad** | **178** roles (Median disclosed midpoint: **$165,427/yr**) |
 | **2027 Internships & Co-ops** | **40** roles (Median disclosed hourly: **$32/hr**) |
 | **Salary Transparency Rate** | **71%** include verified employer pay bands |
-| **Work Mode Split** | 145 On-site · 28 Hybrid · 46 Remote (US) |
+| **Work Mode Split** | 145 On-site · 28 Hybrid · 45 Remote (US) |
 
 ---
 
@@ -104,7 +104,7 @@
 
 ---
 
-## Entry-Level & New Grad Full-Time Roles — 0–2 YoE (179)
+## Entry-Level & New Grad Full-Time Roles — 0–2 YoE (178)
 
 | Company | Role & Details | Location | Disclosed Pay | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
