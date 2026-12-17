@@ -10,12 +10,12 @@
 
 | Metric | Verified Value |
 | :--- | :--- |
-| **Active 0–2 YoE Openings** | **191** across **42** employers |
+| **Active 0–2 YoE Openings** | **193** across **42** employers |
 | **Added in Last 7 Days** | **38** fresh openings |
-| **Full-Time Entry / New Grad** | **161** roles (Median disclosed midpoint: **$166,927/yr**) |
+| **Full-Time Entry / New Grad** | **163** roles (Median disclosed midpoint: **$165,853/yr**) |
 | **2027 Internships & Co-ops** | **30** roles |
-| **Salary Transparency Rate** | **72%** include verified employer pay bands |
-| **Work Mode Split** | 135 On-site · 27 Hybrid · 29 Remote (US) |
+| **Salary Transparency Rate** | **73%** include verified employer pay bands |
+| **Work Mode Split** | 137 On-site · 27 Hybrid · 29 Remote (US) |
 
 ---
 
@@ -101,7 +101,7 @@
 
 ---
 
-## Entry-Level & New Grad Full-Time Roles — 0–2 YoE (161)
+## Entry-Level & New Grad Full-Time Roles — 0–2 YoE (163)
 
 | Company | Role & Details | Location | Disclosed Pay | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -140,6 +140,8 @@
 | **Anduril** | [Software Engineer, Robotics Tracking and Fusion](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5323632007) | Washington, District of Columbia | $167k–$222k/yr | 2026-12-10 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5323632007?gh_jid=5323632007) |
 | **Zoox** | [Software Systems Engineer - Software Health and Complexity](https://www.freshcommits.com/job/sync-lever-zoox-a1ae2adb-7f66-44fd-b72a-08ae1fa2cbe3) | Foster City, CA | — | 2026-12-10 | [Direct ATS](https://jobs.lever.co/zoox/a1ae2adb-7f66-44fd-b72a-08ae1fa2cbe3) |
 | **Anduril** | [Flight Test Engineer - Advanced Effects](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5322319007) | Costa Mesa, California | $101k–$135k/yr | 2026-12-10 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5322319007?gh_jid=5322319007) |
+| **Robinhood** | [Software Engineer, Credit Cards & Banking Platform](https://www.freshcommits.com/job/sync-greenhouse-robinhood-8469448) | Menlo Park, CA | $137k–$158k/yr | 2026-12-09 | [Direct ATS](https://boards.greenhouse.io/robinhood/jobs/8469448?t=gh_src=&gh_jid=8469448) |
+| **Robinhood** | [Software Engineer](https://www.freshcommits.com/job/sync-greenhouse-robinhood-8469412) | Bellevue, WA | $143k–$165k/yr | 2026-12-09 | [Direct ATS](https://boards.greenhouse.io/robinhood/jobs/8469412?t=gh_src=&gh_jid=8469412) |
 | **Anthropic** | [Research Engineer / Scientist, Pretraining Alignment](https://www.freshcommits.com/job/sync-greenhouse-anthropic-5506000008) | York City, NY (+2) | — | 2026-12-09 | [Direct ATS](https://job-boards.greenhouse.io/anthropic/jobs/5506000008) |
 | **Anduril** | [Software Production Engineer, Radar Systems](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5320949007) | Fort Collins, Colorado | $144k–$192k/yr | 2026-12-08 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5320949007?gh_jid=5320949007) |
 | **Stripe** | [Android Engineer, Terminal, US](https://www.freshcommits.com/job/sync-greenhouse-stripe-8465328) | San Francisco, Seattle | — | 2026-12-08 | [Direct ATS](https://stripe.com/jobs/search?gh_jid=8465328) |
@@ -243,8 +245,6 @@
 | **Roblox** | [Software Engineer, Engine Harmony](https://www.freshcommits.com/job/sync-greenhouse-roblox-8243631) | San Mateo, CA | $153k–$197k/yr | 2026-11-05 | [Direct ATS](https://careers.roblox.com/jobs/8243631?gh_jid=8243631) |
 | **Anduril** | [Flight Test Engineer - Mission Autonomy](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5213087007) | Costa Mesa, California | $88k–$117k/yr | 2026-11-05 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5213087007?gh_jid=5213087007) |
 | **Twitch** | [Software Dev Engineer I - Security Platform](https://www.freshcommits.com/job/sync-greenhouse-twitch-8931345002) | Irvine, CA | $111k–$160k/yr | 2026-11-04 | [Direct ATS](https://job-boards.greenhouse.io/twitch/jobs/8931345002) |
-| **Twitch** | [Software Dev Engineer I - Security Platform](https://www.freshcommits.com/job/sync-greenhouse-twitch-8931343002) | Seattle, WA | $111k–$160k/yr | 2026-11-04 | [Direct ATS](https://job-boards.greenhouse.io/twitch/jobs/8931343002) |
-| **Twitch** | [Software Dev Engineer I - Security Platform](https://www.freshcommits.com/job/sync-greenhouse-twitch-8929545002) | San Francisco, CA | $111k–$160k/yr | 2026-11-04 | [Direct ATS](https://job-boards.greenhouse.io/twitch/jobs/8929545002) |
 
 ---
 
