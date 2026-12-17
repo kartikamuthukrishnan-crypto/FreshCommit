@@ -10,12 +10,12 @@
 
 | Metric | Verified Value |
 | :--- | :--- |
-| **Active 0–2 YoE Openings** | **190** across **42** employers |
-| **Added in Last 7 Days** | **37** fresh openings |
-| **Full-Time Entry / New Grad** | **160** roles (Median disclosed midpoint: **$168,000/yr**) |
+| **Active 0–2 YoE Openings** | **191** across **42** employers |
+| **Added in Last 7 Days** | **38** fresh openings |
+| **Full-Time Entry / New Grad** | **161** roles (Median disclosed midpoint: **$166,927/yr**) |
 | **2027 Internships & Co-ops** | **30** roles |
 | **Salary Transparency Rate** | **72%** include verified employer pay bands |
-| **Work Mode Split** | 134 On-site · 27 Hybrid · 29 Remote (US) |
+| **Work Mode Split** | 135 On-site · 27 Hybrid · 29 Remote (US) |
 
 ---
 
@@ -50,6 +50,7 @@
 | **Databricks** | [AI Engineer – Forward Deployed Engineering (AI FDE)](https://www.freshcommits.com/job/sync-greenhouse-databricks-8410762002) | United States | $182k–$250k/yr | 2026-12-14 | [Direct ATS](https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002) |
 | **Robinhood** | [Data Scientist Product, Corporate Strategy](https://www.freshcommits.com/job/sync-greenhouse-robinhood-8477149) | Menlo Park, CA | $79k–$91k/yr | 2026-12-14 | [Direct ATS](https://boards.greenhouse.io/robinhood/jobs/8477149?t=gh_src=&gh_jid=8477149) |
 | **Robinhood** | [Software Engineer](https://www.freshcommits.com/job/sync-greenhouse-robinhood-8477136) | Menlo Park, CA | $165k–$190k/yr | 2026-12-14 | [Direct ATS](https://boards.greenhouse.io/robinhood/jobs/8477136?t=gh_src=&gh_jid=8477136) |
+| **Robinhood** | [Software Engineer](https://www.freshcommits.com/job/sync-greenhouse-robinhood-8477126) | York, NY | $138k–$158k/yr | 2026-12-14 | [Direct ATS](https://boards.greenhouse.io/robinhood/jobs/8477126?t=gh_src=&gh_jid=8477126) |
 | **Ramp** | [Software Engineer, Backend, Billing](https://www.freshcommits.com/job/sync-ashby-ramp-8fda0ec7-e19f-4407-94b8-e1d2cfabdff1) | York, NY (HQ) | $204k–$280k/yr | 2026-12-14 | [Direct ATS](https://jobs.ashbyhq.com/ramp/8fda0ec7-e19f-4407-94b8-e1d2cfabdff1) |
 | **Anduril** | [Algorithm Developer, Tracking Systems](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5326144007) | Broomfield, Colorado (+1) | $127k–$170k/yr | 2026-12-14 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5326144007?gh_jid=5326144007) |
 | **Coinbase** | [Security Engineer, Infrastructure](https://www.freshcommits.com/job/sync-greenhouse-coinbase-8464961) | Remote - USA | $152k–$179k/yr | 2026-12-11 | [Direct ATS](https://www.coinbase.com/careers/positions/8464961?gh_jid=8464961) |
@@ -100,7 +101,7 @@
 
 ---
 
-## Entry-Level & New Grad Full-Time Roles — 0–2 YoE (160)
+## Entry-Level & New Grad Full-Time Roles — 0–2 YoE (161)
 
 | Company | Role & Details | Location | Disclosed Pay | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -128,6 +129,7 @@
 | **Databricks** | [AI Engineer – Forward Deployed Engineering (AI FDE)](https://www.freshcommits.com/job/sync-greenhouse-databricks-8410762002) | United States | $182k–$250k/yr | 2026-12-14 | [Direct ATS](https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002) |
 | **Robinhood** | [Data Scientist Product, Corporate Strategy](https://www.freshcommits.com/job/sync-greenhouse-robinhood-8477149) | Menlo Park, CA | $79k–$91k/yr | 2026-12-14 | [Direct ATS](https://boards.greenhouse.io/robinhood/jobs/8477149?t=gh_src=&gh_jid=8477149) |
 | **Robinhood** | [Software Engineer](https://www.freshcommits.com/job/sync-greenhouse-robinhood-8477136) | Menlo Park, CA | $165k–$190k/yr | 2026-12-14 | [Direct ATS](https://boards.greenhouse.io/robinhood/jobs/8477136?t=gh_src=&gh_jid=8477136) |
+| **Robinhood** | [Software Engineer](https://www.freshcommits.com/job/sync-greenhouse-robinhood-8477126) | York, NY | $138k–$158k/yr | 2026-12-14 | [Direct ATS](https://boards.greenhouse.io/robinhood/jobs/8477126?t=gh_src=&gh_jid=8477126) |
 | **Ramp** | [Software Engineer, Backend, Billing](https://www.freshcommits.com/job/sync-ashby-ramp-8fda0ec7-e19f-4407-94b8-e1d2cfabdff1) | York, NY (HQ) | $204k–$280k/yr | 2026-12-14 | [Direct ATS](https://jobs.ashbyhq.com/ramp/8fda0ec7-e19f-4407-94b8-e1d2cfabdff1) |
 | **Anduril** | [Algorithm Developer, Tracking Systems](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5326144007) | Broomfield, Colorado (+1) | $127k–$170k/yr | 2026-12-14 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5326144007?gh_jid=5326144007) |
 | **Coinbase** | [Security Engineer, Infrastructure](https://www.freshcommits.com/job/sync-greenhouse-coinbase-8464961) | Remote - USA | $152k–$179k/yr | 2026-12-11 | [Direct ATS](https://www.coinbase.com/careers/positions/8464961?gh_jid=8464961) |
@@ -243,7 +245,6 @@
 | **Twitch** | [Software Dev Engineer I - Security Platform](https://www.freshcommits.com/job/sync-greenhouse-twitch-8931345002) | Irvine, CA | $111k–$160k/yr | 2026-11-04 | [Direct ATS](https://job-boards.greenhouse.io/twitch/jobs/8931345002) |
 | **Twitch** | [Software Dev Engineer I - Security Platform](https://www.freshcommits.com/job/sync-greenhouse-twitch-8931343002) | Seattle, WA | $111k–$160k/yr | 2026-11-04 | [Direct ATS](https://job-boards.greenhouse.io/twitch/jobs/8931343002) |
 | **Twitch** | [Software Dev Engineer I - Security Platform](https://www.freshcommits.com/job/sync-greenhouse-twitch-8929545002) | San Francisco, CA | $111k–$160k/yr | 2026-11-04 | [Direct ATS](https://job-boards.greenhouse.io/twitch/jobs/8929545002) |
-| **Gusto** | [Forward Deployed Solutions Engineer](https://www.freshcommits.com/job/sync-greenhouse-gusto-8248374) | Denver, CO - Hybrid (+3) | $88k–$140k/yr | 2026-11-04 | [Direct ATS](https://job-boards.greenhouse.io/gusto/jobs/8248374) |
 
 ---
 
