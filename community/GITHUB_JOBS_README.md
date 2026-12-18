@@ -10,12 +10,12 @@
 
 | Metric | Verified Value |
 | :--- | :--- |
-| **Active 0–2 YoE Openings** | **190** across **41** employers |
-| **Added in Last 7 Days** | **35** fresh openings |
-| **Full-Time Entry / New Grad** | **160** roles (Median disclosed midpoint: **$165,853/yr**) |
+| **Active 0–2 YoE Openings** | **191** across **41** employers |
+| **Added in Last 7 Days** | **36** fresh openings |
+| **Full-Time Entry / New Grad** | **161** roles (Median disclosed midpoint: **$165,853/yr**) |
 | **2027 Internships & Co-ops** | **30** roles |
 | **Salary Transparency Rate** | **75%** include verified employer pay bands |
-| **Work Mode Split** | 137 On-site · 27 Hybrid · 26 Remote (US) |
+| **Work Mode Split** | 137 On-site · 27 Hybrid · 27 Remote (US) |
 
 ---
 
@@ -23,6 +23,7 @@
 
 | Company | Role & Details | Location | Disclosed Pay | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **GitLab** | [Intermediate Backend Engineer (Python), AI Platform: Evaluations](https://www.freshcommits.com/job/sync-greenhouse-gitlab-8973357002) | Remote (US) | $115k–$194k/yr | 2026-12-18 | [Direct ATS](https://job-boards.greenhouse.io/gitlab/jobs/8973357002) |
 | **Gusto** | [Client Platform Engineer](https://www.freshcommits.com/job/sync-greenhouse-gusto-8193619) | Denver, CO - Hybrid | $145k–$183k/yr | 2026-12-17 | [Direct ATS](https://job-boards.greenhouse.io/gusto/jobs/8193619) |
 | **Twitch** | [Software Engineer I, Creator Monetization](https://www.freshcommits.com/job/sync-greenhouse-twitch-8986120002) | San Francisco, CA | $127k–$185k/yr | 2026-12-17 | [Direct ATS](https://job-boards.greenhouse.io/twitch/jobs/8986120002) |
 | **Anduril** | [Associate Systems Security Engineer, Program Protection](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5330155007) | Costa Mesa, California | $117k–$154k/yr | 2026-12-17 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5330155007?gh_jid=5330155007) |
@@ -98,10 +99,11 @@
 
 ---
 
-## Entry-Level & New Grad Full-Time Roles — 0–2 YoE (160)
+## Entry-Level & New Grad Full-Time Roles — 0–2 YoE (161)
 
 | Company | Role & Details | Location | Disclosed Pay | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **GitLab** | [Intermediate Backend Engineer (Python), AI Platform: Evaluations](https://www.freshcommits.com/job/sync-greenhouse-gitlab-8973357002) | Remote (US) | $115k–$194k/yr | 2026-12-18 | [Direct ATS](https://job-boards.greenhouse.io/gitlab/jobs/8973357002) |
 | **Gusto** | [Client Platform Engineer](https://www.freshcommits.com/job/sync-greenhouse-gusto-8193619) | Denver, CO - Hybrid | $145k–$183k/yr | 2026-12-17 | [Direct ATS](https://job-boards.greenhouse.io/gusto/jobs/8193619) |
 | **Twitch** | [Software Engineer I, Creator Monetization](https://www.freshcommits.com/job/sync-greenhouse-twitch-8986120002) | San Francisco, CA | $127k–$185k/yr | 2026-12-17 | [Direct ATS](https://job-boards.greenhouse.io/twitch/jobs/8986120002) |
 | **Anduril** | [Associate Systems Security Engineer, Program Protection](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5330155007) | Costa Mesa, California | $117k–$154k/yr | 2026-12-17 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5330155007?gh_jid=5330155007) |
@@ -241,7 +243,6 @@
 | **Anthropic** | [Research Engineer, Cybersecurity RL](https://www.freshcommits.com/job/sync-greenhouse-anthropic-5459191008) | San Francisco, CA \| New York City, NY | — | 2026-11-08 | [Direct ATS](https://job-boards.greenhouse.io/anthropic/jobs/5459191008) |
 | **Anduril** | [Site Reliability Engineer, Strategic Defense](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5272039007) | Washington, District of Columbia | $147k–$196k/yr | 2026-11-06 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5272039007?gh_jid=5272039007) |
 | **Cohere** | [Software Engineer, GPU Infrastructure](https://www.freshcommits.com/job/sync-ashby-cohere-735f26a3-9456-49e2-8f84-23804534cfe4) | Seattle | $175k–$325k/yr | 2026-11-06 | [Direct ATS](https://jobs.ashbyhq.com/cohere/735f26a3-9456-49e2-8f84-23804534cfe4) |
-| **Anthropic** | [Research Engineer, Cybersecurity RL (Reinforcement Learning)](https://www.freshcommits.com/job/sync-greenhouse-anthropic-5463598008) | San Francisco, CA \| New York City, NY | — | 2026-11-06 | [Direct ATS](https://job-boards.greenhouse.io/anthropic/jobs/5463598008) |
 
 ---
 
