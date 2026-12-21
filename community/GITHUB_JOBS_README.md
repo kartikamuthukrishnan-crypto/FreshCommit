@@ -6,16 +6,16 @@
 
 ---
 
-### Live Market Snapshot (2026-12-20)
+### Live Market Snapshot (2026-12-21)
 
 | Metric | Verified Value |
 | :--- | :--- |
-| **Active 0–2 YoE Openings** | **181** across **41** employers |
+| **Active 0–2 YoE Openings** | **173** across **41** employers |
 | **Added in Last 7 Days** | **42** fresh openings |
-| **Full-Time Entry / New Grad** | **154** roles (Median disclosed midpoint: **$168,000/yr**) |
-| **2027 Internships & Co-ops** | **27** roles |
+| **Full-Time Entry / New Grad** | **148** roles (Median disclosed midpoint: **$168,000/yr**) |
+| **2027 Internships & Co-ops** | **25** roles |
 | **Salary Transparency Rate** | **73%** include verified employer pay bands |
-| **Work Mode Split** | 128 On-site · 24 Hybrid · 29 Remote (US) |
+| **Work Mode Split** | 120 On-site · 24 Hybrid · 29 Remote (US) |
 
 ---
 
@@ -66,7 +66,7 @@
 
 ---
 
-## 2027 Software Engineering Internships & Co-ops (27)
+## 2027 Software Engineering Internships & Co-ops (25)
 
 | Company | Role & Details | Location | Disclosed Pay | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -95,12 +95,10 @@
 | **Notion** | [Software Engineering Intern, Frontend (Summer 2027)](https://www.freshcommits.com/job/sync-ashby-notion-43ffba97-b64a-4c6a-ac13-c803253c9413) | York, New York | — | 2026-11-06 | [Direct ATS](https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413) |
 | **Notion** | [Software Engineering Intern, iOS (Summer 2027)](https://www.freshcommits.com/job/sync-ashby-notion-27090d0f-07d3-419b-adaa-837b5e22f947) | York, New York | — | 2026-11-06 | [Direct ATS](https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947) |
 | **Waymo** | [2027 Summer Intern, BS/MS, Software Engineer, Multiverse](https://www.freshcommits.com/job/sync-greenhouse-waymo-8350832) | San Francisco, California, USA | — | 2026-11-06 | [Direct ATS](https://careers.withwaymo.com/jobs?gh_jid=8350832) |
-| **Palantir** | [Software Engineer, Internship - Sovereign AI Systems](https://www.freshcommits.com/job/sync-lever-palantir-cd64bcd4-50bb-4aeb-a135-4e0487ffd312) | York, NY | — | 2026-11-05 | [Direct ATS](https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312) |
-| **Anduril** | [2027 Field Test Engineer Intern](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5268689007) | Costa Mesa, California (+1) | — | 2026-10-19 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5268689007?gh_jid=5268689007) |
 
 ---
 
-## Entry-Level & New Grad Full-Time Roles — 0–2 YoE (154)
+## Entry-Level & New Grad Full-Time Roles — 0–2 YoE (148)
 
 | Company | Role & Details | Location | Disclosed Pay | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |

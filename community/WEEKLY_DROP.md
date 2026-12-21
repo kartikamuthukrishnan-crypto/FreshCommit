@@ -1,27 +1,27 @@
-# Weekly Fresh-Job Drops & Data Insights (2026-12-20)
+# Weekly Fresh-Job Drops & Data Insights (2026-12-21)
 
-Ready-to-post community drops generated automatically from **181 verified active US 0–2 YoE roles** (dead links pruned before generation).
+Ready-to-post community drops generated automatically from **173 verified active US 0–2 YoE roles** (dead links pruned before generation).
 
 ---
 
 ## 1. Reddit Post (r/csMajors / r/cscareerquestions)
 
 **Suggested Title:**
-`[2026-12-20 Data] Analyzed 181 live US Entry-Level & 2027 Intern SWE openings across 41 direct ATS boards (73% disclose pay)`
+`[2026-12-21 Data] Analyzed 173 live US Entry-Level & 2027 Intern SWE openings across 41 direct ATS boards (73% disclose pay)`
 
 **Body (copy & paste):**
 
 ```markdown
-We audit direct employer ATS boards (Greenhouse, Ashby, Lever, SmartRecruiters) every 6 hours for strict 0–2 YoE US software roles and automatically prune 404/closed postings. Here is this week's snapshot (2026-12-20):
+We audit direct employer ATS boards (Greenhouse, Ashby, Lever, SmartRecruiters) every 6 hours for strict 0–2 YoE US software roles and automatically prune 404/closed postings. Here is this week's snapshot (2026-12-21):
 
-### Market Snapshot (2026-12-20)
-- **Active 0–2 YoE US roles:** 181 across 41 companies (42 posted in the last 7 days)
-- **Full-Time New Grad / Entry-Level:** 154 — median disclosed base midpoint: **$168,000/yr**
-- **2027 Internships / Co-ops:** 27
+### Market Snapshot (2026-12-21)
+- **Active 0–2 YoE US roles:** 173 across 41 companies (42 posted in the last 7 days)
+- **Full-Time New Grad / Entry-Level:** 148 — median disclosed base midpoint: **$168,000/yr**
+- **2027 Internships / Co-ops:** 25
 - **Pay transparency:** 73% of live postings include verified salary bands
-- **Work mode split:** 71% On-site · 13% Hybrid · 16% Remote (US)
-- **Most active employers this week:** Anduril (58), Roblox (14), Robinhood (11), Zoox (8), Waymo (7), Twitch (6), Anthropic (6), Palantir (5)
-- **Top requested stack:** Python (100), Go (60), C++ (45), Linux (31), Distributed Systems (28), AWS (26)
+- **Work mode split:** 69% On-site · 14% Hybrid · 17% Remote (US)
+- **Most active employers this week:** Anduril (52), Roblox (13), Robinhood (11), Zoox (8), Waymo (7), Twitch (6), Anthropic (6), Coinbase (5)
+- **Top requested stack:** Python (95), Go (56), C++ (42), Distributed Systems (27), TypeScript (26), Linux (26)
 
 ### 12 Freshest Verified Openings (Direct ATS Links)
 
@@ -40,7 +40,7 @@ We audit direct employer ATS boards (Greenhouse, Ashby, Lever, SmartRecruiters) 
 | Flexport | [Security Engineer, Corporate Security](https://www.freshcommits.com/job/sync-greenhouse-flexport-8489274) | Bellevue, Washington | $144k–$180k/yr | 2026-12-16 |
 | Vercel | [Software Engineer, Full-Stack](https://www.freshcommits.com/job/sync-greenhouse-vercel-6288853004) | Hybrid - San Francisco, New York City | $196k–$294k/yr | 2026-12-16 |
 
-Full searchable list (all 181 roles, updated every 6h with dead-link checks): https://www.freshcommits.com/jobs
+Full searchable list (all 173 roles, updated every 6h with dead-link checks): https://www.freshcommits.com/jobs
 
 Happy to pull salary or wave breakdowns for specific companies/roles if anyone wants them in the comments.
 ```
@@ -50,14 +50,14 @@ Happy to pull salary or wave breakdowns for specific companies/roles if anyone w
 ## 2. LinkedIn Post
 
 ```text
-Weekly US Entry-Level & 2027 SWE Hiring Pulse (2026-12-20)
+Weekly US Entry-Level & 2027 SWE Hiring Pulse (2026-12-21)
 
 We scanned 41 direct employer ATS boards today and filtered strictly for 0–2 YoE engineering roles (removing expired links and senior 3+ YoE clutter).
 
 Here is what the live numbers show right now:
-• 181 verified active roles (42 added in the last 7 days)
-• 154 Full-Time Entry-Level / New Grad roles (median disclosed base midpoint: $168,000/yr)
-• 27 Summer/Spring 2027 Internships
+• 173 verified active roles (42 added in the last 7 days)
+• 148 Full-Time Entry-Level / New Grad roles (median disclosed base midpoint: $168,000/yr)
+• 25 Summer/Spring 2027 Internships
 • 73% publish verified compensation bands
 • Top hiring teams this week: Anduril, Roblox, Robinhood, Zoox, Waymo
 
@@ -68,7 +68,7 @@ Here is what the live numbers show right now:
 → Rubrik — Software Engineering Intern, Summer 2027 (Palo Alto, CA)
 → Bosch — Systems Engineer (Multiple Positions) (REF303729R) (Plymouth, MI)
 
-All 181 verified roles + direct ATS links: https://www.freshcommits.com/jobs
+All 173 verified roles + direct ATS links: https://www.freshcommits.com/jobs
 
 #SoftwareEngineering #NewGrad #EntryLevelJobs #CSInternships #TechHiring
 ```
@@ -78,11 +78,11 @@ All 181 verified roles + direct ATS links: https://www.freshcommits.com/jobs
 ## 3. X / Twitter Drop
 
 ```text
-US 0–2 YoE Tech Hiring Pulse (2026-12-20):
+US 0–2 YoE Tech Hiring Pulse (2026-12-21):
 
-• 181 verified live ATS roles (42 added this week)
-• 154 New Grad / Entry-Level (median disclosed: $168,000/yr)
-• 27 2027 Internships
+• 173 verified live ATS roles (42 added this week)
+• 148 New Grad / Entry-Level (median disclosed: $168,000/yr)
+• 25 2027 Internships
 • 73% disclose salary bands
 
 Freshest drops:
