@@ -10,12 +10,12 @@
 
 | Metric | Verified Value |
 | :--- | :--- |
-| **Active 0–2 YoE Openings** | **166** across **40** employers |
+| **Active 0–2 YoE Openings** | **164** across **40** employers |
 | **Added in Last 7 Days** | **36** fresh openings |
-| **Full-Time Entry / New Grad** | **146** roles (Median disclosed midpoint: **$168,000/yr**) |
-| **2027 Internships & Co-ops** | **20** roles |
+| **Full-Time Entry / New Grad** | **145** roles (Median disclosed midpoint: **$169,000/yr**) |
+| **2027 Internships & Co-ops** | **19** roles |
 | **Salary Transparency Rate** | **77%** include verified employer pay bands |
-| **Work Mode Split** | 112 On-site · 23 Hybrid · 31 Remote (US) |
+| **Work Mode Split** | 111 On-site · 23 Hybrid · 30 Remote (US) |
 
 ---
 
@@ -62,7 +62,7 @@
 
 ---
 
-## 2027 Software Engineering Internships & Co-ops (20)
+## 2027 Software Engineering Internships & Co-ops (19)
 
 | Company | Role & Details | Location | Disclosed Pay | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -84,12 +84,11 @@
 | **Zoox** | [Contract Student Worker - Software Engineer (40hrs/wk)](https://www.freshcommits.com/job/sync-lever-zoox-839d987e-2236-4efe-8753-ee208b8d4e29) | Foster City, CA | — | 2026-11-13 | [Direct ATS](https://jobs.lever.co/zoox/839d987e-2236-4efe-8753-ee208b8d4e29) |
 | **Zoox** | [Data Scientist Intern [Summer 2027]](https://www.freshcommits.com/job/sync-lever-zoox-0f42ac76-3821-4805-8b59-446477d1e1db) | Foster City, CA | — | 2026-11-12 | [Direct ATS](https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db) |
 | **Zoox** | [Contract Student Worker – Firmware Engineer (FW Core System Services)](https://www.freshcommits.com/job/sync-lever-zoox-54be0f19-9a45-466d-89bc-bc72dd3f9d68) | Foster City, CA | — | 2026-11-11 | [Direct ATS](https://jobs.lever.co/zoox/54be0f19-9a45-466d-89bc-bc72dd3f9d68) |
-| **Zoox** | [Contract Student Worker - Software Engineer (20/hrs week)](https://www.freshcommits.com/job/sync-lever-zoox-116fa648-0397-47b5-a7ab-08d7f96594b3) | Foster City, CA | — | 2026-11-11 | [Direct ATS](https://jobs.lever.co/zoox/116fa648-0397-47b5-a7ab-08d7f96594b3) |
 | **Palantir** | [Software Engineer, Intern - Connectivity Platform and Product](https://www.freshcommits.com/job/sync-lever-palantir-eb496d6a-a960-43d3-a09b-e3843052f54e) | Denver, CO | — | 2026-11-10 | [Direct ATS](https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e) |
 
 ---
 
-## Entry-Level & New Grad Full-Time Roles — 0–2 YoE (146)
+## Entry-Level & New Grad Full-Time Roles — 0–2 YoE (145)
 
 | Company | Role & Details | Location | Disclosed Pay | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -160,7 +159,6 @@
 | **Baseten** | [Systems Engineer, Fleet Infrastructure](https://www.freshcommits.com/job/sync-ashby-baseten-3911c239-deab-42e3-b435-eb983ffa11b4) | San Francisco | $200k–$300k/yr | 2026-12-04 | [Direct ATS](https://jobs.ashbyhq.com/baseten/3911c239-deab-42e3-b435-eb983ffa11b4) |
 | **Affirm** | [Software Engineer I, Backend](https://www.freshcommits.com/job/sync-greenhouse-affirm-8222697003) | Remote US | — | 2026-12-04 | [Direct ATS](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
 | **Twitch** | [Software Engineer I, Ads](https://www.freshcommits.com/job/sync-greenhouse-twitch-8971865002) | San Francisco, CA | $127k–$185k/yr | 2026-12-04 | [Direct ATS](https://job-boards.greenhouse.io/twitch/jobs/8971865002) |
-| **Coinbase** | [Software Engineer](https://www.freshcommits.com/job/sync-greenhouse-coinbase-8443733) | Remote - USA | $129k–$152k/yr | 2026-12-04 | [Direct ATS](https://www.coinbase.com/careers/positions/8443733?gh_jid=8443733) |
 | **Anduril** | [Product Data Engineer](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5311919007) | Quincy, Massachusetts | $117k–$154k/yr | 2026-12-04 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5311919007?gh_jid=5311919007) |
 | **Anduril** | [Flight Test Engineer, Rotorcraft](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5316453007) | Costa Mesa, California | $101k–$135k/yr | 2026-12-03 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5316453007?gh_jid=5316453007) |
 | **Reddit** | [Full-Stack Software Engineer, Signals](https://www.freshcommits.com/job/sync-greenhouse-reddit-8415139) | Remote - United States | $191k–$267k/yr | 2026-12-03 | [Direct ATS](https://job-boards.greenhouse.io/reddit/jobs/8415139) |
@@ -233,6 +231,7 @@
 | **Vanta** | [Solutions Engineer, Mid-Market](https://www.freshcommits.com/job/sync-ashby-vanta-383e20b0-b2c5-4c4f-9406-46f0a671a7bc) | Remote (Remote U.S.) | $190k–$224k/yr | 2026-11-10 | [Direct ATS](https://jobs.ashbyhq.com/vanta/383e20b0-b2c5-4c4f-9406-46f0a671a7bc) |
 | **Anduril** | [Manufacturing Test Engineer, Propulsion](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5290308007) | Ashville, Ohio | $114k–$152k/yr | 2026-11-10 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5290308007?gh_jid=5290308007) |
 | **Anduril** | [Development Test Engineer](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5287568007) | Costa Mesa, California | $86k–$149k/yr | 2026-11-09 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5287568007?gh_jid=5287568007) |
+| **Anduril** | [Software Engineer, Sentry Software (Ground Based Air Defense)](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5290228007) | Irvine, California | $167k–$222k/yr | 2026-11-09 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5290228007?gh_jid=5290228007) |
 
 ---
 
