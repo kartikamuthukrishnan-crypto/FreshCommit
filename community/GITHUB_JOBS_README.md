@@ -6,16 +6,16 @@
 
 ---
 
-### Live Market Snapshot (2026-12-21)
+### Live Market Snapshot (2026-12-22)
 
 | Metric | Verified Value |
 | :--- | :--- |
-| **Active 0–2 YoE Openings** | **173** across **41** employers |
-| **Added in Last 7 Days** | **42** fresh openings |
-| **Full-Time Entry / New Grad** | **148** roles (Median disclosed midpoint: **$168,000/yr**) |
-| **2027 Internships & Co-ops** | **25** roles |
-| **Salary Transparency Rate** | **73%** include verified employer pay bands |
-| **Work Mode Split** | 120 On-site · 24 Hybrid · 29 Remote (US) |
+| **Active 0–2 YoE Openings** | **166** across **40** employers |
+| **Added in Last 7 Days** | **36** fresh openings |
+| **Full-Time Entry / New Grad** | **146** roles (Median disclosed midpoint: **$168,000/yr**) |
+| **2027 Internships & Co-ops** | **20** roles |
+| **Salary Transparency Rate** | **77%** include verified employer pay bands |
+| **Work Mode Split** | 112 On-site · 23 Hybrid · 31 Remote (US) |
 
 ---
 
@@ -23,13 +23,15 @@
 
 | Company | Role & Details | Location | Disclosed Pay | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Baseten** | [Security Engineer, Detection and Response](https://www.freshcommits.com/job/sync-ashby-baseten-8bff6ef2-72fe-4369-8e40-bfeb5b0ea91f) | Remote, US | $200k–$300k/yr | 2026-12-21 | [Direct ATS](https://jobs.ashbyhq.com/baseten/8bff6ef2-72fe-4369-8e40-bfeb5b0ea91f) |
+| **Baseten** | [Security Engineer, Product Security](https://www.freshcommits.com/job/sync-ashby-baseten-bb927ddf-d648-4c19-b230-9461d137b01a) | Remote, US | $200k–$300k/yr | 2026-12-21 | [Direct ATS](https://jobs.ashbyhq.com/baseten/bb927ddf-d648-4c19-b230-9461d137b01a) |
+| **Baseten** | [Security Engineer, Infrastructure Security](https://www.freshcommits.com/job/sync-ashby-baseten-3a416e0e-0ff8-428a-bbac-9b35bdd4c0d2) | Remote, US | $200k–$300k/yr | 2026-12-21 | [Direct ATS](https://jobs.ashbyhq.com/baseten/3a416e0e-0ff8-428a-bbac-9b35bdd4c0d2) |
 | **Twitch** | [Software Engineer I, Product Engineering - Discovery & Recommendations](https://www.freshcommits.com/job/sync-greenhouse-twitch-8993679002) | San Francisco, CA | $127k–$185k/yr | 2026-12-18 | [Direct ATS](https://job-boards.greenhouse.io/twitch/jobs/8993679002) |
 | **Twilio** | [Software Engineer (L2) Supernetwork](https://www.freshcommits.com/job/sync-greenhouse-twilio-8494651) | Remote - Estonia | — | 2026-12-18 | [Direct ATS](https://job-boards.greenhouse.io/twilio/jobs/8494651) |
 | **Roblox** | [Software Engineer, Continuous Integration](https://www.freshcommits.com/job/sync-greenhouse-roblox-8448356) | San Mateo, CA | $153k–$201k/yr | 2026-12-18 | [Direct ATS](https://careers.roblox.com/jobs/8448356?gh_jid=8448356) |
 | **Rubrik** | [Software Engineering Intern, Summer 2027](https://www.freshcommits.com/job/sync-greenhouse-rubrik-8187334) | Palo Alto, CA | — | 2026-12-18 | [Direct ATS](https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334) |
 | **Roblox** | [Software Engineer, Creator Content](https://www.freshcommits.com/job/sync-greenhouse-roblox-8475761) | San Mateo, CA | $153k–$201k/yr | 2026-12-18 | [Direct ATS](https://careers.roblox.com/jobs/8475761?gh_jid=8475761) |
 | **Roblox** | [Software Engineer, Account Authentication](https://www.freshcommits.com/job/sync-greenhouse-roblox-8469704) | San Mateo, CA | $153k–$201k/yr | 2026-12-18 | [Direct ATS](https://careers.roblox.com/jobs/8469704?gh_jid=8469704) |
-| **Bosch** | [Systems Engineer (Multiple Positions) (REF303729R)](https://www.freshcommits.com/job/sync-smartrecruiters-boschgroup-744000167942458) | Plymouth, MI | — | 2026-12-18 | [Direct ATS](https://jobs.smartrecruiters.com/BoschGroup/744000167942458-systems-engineer-multiple-positions-ref303729r-) |
 | **ElevenLabs** | [Full-Stack Engineer (Backend Leaning) - Payments Engineering](https://www.freshcommits.com/job/sync-ashby-elevenlabs-e4e0450f-d139-4f8e-b210-2f326a680d90) | Remote, US | — | 2026-12-18 | [Direct ATS](https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90) |
 | **ElevenLabs** | [Full-Stack Engineer (Backend Leaning) - Platform Engineering](https://www.freshcommits.com/job/sync-ashby-elevenlabs-ce3d5a59-fb8c-482b-bc3f-60e44576c5e0) | Remote, US | — | 2026-12-18 | [Direct ATS](https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0) |
 | **GitLab** | [Intermediate Backend Engineer (Python), AI Platform: Evaluations](https://www.freshcommits.com/job/sync-greenhouse-gitlab-8973357002) | Remote (US) | $115k–$194k/yr | 2026-12-18 | [Direct ATS](https://job-boards.greenhouse.io/gitlab/jobs/8973357002) |
@@ -57,16 +59,10 @@
 | **Anduril** | [Actuation Test Engineer](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5327668007) | Costa Mesa, California | $117k–$154k/yr | 2026-12-15 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5327668007?gh_jid=5327668007) |
 | **Reddit** | [Machine Learning Platform Engineer](https://www.freshcommits.com/job/sync-greenhouse-reddit-8486997) | Remote - United States | $186k–$260k/yr | 2026-12-15 | [Direct ATS](https://job-boards.greenhouse.io/reddit/jobs/8486997) |
 | **Robinhood** | [Software Engineer II, Backend](https://www.freshcommits.com/job/sync-greenhouse-robinhood-8477890) | Menlo Park, CA (+1) | $166k–$195k/yr | 2026-12-15 | [Direct ATS](https://boards.greenhouse.io/robinhood/jobs/8477890?t=gh_src=&gh_jid=8477890) |
-| **Palantir** | [Full Stack Software Engineer - Sovereign AI Platform](https://www.freshcommits.com/job/sync-lever-palantir-8ed92b23-7e85-4659-84fb-87229d35632c) | York, NY | $145k–$200k/yr | 2026-12-14 | [Direct ATS](https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c) |
-| **Robinhood** | [Android Engineer, Crypto Core Trading](https://www.freshcommits.com/job/sync-greenhouse-robinhood-8477674) | Menlo Park, CA | $128k–$150k/yr | 2026-12-14 | [Direct ATS](https://boards.greenhouse.io/robinhood/jobs/8477674?t=gh_src=&gh_jid=8477674) |
-| **Databricks** | [AI Engineer – Forward Deployed Engineering (AI FDE)](https://www.freshcommits.com/job/sync-greenhouse-databricks-8410762002) | United States | $182k–$250k/yr | 2026-12-14 | [Direct ATS](https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002) |
-| **Robinhood** | [Data Scientist Product, Corporate Strategy](https://www.freshcommits.com/job/sync-greenhouse-robinhood-8477149) | Menlo Park, CA | $79k–$91k/yr | 2026-12-14 | [Direct ATS](https://boards.greenhouse.io/robinhood/jobs/8477149?t=gh_src=&gh_jid=8477149) |
-| **Robinhood** | [Software Engineer](https://www.freshcommits.com/job/sync-greenhouse-robinhood-8477136) | Menlo Park, CA | $165k–$190k/yr | 2026-12-14 | [Direct ATS](https://boards.greenhouse.io/robinhood/jobs/8477136?t=gh_src=&gh_jid=8477136) |
-| **Robinhood** | [Software Engineer](https://www.freshcommits.com/job/sync-greenhouse-robinhood-8477126) | York, NY | $138k–$158k/yr | 2026-12-14 | [Direct ATS](https://boards.greenhouse.io/robinhood/jobs/8477126?t=gh_src=&gh_jid=8477126) |
 
 ---
 
-## 2027 Software Engineering Internships & Co-ops (25)
+## 2027 Software Engineering Internships & Co-ops (20)
 
 | Company | Role & Details | Location | Disclosed Pay | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -90,24 +86,21 @@
 | **Zoox** | [Contract Student Worker – Firmware Engineer (FW Core System Services)](https://www.freshcommits.com/job/sync-lever-zoox-54be0f19-9a45-466d-89bc-bc72dd3f9d68) | Foster City, CA | — | 2026-11-11 | [Direct ATS](https://jobs.lever.co/zoox/54be0f19-9a45-466d-89bc-bc72dd3f9d68) |
 | **Zoox** | [Contract Student Worker - Software Engineer (20/hrs week)](https://www.freshcommits.com/job/sync-lever-zoox-116fa648-0397-47b5-a7ab-08d7f96594b3) | Foster City, CA | — | 2026-11-11 | [Direct ATS](https://jobs.lever.co/zoox/116fa648-0397-47b5-a7ab-08d7f96594b3) |
 | **Palantir** | [Software Engineer, Intern - Connectivity Platform and Product](https://www.freshcommits.com/job/sync-lever-palantir-eb496d6a-a960-43d3-a09b-e3843052f54e) | Denver, CO | — | 2026-11-10 | [Direct ATS](https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e) |
-| **Waymo** | [2027 Summer Intern, PhD, Machine Learning - Generative World Models & Controllable Simulation](https://www.freshcommits.com/job/sync-greenhouse-waymo-8351210) | Mountain View, California | — | 2026-11-06 | [Direct ATS](https://careers.withwaymo.com/jobs?gh_jid=8351210) |
-| **Waymo** | [2027 Summer Intern, Machine Learning, MS/PhD, Simulation Realism (World Model)](https://www.freshcommits.com/job/sync-greenhouse-waymo-8358262) | Mountain View, California | — | 2026-11-06 | [Direct ATS](https://careers.withwaymo.com/jobs?gh_jid=8358262) |
-| **Notion** | [Software Engineering Intern, Frontend (Summer 2027)](https://www.freshcommits.com/job/sync-ashby-notion-43ffba97-b64a-4c6a-ac13-c803253c9413) | York, New York | — | 2026-11-06 | [Direct ATS](https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413) |
-| **Notion** | [Software Engineering Intern, iOS (Summer 2027)](https://www.freshcommits.com/job/sync-ashby-notion-27090d0f-07d3-419b-adaa-837b5e22f947) | York, New York | — | 2026-11-06 | [Direct ATS](https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947) |
-| **Waymo** | [2027 Summer Intern, BS/MS, Software Engineer, Multiverse](https://www.freshcommits.com/job/sync-greenhouse-waymo-8350832) | San Francisco, California, USA | — | 2026-11-06 | [Direct ATS](https://careers.withwaymo.com/jobs?gh_jid=8350832) |
 
 ---
 
-## Entry-Level & New Grad Full-Time Roles — 0–2 YoE (148)
+## Entry-Level & New Grad Full-Time Roles — 0–2 YoE (146)
 
 | Company | Role & Details | Location | Disclosed Pay | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Baseten** | [Security Engineer, Detection and Response](https://www.freshcommits.com/job/sync-ashby-baseten-8bff6ef2-72fe-4369-8e40-bfeb5b0ea91f) | Remote, US | $200k–$300k/yr | 2026-12-21 | [Direct ATS](https://jobs.ashbyhq.com/baseten/8bff6ef2-72fe-4369-8e40-bfeb5b0ea91f) |
+| **Baseten** | [Security Engineer, Product Security](https://www.freshcommits.com/job/sync-ashby-baseten-bb927ddf-d648-4c19-b230-9461d137b01a) | Remote, US | $200k–$300k/yr | 2026-12-21 | [Direct ATS](https://jobs.ashbyhq.com/baseten/bb927ddf-d648-4c19-b230-9461d137b01a) |
+| **Baseten** | [Security Engineer, Infrastructure Security](https://www.freshcommits.com/job/sync-ashby-baseten-3a416e0e-0ff8-428a-bbac-9b35bdd4c0d2) | Remote, US | $200k–$300k/yr | 2026-12-21 | [Direct ATS](https://jobs.ashbyhq.com/baseten/3a416e0e-0ff8-428a-bbac-9b35bdd4c0d2) |
 | **Twitch** | [Software Engineer I, Product Engineering - Discovery & Recommendations](https://www.freshcommits.com/job/sync-greenhouse-twitch-8993679002) | San Francisco, CA | $127k–$185k/yr | 2026-12-18 | [Direct ATS](https://job-boards.greenhouse.io/twitch/jobs/8993679002) |
 | **Twilio** | [Software Engineer (L2) Supernetwork](https://www.freshcommits.com/job/sync-greenhouse-twilio-8494651) | Remote - Estonia | — | 2026-12-18 | [Direct ATS](https://job-boards.greenhouse.io/twilio/jobs/8494651) |
 | **Roblox** | [Software Engineer, Continuous Integration](https://www.freshcommits.com/job/sync-greenhouse-roblox-8448356) | San Mateo, CA | $153k–$201k/yr | 2026-12-18 | [Direct ATS](https://careers.roblox.com/jobs/8448356?gh_jid=8448356) |
 | **Roblox** | [Software Engineer, Creator Content](https://www.freshcommits.com/job/sync-greenhouse-roblox-8475761) | San Mateo, CA | $153k–$201k/yr | 2026-12-18 | [Direct ATS](https://careers.roblox.com/jobs/8475761?gh_jid=8475761) |
 | **Roblox** | [Software Engineer, Account Authentication](https://www.freshcommits.com/job/sync-greenhouse-roblox-8469704) | San Mateo, CA | $153k–$201k/yr | 2026-12-18 | [Direct ATS](https://careers.roblox.com/jobs/8469704?gh_jid=8469704) |
-| **Bosch** | [Systems Engineer (Multiple Positions) (REF303729R)](https://www.freshcommits.com/job/sync-smartrecruiters-boschgroup-744000167942458) | Plymouth, MI | — | 2026-12-18 | [Direct ATS](https://jobs.smartrecruiters.com/BoschGroup/744000167942458-systems-engineer-multiple-positions-ref303729r-) |
 | **ElevenLabs** | [Full-Stack Engineer (Backend Leaning) - Payments Engineering](https://www.freshcommits.com/job/sync-ashby-elevenlabs-e4e0450f-d139-4f8e-b210-2f326a680d90) | Remote, US | — | 2026-12-18 | [Direct ATS](https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90) |
 | **ElevenLabs** | [Full-Stack Engineer (Backend Leaning) - Platform Engineering](https://www.freshcommits.com/job/sync-ashby-elevenlabs-ce3d5a59-fb8c-482b-bc3f-60e44576c5e0) | Remote, US | — | 2026-12-18 | [Direct ATS](https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0) |
 | **GitLab** | [Intermediate Backend Engineer (Python), AI Platform: Evaluations](https://www.freshcommits.com/job/sync-greenhouse-gitlab-8973357002) | Remote (US) | $115k–$194k/yr | 2026-12-18 | [Direct ATS](https://job-boards.greenhouse.io/gitlab/jobs/8973357002) |
@@ -233,7 +226,6 @@
 | **Baseten** | [Software Engineer, Cloud Platform](https://www.freshcommits.com/job/sync-ashby-baseten-bbf1b1a9-c90e-438d-8e5c-2bac67cc8df0) | San Francisco | $165k–$330k/yr | 2026-11-14 | [Direct ATS](https://jobs.ashbyhq.com/baseten/bbf1b1a9-c90e-438d-8e5c-2bac67cc8df0) |
 | **Ramp** | [Software Engineer, Fullstack, Spend Controls](https://www.freshcommits.com/job/sync-ashby-ramp-6e717b06-6613-42ad-a1ee-f852a305fa37) | York, NY (HQ) | $172k–$240k/yr | 2026-11-13 | [Direct ATS](https://jobs.ashbyhq.com/ramp/6e717b06-6613-42ad-a1ee-f852a305fa37) |
 | **Klaviyo** | [Software Engineer II - Flows Experience](https://www.freshcommits.com/job/sync-greenhouse-klaviyo-8199437003) | Boston, MA | $116k–$174k/yr | 2026-11-12 | [Direct ATS](https://www.klaviyo.com/careers/jobs/8199437003?gh_jid=8199437003) |
-| **Anduril** | [Software Engineer, AI](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5293883007) | Costa Mesa, California | $167k–$222k/yr | 2026-11-12 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5293883007?gh_jid=5293883007) |
 | **Dropbox** | [Application Security Engineer](https://www.freshcommits.com/job/sync-greenhouse-dropbox-8328511) | Remote - US: Select locations | $194k–$262k/yr | 2026-11-12 | [Direct ATS](https://jobs.dropbox.com/listing/8328511?gh_jid=8328511) |
 | **MongoDB** | [Software Engineer 3](https://www.freshcommits.com/job/sync-greenhouse-mongodb-8348102) | York City | $106k–$209k/yr | 2026-11-12 | [Direct ATS](https://www.mongodb.com/careers/job/?gh_jid=8348102) |
 | **Rubrik** | [Software Engineer - Virtual Platform](https://www.freshcommits.com/job/sync-greenhouse-rubrik-8351288) | Palo Alto, CA | $131k–$197k/yr | 2026-11-11 | [Direct ATS](https://www.rubrik.com/company/careers/departments/job.8351288?gh_jid=8351288) |
@@ -241,7 +233,6 @@
 | **Vanta** | [Solutions Engineer, Mid-Market](https://www.freshcommits.com/job/sync-ashby-vanta-383e20b0-b2c5-4c4f-9406-46f0a671a7bc) | Remote (Remote U.S.) | $190k–$224k/yr | 2026-11-10 | [Direct ATS](https://jobs.ashbyhq.com/vanta/383e20b0-b2c5-4c4f-9406-46f0a671a7bc) |
 | **Anduril** | [Manufacturing Test Engineer, Propulsion](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5290308007) | Ashville, Ohio | $114k–$152k/yr | 2026-11-10 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5290308007?gh_jid=5290308007) |
 | **Anduril** | [Development Test Engineer](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5287568007) | Costa Mesa, California | $86k–$149k/yr | 2026-11-09 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5287568007?gh_jid=5287568007) |
-| **Anduril** | [Software Engineer, Sentry Software (Ground Based Air Defense)](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5290228007) | Irvine, California | $167k–$222k/yr | 2026-11-09 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5290228007?gh_jid=5290228007) |
 
 ---
 
