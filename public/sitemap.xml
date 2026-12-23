@@ -438,6 +438,30 @@
 
   <!-- Verified Job Postings (Google Search & Google for Jobs Direct Indexing) -->
   <url>
+    <loc>https://www.freshcommits.com/job/sync-greenhouse-databricks-8975456002</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.freshcommits.com/job/sync-ashby-pinecone-0996893f-3913-42d9-9554-a12dcb4ec992</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.freshcommits.com/job/sync-greenhouse-lyft-8995808002</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.freshcommits.com/job/sync-greenhouse-lyft-8995781002</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
     <loc>https://www.freshcommits.com/job/sync-greenhouse-chime-8662237002</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
@@ -475,12 +499,6 @@
   </url>
   <url>
     <loc>https://www.freshcommits.com/job/sync-greenhouse-waymo-8508232</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://www.freshcommits.com/job/sync-smartrecruiters-boschgroup-744000168532854</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
@@ -828,12 +846,6 @@
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://www.freshcommits.com/job/sync-greenhouse-coinbase-8447396</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
     <loc>https://www.freshcommits.com/job/sync-greenhouse-waymo-8464008</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
@@ -853,12 +865,6 @@
   </url>
   <url>
     <loc>https://www.freshcommits.com/job/sync-greenhouse-waymo-8458106</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://www.freshcommits.com/job/sync-greenhouse-waymo-8458009</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
