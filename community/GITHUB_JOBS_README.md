@@ -6,16 +6,16 @@
 
 ---
 
-### Live Market Snapshot (2026-12-23)
+### Live Market Snapshot (2026-12-24)
 
 | Metric | Verified Value |
 | :--- | :--- |
-| **Active 0–2 YoE Openings** | **169** across **43** employers |
-| **Added in Last 7 Days** | **35** fresh openings |
-| **Full-Time Entry / New Grad** | **151** roles (Median disclosed midpoint: **$168,000/yr**) |
+| **Active 0–2 YoE Openings** | **168** across **43** employers |
+| **Added in Last 7 Days** | **28** fresh openings |
+| **Full-Time Entry / New Grad** | **150** roles (Median disclosed midpoint: **$168,000/yr**) |
 | **2027 Internships & Co-ops** | **18** roles |
 | **Salary Transparency Rate** | **78%** include verified employer pay bands |
-| **Work Mode Split** | 118 On-site · 23 Hybrid · 28 Remote (US) |
+| **Work Mode Split** | 117 On-site · 23 Hybrid · 28 Remote (US) |
 
 ---
 
@@ -51,13 +51,6 @@
 | **Anduril** | [Associate Systems Security Engineer, Program Protection](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5330155007) | Costa Mesa, California | $117k–$154k/yr | 2026-12-17 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5330155007?gh_jid=5330155007) |
 | **Anduril** | [Mission Software Engineer, C++](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5326074007) | Costa Mesa, California | $132k–$222k/yr | 2026-12-17 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5326074007?gh_jid=5326074007) |
 | **Palantir** | [Software Engineer - Connectivity Platform and Product](https://www.freshcommits.com/job/sync-lever-palantir-3fad64c5-8560-483b-a73e-c34dec2fda7b) | York, NY | $135k–$200k/yr | 2026-12-17 | [Direct ATS](https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b) |
-| **Roblox** | [Software Engineer, Subscriptions](https://www.freshcommits.com/job/sync-greenhouse-roblox-8431246) | San Mateo, CA | $153k–$201k/yr | 2026-12-16 | [Direct ATS](https://careers.roblox.com/jobs/8431246?gh_jid=8431246) |
-| **Anduril** | [2027 Software Engineer Intern - Connected Warfare](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5275839007) | Washington, District of Columbia | — | 2026-12-16 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007) |
-| **Flexport** | [Security Engineer, Corporate Security](https://www.freshcommits.com/job/sync-greenhouse-flexport-8489274) | Bellevue, Washington | $144k–$180k/yr | 2026-12-16 | [Direct ATS](https://job-boards.greenhouse.io/flexport/jobs/8489274) |
-| **Flexport** | [Security Engineer, Product Security](https://www.freshcommits.com/job/sync-greenhouse-flexport-8490141) | Bellevue, Washington | $144k–$180k/yr | 2026-12-16 | [Direct ATS](https://job-boards.greenhouse.io/flexport/jobs/8490141) |
-| **Vercel** | [Software Engineer, Full-Stack](https://www.freshcommits.com/job/sync-greenhouse-vercel-6288853004) | Hybrid - San Francisco, New York City | $196k–$294k/yr | 2026-12-16 | [Direct ATS](https://job-boards.greenhouse.io/vercel/jobs/6288853004) |
-| **Coinbase** | [Software Engineer (Prime Spot)](https://www.freshcommits.com/job/sync-greenhouse-coinbase-8401028) | Remote - USA | $152k–$179k/yr | 2026-12-16 | [Direct ATS](https://www.coinbase.com/careers/positions/8401028?gh_jid=8401028) |
-| **Anduril** | [Integration & Test Engineer, Mechanical](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5322099007) | Costa Mesa, California | $147k–$196k/yr | 2026-12-16 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5322099007?gh_jid=5322099007) |
 
 ---
 
@@ -86,7 +79,7 @@
 
 ---
 
-## Entry-Level & New Grad Full-Time Roles — 0–2 YoE (151)
+## Entry-Level & New Grad Full-Time Roles — 0–2 YoE (150)
 
 | Company | Role & Details | Location | Disclosed Pay | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
