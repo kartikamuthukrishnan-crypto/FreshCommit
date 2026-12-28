@@ -6,16 +6,16 @@
 
 ---
 
-### Live Market Snapshot (2026-12-27)
+### Live Market Snapshot (2026-12-28)
 
 | Metric | Verified Value |
 | :--- | :--- |
-| **Active 0–2 YoE Openings** | **166** across **42** employers |
+| **Active 0–2 YoE Openings** | **162** across **41** employers |
 | **Added in Last 7 Days** | **21** fresh openings |
-| **Full-Time Entry / New Grad** | **150** roles (Median disclosed midpoint: **$166,677/yr**) |
-| **2027 Internships & Co-ops** | **16** roles |
+| **Full-Time Entry / New Grad** | **147** roles (Median disclosed midpoint: **$167,500/yr**) |
+| **2027 Internships & Co-ops** | **15** roles |
 | **Salary Transparency Rate** | **78%** include verified employer pay bands |
-| **Work Mode Split** | 117 On-site · 20 Hybrid · 29 Remote (US) |
+| **Work Mode Split** | 115 On-site · 19 Hybrid · 28 Remote (US) |
 
 ---
 
@@ -47,7 +47,7 @@
 
 ---
 
-## 2027 Software Engineering Internships & Co-ops (16)
+## 2027 Software Engineering Internships & Co-ops (15)
 
 | Company | Role & Details | Location | Disclosed Pay | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -66,11 +66,10 @@
 | **Anduril** | [2027 Business Systems Engineer Intern](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5300647007) | Costa Mesa, California | — | 2026-11-18 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5300647007?gh_jid=5300647007) |
 | **Anduril** | [2027 Machine Learning Engineer Intern](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5274037007) | Santa Ana, California | — | 2026-11-17 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5274037007?gh_jid=5274037007) |
 | **Zoox** | [Contract Student Worker - Software Engineer (40hrs/wk)](https://www.freshcommits.com/job/sync-lever-zoox-839d987e-2236-4efe-8753-ee208b8d4e29) | Foster City, CA | — | 2026-11-13 | [Direct ATS](https://jobs.lever.co/zoox/839d987e-2236-4efe-8753-ee208b8d4e29) |
-| **Zoox** | [Data Scientist Intern [Summer 2027]](https://www.freshcommits.com/job/sync-lever-zoox-0f42ac76-3821-4805-8b59-446477d1e1db) | Foster City, CA | — | 2026-11-12 | [Direct ATS](https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db) |
 
 ---
 
-## Entry-Level & New Grad Full-Time Roles — 0–2 YoE (150)
+## Entry-Level & New Grad Full-Time Roles — 0–2 YoE (147)
 
 | Company | Role & Details | Location | Disclosed Pay | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
