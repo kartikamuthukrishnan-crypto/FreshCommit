@@ -202,12 +202,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.freshcommits.com/insights/greenhouse-ashby-lever-ats-guide-junior-swe</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://www.freshcommits.com/insights/fortune-500-consulting-enterprise-entry-level-swe-2026</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -245,6 +239,12 @@
   </url>
   <url>
     <loc>https://www.freshcommits.com/insights/how-to-get-entry-level-software-engineer-job-at-google</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.freshcommits.com/insights/greenhouse-ashby-lever-ats-guide-junior-swe</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -445,6 +445,12 @@
   <!-- Verified Job Postings (Google Search & Google for Jobs Direct Indexing) -->
   <url>
     <loc>https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5338895007</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5338887007</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
