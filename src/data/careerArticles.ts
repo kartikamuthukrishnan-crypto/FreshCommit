@@ -63,8 +63,10 @@ import { SOFTWARE_ENGINEERING_INTERNSHIP_2027_ARTICLE } from './articles/softwar
 import { SOFTWARE_ENGINEER_EMPLOYMENT_GAP_ARTICLE } from './articles/softwareEngineerEmploymentGapArticle';
 import { GOOGLE_ENTRY_LEVEL_SWE_GUIDE_ARTICLE } from './articles/googleEntryLevelSweGuideArticle';
 import { DEFENSE_TECH_SECURITY_CLEARANCE_SWE_ARTICLE } from './articles/defenseTechSecurityClearanceSweArticle';
+import { GREENHOUSE_ASHBY_LEVER_ATS_GUIDE_ARTICLE } from './articles/greenhouseAshbyLeverAtsGuideArticle';
 
 export const CAREER_ARTICLES: CareerArticle[] = [
+  GREENHOUSE_ASHBY_LEVER_ATS_GUIDE_ARTICLE,
   DEFENSE_TECH_SECURITY_CLEARANCE_SWE_ARTICLE,
   GOOGLE_ENTRY_LEVEL_SWE_GUIDE_ARTICLE,
   SOFTWARE_ENGINEER_EMPLOYMENT_GAP_ARTICLE,
