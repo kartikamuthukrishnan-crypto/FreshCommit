@@ -6,16 +6,16 @@
 
 ---
 
-### Live Market Snapshot (2026-12-29)
+### Live Market Snapshot (2026-12-30)
 
 | Metric | Verified Value |
 | :--- | :--- |
-| **Active 0–2 YoE Openings** | **161** across **41** employers |
-| **Added in Last 7 Days** | **21** fresh openings |
-| **Full-Time Entry / New Grad** | **147** roles (Median disclosed midpoint: **$165,853/yr**) |
+| **Active 0–2 YoE Openings** | **163** across **41** employers |
+| **Added in Last 7 Days** | **14** fresh openings |
+| **Full-Time Entry / New Grad** | **149** roles (Median disclosed midpoint: **$165,000/yr**) |
 | **2027 Internships & Co-ops** | **14** roles |
 | **Salary Transparency Rate** | **79%** include verified employer pay bands |
-| **Work Mode Split** | 115 On-site · 18 Hybrid · 28 Remote (US) |
+| **Work Mode Split** | 118 On-site · 17 Hybrid · 28 Remote (US) |
 
 ---
 
@@ -23,6 +23,10 @@
 
 | Company | Role & Details | Location | Disclosed Pay | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Robinhood** | [Backend Software Engineer, Credit Cards & Banking](https://www.freshcommits.com/job/sync-greenhouse-robinhood-8486080) | Bellevue, WA (+2) | $166k–$195k/yr | 2026-12-30 | [Direct ATS](https://boards.greenhouse.io/robinhood/jobs/8486080?t=gh_src=&gh_jid=8486080) |
+| **Lyft** | [Software Engineer](https://www.freshcommits.com/job/sync-greenhouse-lyft-9003112002) | York, NY | $138k–$160k/yr | 2026-12-30 | [Direct ATS](https://app.careerpuck.com/job-board/lyft/job/9003112002?gh_jid=9003112002) |
+| **Lyft** | [Software Engineer](https://www.freshcommits.com/job/sync-greenhouse-lyft-9003104002) | San Francisco, CA | $138k–$162k/yr | 2026-12-30 | [Direct ATS](https://app.careerpuck.com/job-board/lyft/job/9003104002?gh_jid=9003104002) |
+| **Lyft** | [Data Scientist](https://www.freshcommits.com/job/sync-greenhouse-lyft-9003096002) | Seattle, WA | $130k–$172k/yr | 2026-12-30 | [Direct ATS](https://app.careerpuck.com/job-board/lyft/job/9003096002?gh_jid=9003096002) |
 | **Anduril** | [Quality Systems Engineer, Radar Systems](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5338895007) | Fort Collins, Colorado | $101k–$133k/yr | 2026-12-28 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5338895007?gh_jid=5338895007) |
 | **Anduril** | [Software Production Engineer, Radar Systems](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5338887007) | Fort Collins, Colorado | $144k–$192k/yr | 2026-12-28 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5338887007?gh_jid=5338887007) |
 | **Anduril** | [Production Software Engineer, Radar Systems](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5338885007) | Fort Collins, Colorado | $144k–$192k/yr | 2026-12-28 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5338885007?gh_jid=5338885007) |
@@ -33,17 +37,6 @@
 | **Anduril** | [Camera Test Engineer](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5335796007) | Waltham, Massachusetts | $101k–$135k/yr | 2026-12-23 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5335796007?gh_jid=5335796007) |
 | **Chime** | [Software Engineer, Membership Experience](https://www.freshcommits.com/job/sync-greenhouse-chime-8662237002) | San Francisco, CA, USA | $133k–$184k/yr | 2026-12-23 | [Direct ATS](https://boards.greenhouse.io/chime/jobs/8662237002?gh_jid=8662237002) |
 | **Twilio** | [Software Engineer (L3)](https://www.freshcommits.com/job/sync-greenhouse-twilio-8476928) | Remote - US | $145k–$163k/yr | 2026-12-23 | [Direct ATS](https://job-boards.greenhouse.io/twilio/jobs/8476928) |
-| **Anduril** | [Site Reliability Engineer](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5335227007) | Waltham, Massachusetts | $124k–$164k/yr | 2026-12-22 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5335227007?gh_jid=5335227007) |
-| **Anduril** | [Deployed Site Reliability Engineer](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5335226007) | Waltham, Massachusetts | $124k–$164k/yr | 2026-12-22 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5335226007?gh_jid=5335226007) |
-| **Anduril** | [Software Engineer, Sensor Fusion](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5335073007) | Broomfield, Colorado (+1) | $111k–$147k/yr | 2026-12-22 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5335073007?gh_jid=5335073007) |
-| **Anduril** | [Software Engineer, C++](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5335070007) | Broomfield, Colorado (+1) | $111k–$147k/yr | 2026-12-22 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5335070007?gh_jid=5335070007) |
-| **Anduril** | [Software Engineer, Battlespace Awareness](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5335065007) | Broomfield, Colorado (+1) | $111k–$147k/yr | 2026-12-22 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5335065007?gh_jid=5335065007) |
-| **Anduril** | [Scientific Software Engineer](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5335058007) | Broomfield, Colorado (+1) | $111k–$147k/yr | 2026-12-22 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5335058007?gh_jid=5335058007) |
-| **Anduril** | [Software Engineer, Tracking](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5335053007) | Broomfield, Colorado (+1) | $127k–$170k/yr | 2026-12-22 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5335053007?gh_jid=5335053007) |
-| **Anduril** | [Software Engineer, Target Tracking](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5335051007) | Broomfield, Colorado (+1) | $127k–$170k/yr | 2026-12-22 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5335051007?gh_jid=5335051007) |
-| **Anduril** | [Algorithm Developer, Tracking Systems](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5335034007) | Broomfield, Colorado (+1) | $127k–$170k/yr | 2026-12-22 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5335034007?gh_jid=5335034007) |
-| **Anduril** | [Software Engineer, Air & Missile Defense](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5334979007) | Huntsville, Alabama | $165k–$218k/yr | 2026-12-22 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5334979007?gh_jid=5334979007) |
-| **Waymo** | [2027 Summer Intern, MS/PhD, Machine Learning Intern](https://www.freshcommits.com/job/sync-greenhouse-waymo-8508232) | Mountain View, California | — | 2026-12-22 | [Direct ATS](https://careers.withwaymo.com/jobs?gh_jid=8508232) |
 
 ---
 
@@ -68,10 +61,14 @@
 
 ---
 
-## Entry-Level & New Grad Full-Time Roles — 0–2 YoE (147)
+## Entry-Level & New Grad Full-Time Roles — 0–2 YoE (149)
 
 | Company | Role & Details | Location | Disclosed Pay | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Robinhood** | [Backend Software Engineer, Credit Cards & Banking](https://www.freshcommits.com/job/sync-greenhouse-robinhood-8486080) | Bellevue, WA (+2) | $166k–$195k/yr | 2026-12-30 | [Direct ATS](https://boards.greenhouse.io/robinhood/jobs/8486080?t=gh_src=&gh_jid=8486080) |
+| **Lyft** | [Software Engineer](https://www.freshcommits.com/job/sync-greenhouse-lyft-9003112002) | York, NY | $138k–$160k/yr | 2026-12-30 | [Direct ATS](https://app.careerpuck.com/job-board/lyft/job/9003112002?gh_jid=9003112002) |
+| **Lyft** | [Software Engineer](https://www.freshcommits.com/job/sync-greenhouse-lyft-9003104002) | San Francisco, CA | $138k–$162k/yr | 2026-12-30 | [Direct ATS](https://app.careerpuck.com/job-board/lyft/job/9003104002?gh_jid=9003104002) |
+| **Lyft** | [Data Scientist](https://www.freshcommits.com/job/sync-greenhouse-lyft-9003096002) | Seattle, WA | $130k–$172k/yr | 2026-12-30 | [Direct ATS](https://app.careerpuck.com/job-board/lyft/job/9003096002?gh_jid=9003096002) |
 | **Anduril** | [Quality Systems Engineer, Radar Systems](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5338895007) | Fort Collins, Colorado | $101k–$133k/yr | 2026-12-28 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5338895007?gh_jid=5338895007) |
 | **Anduril** | [Software Production Engineer, Radar Systems](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5338887007) | Fort Collins, Colorado | $144k–$192k/yr | 2026-12-28 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5338887007?gh_jid=5338887007) |
 | **Anduril** | [Production Software Engineer, Radar Systems](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5338885007) | Fort Collins, Colorado | $144k–$192k/yr | 2026-12-28 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5338885007?gh_jid=5338885007) |
@@ -122,7 +119,6 @@
 | **Anduril** | [Software Engineer](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5327905007) | Broomfield, Colorado (+1) | $123k–$162k/yr | 2026-12-15 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5327905007?gh_jid=5327905007) |
 | **Anduril** | [Electro Optical Test Engineer](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5327483007) | Waltham, Massachusetts | $101k–$135k/yr | 2026-12-15 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5327483007?gh_jid=5327483007) |
 | **Cohere** | [Forward Deployed Engineer, Agentic Platform](https://www.freshcommits.com/job/sync-ashby-cohere-1fa01a03-9253-4f62-8f10-0fe368b38cb9) | San Francisco | $175k–$385k/yr | 2026-12-15 | [Direct ATS](https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9) |
-| **Anduril** | [Software Engineer, Radar](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5327747007) | Broomfield, Colorado (+1) | $144k–$192k/yr | 2026-12-15 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5327747007?gh_jid=5327747007) |
 | **Anduril** | [Actuation Test Engineer](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5327668007) | Costa Mesa, California | $117k–$154k/yr | 2026-12-15 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5327668007?gh_jid=5327668007) |
 | **Reddit** | [Machine Learning Platform Engineer](https://www.freshcommits.com/job/sync-greenhouse-reddit-8486997) | Remote - United States | $186k–$260k/yr | 2026-12-15 | [Direct ATS](https://job-boards.greenhouse.io/reddit/jobs/8486997) |
 | **Robinhood** | [Software Engineer II, Backend](https://www.freshcommits.com/job/sync-greenhouse-robinhood-8477890) | Menlo Park, CA (+1) | $166k–$195k/yr | 2026-12-15 | [Direct ATS](https://boards.greenhouse.io/robinhood/jobs/8477890?t=gh_src=&gh_jid=8477890) |
@@ -209,9 +205,6 @@
 | **Ramp** | [Software Engineer, Backend, AI Ventures](https://www.freshcommits.com/job/sync-ashby-ramp-3cfbf693-58e3-423f-87a8-a93dbd0839b0) | York, NY (HQ) | $204k–$330k/yr | 2026-11-17 | [Direct ATS](https://jobs.ashbyhq.com/ramp/3cfbf693-58e3-423f-87a8-a93dbd0839b0) |
 | **Roblox** | [Software Engineer, Communication Safety](https://www.freshcommits.com/job/sync-greenhouse-roblox-8386848) | San Mateo, CA | $153k–$197k/yr | 2026-11-17 | [Direct ATS](https://careers.roblox.com/jobs/8386848?gh_jid=8386848) |
 | **Anduril** | [Vulnerability Security Engineer](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5298282007) | Remote, US | $114k–$196k/yr | 2026-11-17 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5298282007?gh_jid=5298282007) |
-| **Anduril** | [Vulnerability Security Engineer](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5298280007) | Washington, District of Columbia | $147k–$196k/yr | 2026-11-17 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5298280007?gh_jid=5298280007) |
-| **Anduril** | [Vulnerability Security Engineer](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5296309007) | Costa Mesa, California | $147k–$196k/yr | 2026-11-17 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5296309007?gh_jid=5296309007) |
-| **ElevenLabs** | [Full-Stack Engineer - ElevenMusic](https://www.freshcommits.com/job/sync-ashby-elevenlabs-0547cf3a-856f-4db2-8307-73db634c4096) | Remote, US | — | 2026-11-17 | [Direct ATS](https://jobs.ashbyhq.com/ElevenLabs/0547cf3a-856f-4db2-8307-73db634c4096) |
 
 ---
 
