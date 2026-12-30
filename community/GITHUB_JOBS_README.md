@@ -10,12 +10,12 @@
 
 | Metric | Verified Value |
 | :--- | :--- |
-| **Active 0–2 YoE Openings** | **163** across **41** employers |
-| **Added in Last 7 Days** | **14** fresh openings |
-| **Full-Time Entry / New Grad** | **149** roles (Median disclosed midpoint: **$165,000/yr**) |
+| **Active 0–2 YoE Openings** | **164** across **41** employers |
+| **Added in Last 7 Days** | **15** fresh openings |
+| **Full-Time Entry / New Grad** | **150** roles (Median disclosed midpoint: **$165,000/yr**) |
 | **2027 Internships & Co-ops** | **14** roles |
 | **Salary Transparency Rate** | **79%** include verified employer pay bands |
-| **Work Mode Split** | 118 On-site · 17 Hybrid · 28 Remote (US) |
+| **Work Mode Split** | 118 On-site · 17 Hybrid · 29 Remote (US) |
 
 ---
 
@@ -23,6 +23,7 @@
 
 | Company | Role & Details | Location | Disclosed Pay | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Roblox** | [Technical Developer Support Specialist, Jumpstart (Part-Time Contract)](https://www.freshcommits.com/job/sync-greenhouse-roblox-8493017) | Remote, US | — | 2026-12-30 | [Direct ATS](https://careers.roblox.com/jobs/8493017?gh_jid=8493017) |
 | **Robinhood** | [Backend Software Engineer, Credit Cards & Banking](https://www.freshcommits.com/job/sync-greenhouse-robinhood-8486080) | Bellevue, WA (+2) | $166k–$195k/yr | 2026-12-30 | [Direct ATS](https://boards.greenhouse.io/robinhood/jobs/8486080?t=gh_src=&gh_jid=8486080) |
 | **Lyft** | [Software Engineer](https://www.freshcommits.com/job/sync-greenhouse-lyft-9003112002) | York, NY | $138k–$160k/yr | 2026-12-30 | [Direct ATS](https://app.careerpuck.com/job-board/lyft/job/9003112002?gh_jid=9003112002) |
 | **Lyft** | [Software Engineer](https://www.freshcommits.com/job/sync-greenhouse-lyft-9003104002) | San Francisco, CA | $138k–$162k/yr | 2026-12-30 | [Direct ATS](https://app.careerpuck.com/job-board/lyft/job/9003104002?gh_jid=9003104002) |
@@ -61,10 +62,11 @@
 
 ---
 
-## Entry-Level & New Grad Full-Time Roles — 0–2 YoE (149)
+## Entry-Level & New Grad Full-Time Roles — 0–2 YoE (150)
 
 | Company | Role & Details | Location | Disclosed Pay | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Roblox** | [Technical Developer Support Specialist, Jumpstart (Part-Time Contract)](https://www.freshcommits.com/job/sync-greenhouse-roblox-8493017) | Remote, US | — | 2026-12-30 | [Direct ATS](https://careers.roblox.com/jobs/8493017?gh_jid=8493017) |
 | **Robinhood** | [Backend Software Engineer, Credit Cards & Banking](https://www.freshcommits.com/job/sync-greenhouse-robinhood-8486080) | Bellevue, WA (+2) | $166k–$195k/yr | 2026-12-30 | [Direct ATS](https://boards.greenhouse.io/robinhood/jobs/8486080?t=gh_src=&gh_jid=8486080) |
 | **Lyft** | [Software Engineer](https://www.freshcommits.com/job/sync-greenhouse-lyft-9003112002) | York, NY | $138k–$160k/yr | 2026-12-30 | [Direct ATS](https://app.careerpuck.com/job-board/lyft/job/9003112002?gh_jid=9003112002) |
 | **Lyft** | [Software Engineer](https://www.freshcommits.com/job/sync-greenhouse-lyft-9003104002) | San Francisco, CA | $138k–$162k/yr | 2026-12-30 | [Direct ATS](https://app.careerpuck.com/job-board/lyft/job/9003104002?gh_jid=9003104002) |
@@ -204,7 +206,6 @@
 | **Twilio** | [Developer Evangelist](https://www.freshcommits.com/job/sync-greenhouse-twilio-8396809) | Remote - US | $131k–$164k/yr | 2026-11-17 | [Direct ATS](https://job-boards.greenhouse.io/twilio/jobs/8396809) |
 | **Ramp** | [Software Engineer, Backend, AI Ventures](https://www.freshcommits.com/job/sync-ashby-ramp-3cfbf693-58e3-423f-87a8-a93dbd0839b0) | York, NY (HQ) | $204k–$330k/yr | 2026-11-17 | [Direct ATS](https://jobs.ashbyhq.com/ramp/3cfbf693-58e3-423f-87a8-a93dbd0839b0) |
 | **Roblox** | [Software Engineer, Communication Safety](https://www.freshcommits.com/job/sync-greenhouse-roblox-8386848) | San Mateo, CA | $153k–$197k/yr | 2026-11-17 | [Direct ATS](https://careers.roblox.com/jobs/8386848?gh_jid=8386848) |
-| **Anduril** | [Vulnerability Security Engineer](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5298282007) | Remote, US | $114k–$196k/yr | 2026-11-17 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5298282007?gh_jid=5298282007) |
 
 ---
 
