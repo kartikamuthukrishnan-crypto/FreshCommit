@@ -10,12 +10,12 @@
 
 | Metric | Verified Value |
 | :--- | :--- |
-| **Active 0–2 YoE Openings** | **164** across **41** employers |
-| **Added in Last 7 Days** | **9** fresh openings |
-| **Full-Time Entry / New Grad** | **149** roles (Median disclosed midpoint: **$165,000/yr**) |
+| **Active 0–2 YoE Openings** | **164** across **40** employers |
+| **Added in Last 7 Days** | **10** fresh openings |
+| **Full-Time Entry / New Grad** | **149** roles (Median disclosed midpoint: **$165,427/yr**) |
 | **2027 Internships & Co-ops** | **15** roles |
 | **Salary Transparency Rate** | **78%** include verified employer pay bands |
-| **Work Mode Split** | 118 On-site · 17 Hybrid · 29 Remote (US) |
+| **Work Mode Split** | 117 On-site · 17 Hybrid · 30 Remote (US) |
 
 ---
 
@@ -23,6 +23,7 @@
 
 | Company | Role & Details | Location | Disclosed Pay | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Dropbox** | [Infrastructure Software Engineer, Fleet Automation](https://www.freshcommits.com/job/sync-greenhouse-dropbox-8522670) | Remote - US: Select locations | $184k–$248k/yr | 2026-12-31 | [Direct ATS](https://jobs.dropbox.com/listing/8522670?gh_jid=8522670) |
 | **Nuro** | [2027 Summer Intern, Embedded Software Engineer](https://www.freshcommits.com/job/sync-greenhouse-nuro-8470421) | Mountain View, California (HQ) | — | 2026-12-31 | [Direct ATS](https://nuro.ai/careersitem?gh_jid=8470421) |
 | **Roblox** | [Technical Developer Support Specialist, Jumpstart (Part-Time Contract)](https://www.freshcommits.com/job/sync-greenhouse-roblox-8493017) | Remote, US | — | 2026-12-30 | [Direct ATS](https://careers.roblox.com/jobs/8493017?gh_jid=8493017) |
 | **Robinhood** | [Backend Software Engineer, Credit Cards & Banking](https://www.freshcommits.com/job/sync-greenhouse-robinhood-8486080) | Bellevue, WA (+2) | $166k–$195k/yr | 2026-12-30 | [Direct ATS](https://boards.greenhouse.io/robinhood/jobs/8486080?t=gh_src=&gh_jid=8486080) |
@@ -61,6 +62,7 @@
 
 | Company | Role & Details | Location | Disclosed Pay | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Dropbox** | [Infrastructure Software Engineer, Fleet Automation](https://www.freshcommits.com/job/sync-greenhouse-dropbox-8522670) | Remote - US: Select locations | $184k–$248k/yr | 2026-12-31 | [Direct ATS](https://jobs.dropbox.com/listing/8522670?gh_jid=8522670) |
 | **Roblox** | [Technical Developer Support Specialist, Jumpstart (Part-Time Contract)](https://www.freshcommits.com/job/sync-greenhouse-roblox-8493017) | Remote, US | — | 2026-12-30 | [Direct ATS](https://careers.roblox.com/jobs/8493017?gh_jid=8493017) |
 | **Robinhood** | [Backend Software Engineer, Credit Cards & Banking](https://www.freshcommits.com/job/sync-greenhouse-robinhood-8486080) | Bellevue, WA (+2) | $166k–$195k/yr | 2026-12-30 | [Direct ATS](https://boards.greenhouse.io/robinhood/jobs/8486080?t=gh_src=&gh_jid=8486080) |
 | **Lyft** | [Software Engineer](https://www.freshcommits.com/job/sync-greenhouse-lyft-9003112002) | York, NY | $138k–$160k/yr | 2026-12-30 | [Direct ATS](https://app.careerpuck.com/job-board/lyft/job/9003112002?gh_jid=9003112002) |
@@ -184,7 +186,6 @@
 | **Anduril** | [Systems Engineer, EW](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5304457007) | Costa Mesa, California | $147k–$196k/yr | 2026-11-21 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5304457007?gh_jid=5304457007) |
 | **Anduril** | [Product Data Engineer](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5295058007) | Ashville, Ohio | — | 2026-11-20 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5295058007?gh_jid=5295058007) |
 | **Render** | [Software Engineer, Application Security (all levels)](https://www.freshcommits.com/job/sync-ashby-render-9c7e862a-c9fe-48a8-aaf8-26f8e25c66f5) | SF or Remote (US/Canada) | $170k–$290k/yr | 2026-11-20 | [Direct ATS](https://jobs.ashbyhq.com/render/9c7e862a-c9fe-48a8-aaf8-26f8e25c66f5) |
-| **MongoDB** | [Software Engineer 3](https://www.freshcommits.com/job/sync-greenhouse-mongodb-8406812) | United States | $106k–$209k/yr | 2026-11-20 | [Direct ATS](https://www.mongodb.com/careers/job/?gh_jid=8406812) |
 | **Anduril** | [EMC Systems Engineer, Air Dominance and Strike](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5303884007) | Costa Mesa, California | $132k–$175k/yr | 2026-11-20 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5303884007?gh_jid=5303884007) |
 | **Anduril** | [Radar Systems Engineer, Early Career](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5303553007) | Costa Mesa, California | $117k–$150k/yr | 2026-11-20 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5303553007?gh_jid=5303553007) |
 | **Anduril** | [RF Integration Systems Engineer, Early Career](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5303550007) | Costa Mesa, California | $117k–$150k/yr | 2026-11-20 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5303550007?gh_jid=5303550007) |
