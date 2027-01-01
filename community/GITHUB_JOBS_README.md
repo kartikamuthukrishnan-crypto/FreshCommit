@@ -6,16 +6,16 @@
 
 ---
 
-### Live Market Snapshot (2026-12-31)
+### Live Market Snapshot (2027-01-01)
 
 | Metric | Verified Value |
 | :--- | :--- |
-| **Active 0–2 YoE Openings** | **164** across **40** employers |
+| **Active 0–2 YoE Openings** | **156** across **39** employers |
 | **Added in Last 7 Days** | **10** fresh openings |
-| **Full-Time Entry / New Grad** | **149** roles (Median disclosed midpoint: **$165,427/yr**) |
+| **Full-Time Entry / New Grad** | **141** roles (Median disclosed midpoint: **$165,427/yr**) |
 | **2027 Internships & Co-ops** | **15** roles |
 | **Salary Transparency Rate** | **78%** include verified employer pay bands |
-| **Work Mode Split** | 117 On-site · 17 Hybrid · 30 Remote (US) |
+| **Work Mode Split** | 112 On-site · 16 Hybrid · 28 Remote (US) |
 
 ---
 
@@ -58,7 +58,7 @@
 
 ---
 
-## Entry-Level & New Grad Full-Time Roles — 0–2 YoE (149)
+## Entry-Level & New Grad Full-Time Roles — 0–2 YoE (141)
 
 | Company | Role & Details | Location | Disclosed Pay | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -96,8 +96,6 @@
 | **Roblox** | [Software Engineer, Continuous Integration](https://www.freshcommits.com/job/sync-greenhouse-roblox-8448356) | San Mateo, CA | $153k–$201k/yr | 2026-12-18 | [Direct ATS](https://careers.roblox.com/jobs/8448356?gh_jid=8448356) |
 | **Roblox** | [Software Engineer, Creator Content](https://www.freshcommits.com/job/sync-greenhouse-roblox-8475761) | San Mateo, CA | $153k–$201k/yr | 2026-12-18 | [Direct ATS](https://careers.roblox.com/jobs/8475761?gh_jid=8475761) |
 | **Roblox** | [Software Engineer, Account Authentication](https://www.freshcommits.com/job/sync-greenhouse-roblox-8469704) | San Mateo, CA | $153k–$201k/yr | 2026-12-18 | [Direct ATS](https://careers.roblox.com/jobs/8469704?gh_jid=8469704) |
-| **ElevenLabs** | [Full-Stack Engineer (Backend Leaning) - Payments Engineering](https://www.freshcommits.com/job/sync-ashby-elevenlabs-e4e0450f-d139-4f8e-b210-2f326a680d90) | Remote, US | — | 2026-12-18 | [Direct ATS](https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90) |
-| **ElevenLabs** | [Full-Stack Engineer (Backend Leaning) - Platform Engineering](https://www.freshcommits.com/job/sync-ashby-elevenlabs-ce3d5a59-fb8c-482b-bc3f-60e44576c5e0) | Remote, US | — | 2026-12-18 | [Direct ATS](https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0) |
 | **GitLab** | [Intermediate Backend Engineer (Python), AI Platform: Evaluations](https://www.freshcommits.com/job/sync-greenhouse-gitlab-8973357002) | Remote (US) | $115k–$194k/yr | 2026-12-18 | [Direct ATS](https://job-boards.greenhouse.io/gitlab/jobs/8973357002) |
 | **Gusto** | [Client Platform Engineer](https://www.freshcommits.com/job/sync-greenhouse-gusto-8193619) | Denver, CO - Hybrid | $145k–$183k/yr | 2026-12-17 | [Direct ATS](https://job-boards.greenhouse.io/gusto/jobs/8193619) |
 | **Twitch** | [Software Engineer I, Creator Monetization](https://www.freshcommits.com/job/sync-greenhouse-twitch-8986120002) | San Francisco, CA | $127k–$185k/yr | 2026-12-17 | [Direct ATS](https://job-boards.greenhouse.io/twitch/jobs/8986120002) |
@@ -202,6 +200,8 @@
 | **Ramp** | [Software Engineer, Backend, AI Ventures](https://www.freshcommits.com/job/sync-ashby-ramp-3cfbf693-58e3-423f-87a8-a93dbd0839b0) | York, NY (HQ) | $204k–$330k/yr | 2026-11-17 | [Direct ATS](https://jobs.ashbyhq.com/ramp/3cfbf693-58e3-423f-87a8-a93dbd0839b0) |
 | **Roblox** | [Software Engineer, Communication Safety](https://www.freshcommits.com/job/sync-greenhouse-roblox-8386848) | San Mateo, CA | $153k–$197k/yr | 2026-11-17 | [Direct ATS](https://careers.roblox.com/jobs/8386848?gh_jid=8386848) |
 | **Anduril** | [Vulnerability Security Engineer](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5298282007) | Remote, US | $114k–$196k/yr | 2026-11-17 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5298282007?gh_jid=5298282007) |
+| **Anduril** | [Vulnerability Security Engineer](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5298280007) | Washington, District of Columbia | $147k–$196k/yr | 2026-11-17 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5298280007?gh_jid=5298280007) |
+| **Anduril** | [Vulnerability Security Engineer](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5296309007) | Costa Mesa, California | $147k–$196k/yr | 2026-11-17 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5296309007?gh_jid=5296309007) |
 
 ---
 
