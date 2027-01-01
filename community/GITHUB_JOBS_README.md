@@ -10,12 +10,12 @@
 
 | Metric | Verified Value |
 | :--- | :--- |
-| **Active 0–2 YoE Openings** | **156** across **39** employers |
+| **Active 0–2 YoE Openings** | **155** across **39** employers |
 | **Added in Last 7 Days** | **10** fresh openings |
 | **Full-Time Entry / New Grad** | **141** roles (Median disclosed midpoint: **$165,427/yr**) |
-| **2027 Internships & Co-ops** | **15** roles |
-| **Salary Transparency Rate** | **78%** include verified employer pay bands |
-| **Work Mode Split** | 112 On-site · 16 Hybrid · 28 Remote (US) |
+| **2027 Internships & Co-ops** | **14** roles |
+| **Salary Transparency Rate** | **79%** include verified employer pay bands |
+| **Work Mode Split** | 111 On-site · 16 Hybrid · 28 Remote (US) |
 
 ---
 
@@ -36,7 +36,7 @@
 
 ---
 
-## 2027 Software Engineering Internships & Co-ops (15)
+## 2027 Software Engineering Internships & Co-ops (14)
 
 | Company | Role & Details | Location | Disclosed Pay | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -48,7 +48,6 @@
 | **Instacart** | [Machine Learning PhD Intern, Economics](https://www.freshcommits.com/job/sync-greenhouse-instacart-8487972) | United States - Remote | — | 2026-12-15 | [Direct ATS](https://instacart.careers/job/?gh_jid=8487972) |
 | **Waymo** | [2027 Summer Intern, BS/MS, Machine Learning Engineer](https://www.freshcommits.com/job/sync-greenhouse-waymo-8464008) | Mountain View, California | — | 2026-12-08 | [Direct ATS](https://careers.withwaymo.com/jobs?gh_jid=8464008) |
 | **Pinterest** | [Software Engineer Intern, AI Enablement (USA)](https://www.freshcommits.com/job/sync-greenhouse-pinterest-8443043) | San Francisco, CA, US (+1) | — | 2026-12-07 | [Direct ATS](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) |
-| **Robinhood** | [Software Engineering Intern, iOS (Summer 2027)](https://www.freshcommits.com/job/sync-greenhouse-robinhood-8417735) | Menlo Park, CA | — | 2026-12-01 | [Direct ATS](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) |
 | **Zoox** | [PhD Data Scientist Intern [Summer 2027]](https://www.freshcommits.com/job/sync-lever-zoox-1e4756a9-74a7-4406-b5d5-6c708db9d92d) | Foster City, CA | — | 2026-11-30 | [Direct ATS](https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d) |
 | **Anduril** | [2027 Business Systems Engineer Intern - AES](https://www.freshcommits.com/job/sync-greenhouse-andurilindustries-5275848007) | Costa Mesa, California | — | 2026-11-30 | [Direct ATS](https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007) |
 | **Coinbase** | [Security Engineer Intern](https://www.freshcommits.com/job/sync-greenhouse-coinbase-8415869) | Hybrid - New York, NY | — | 2026-11-25 | [Direct ATS](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) |
