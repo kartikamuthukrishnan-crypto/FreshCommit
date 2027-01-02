@@ -96,6 +96,7 @@ export type AppTab =
   | 'jobs-directory'
   | 'companies'
   | 'salary-guide'
+  | 'pulse'
   | 'insights'
   | 'tools'
   | 'blueprints'

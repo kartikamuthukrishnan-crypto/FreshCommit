@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
 import { fetchWithRetry, readSnapshotCache } from './lib/retry-and-queue.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -276,6 +277,7 @@ function generateSitemap(cloudJobs) {
     { loc: 'https://www.freshcommits.com/jobs', priority: '0.95', changefreq: 'daily' },
     { loc: 'https://www.freshcommits.com/companies', priority: '0.90', changefreq: 'weekly' },
     { loc: 'https://www.freshcommits.com/salary-guide', priority: '0.95', changefreq: 'weekly' },
+    { loc: 'https://www.freshcommits.com/pulse', priority: '0.90', changefreq: 'weekly' },
     { loc: 'https://www.freshcommits.com/project-blueprints', priority: '0.95', changefreq: 'weekly' },
     { loc: 'https://www.freshcommits.com/career-tools', priority: '0.95', changefreq: 'weekly' },
     { loc: 'https://www.freshcommits.com/insights', priority: '0.95', changefreq: 'weekly' },
@@ -383,6 +385,11 @@ async function pullFirestoreJobs() {
             generateSitemap(existingJobs);
           }
         } catch {}
+        try {
+          execFileSync(process.execPath, [path.join(__dirname, 'generate-pulse.mjs')], { stdio: 'inherit' });
+        } catch (pulseErr) {
+          console.warn('Warning: generate-pulse.mjs failed on fallback snapshot:', pulseErr?.message || pulseErr);
+        }
         return;
       }
       throw new Error(`Failed to query Firestore: ${res.status} ${res.statusText} ${errText.slice(0, 300)}`);
@@ -448,6 +455,9 @@ async function pullFirestoreJobs() {
 
   // 4. Generate public/sitemap.xml
   generateSitemap(cloudJobs);
+
+  // 5. Regenerate public/data/pulse.json & append-only data/pulse-history.json
+  execFileSync(process.execPath, [path.join(__dirname, 'generate-pulse.mjs')], { stdio: 'inherit' });
 }
 
 pullFirestoreJobs().catch((err) => {

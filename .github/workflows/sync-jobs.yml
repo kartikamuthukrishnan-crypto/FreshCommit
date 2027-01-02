@@ -65,17 +65,17 @@ jobs:
           MAX_INDEXING_PER_RUN: '100'
         run: node scripts/notify-google-indexing.mjs
 
-      - name: Commit and push updated feed, sitemap & community exports
+      - name: Commit and push updated feed, pulse, sitemap & community exports
         if: ${{ (github.event.inputs.dry_run || 'false') != 'true' }}
         run: |
-          if [ -z "$(git status --porcelain public/data/jobs.json public/sitemap.xml community/GITHUB_JOBS_README.md community/WEEKLY_DROP.md)" ]; then
-            echo "No changes to feed, sitemap, or community exports."
+          if [ -z "$(git status --porcelain public/data/jobs.json public/data/pulse.json data/pulse-history.json public/sitemap.xml community/GITHUB_JOBS_README.md community/WEEKLY_DROP.md)" ]; then
+            echo "No changes to feed, pulse, sitemap, or community exports."
             exit 0
           fi
           git config user.name "freshcommits-sync-bot"
           git config user.email "sync-bot@freshcommits.com"
-          git add public/data/jobs.json public/sitemap.xml community/GITHUB_JOBS_README.md community/WEEKLY_DROP.md
-          git commit -m "chore(sync): 6-hour ATS job feed, sitemap & community exports [skip ci]" || exit 0
+          git add public/data/jobs.json public/data/pulse.json data/pulse-history.json public/sitemap.xml community/GITHUB_JOBS_README.md community/WEEKLY_DROP.md
+          git commit -m "chore(sync): 6-hour ATS job feed, hiring pulse, sitemap & community exports [skip ci]" || exit 0
           git pull --rebase origin main || true
           git push
 

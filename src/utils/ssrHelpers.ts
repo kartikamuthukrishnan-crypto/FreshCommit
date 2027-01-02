@@ -82,6 +82,7 @@ export function renderSiteHeaderNav(activePath: string): string {
     { href: '/jobs', label: 'All Jobs' },
     { href: '/companies', label: 'Companies' },
     { href: '/salary-guide', label: 'Salary Guide' },
+    { href: '/pulse', label: 'Pulse' },
     { href: '/insights', label: 'Career Insights' },
     { href: '/career-tools', label: 'Career Tools' },
     { href: '/project-blueprints', label: 'Project Blueprints' },
@@ -110,6 +111,7 @@ export function renderSiteFooter(): string {
       <a href="/jobs" style="color:#5f6368;text-decoration:none;">Jobs</a>
       <a href="/insights" style="color:#5f6368;text-decoration:none;">Career Guides</a>
       <a href="/salary-guide" style="color:#5f6368;text-decoration:none;">Salary Index</a>
+      <a href="/pulse" style="color:#5f6368;text-decoration:none;">Pulse</a>
       <a href="/companies" style="color:#5f6368;text-decoration:none;">Companies</a>
       <a href="/career-tools" style="color:#5f6368;text-decoration:none;">Career Tools</a>
       <a href="/project-blueprints" style="color:#5f6368;text-decoration:none;">Blueprints</a>

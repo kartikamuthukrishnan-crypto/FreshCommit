@@ -1,5 +1,5 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { Shield, BarChart3, Lock, Menu, X, Sparkles, Users, Mail, BookOpen, Briefcase, Calculator, Layers, Linkedin, Twitter, Youtube, FileSearch, Home, Building2, ChevronDown } from 'lucide-react';
+import { Shield, BarChart3, Activity, Lock, Menu, X, Sparkles, Users, Mail, BookOpen, Briefcase, Calculator, Layers, Linkedin, Twitter, Youtube, FileSearch, Home, Building2, ChevronDown } from 'lucide-react';
 import { FreshCommitsLogo } from './FreshCommitsLogo';
 import { AppTab } from '../types';
 
@@ -125,6 +125,23 @@ export const Navbar: React.FC<NavbarProps> = ({
               }`}
             >
               <span>Salary</span>
+            </a>
+
+            <a
+              id="nav-tab-pulse"
+              href="/pulse"
+              onClick={(e) => {
+                e.preventDefault();
+                setActiveTab('pulse');
+              }}
+              className={`h-full relative px-2 lg:px-2.5 text-xs lg:text-[13px] font-medium transition-colors flex items-center gap-1 whitespace-nowrap cursor-pointer ${
+                activeTab === 'pulse'
+                  ? 'text-[#1a73e8] after:content-[\'\'] after:absolute after:bottom-0 after:left-0 after:right-0 after:h-[3px] after:bg-[#1a73e8] after:rounded-t-full font-semibold'
+                  : 'text-[#5f6368] hover:text-[#202124]'
+              }`}
+            >
+              <Activity className="w-3.5 h-3.5 text-[#137333] hidden lg:inline shrink-0" />
+              <span>Pulse</span>
             </a>
 
             <a
@@ -435,6 +452,21 @@ export const Navbar: React.FC<NavbarProps> = ({
 
         <button
           onClick={() => {
+            setActiveTab('pulse');
+            setIsMobileMenuOpen(false);
+          }}
+          className={`flex items-center gap-1 px-3 py-1 rounded-full whitespace-nowrap font-medium text-xs transition-colors shrink-0 cursor-pointer ${
+            activeTab === 'pulse'
+              ? 'bg-[#1a73e8] text-white shadow-2xs font-semibold'
+              : 'bg-white text-slate-700 border border-slate-200 hover:bg-slate-100'
+          }`}
+        >
+          <Activity className="w-3 h-3 text-[#137333]" />
+          <span>Pulse</span>
+        </button>
+
+        <button
+          onClick={() => {
             setActiveTab('blueprints');
             setIsMobileMenuOpen(false);
           }}
@@ -538,6 +570,21 @@ export const Navbar: React.FC<NavbarProps> = ({
           >
             <BarChart3 className="w-4 h-4 text-teal-600" />
             Salary
+          </a>
+
+          <a
+            href="/pulse"
+            onClick={(e) => {
+              e.preventDefault();
+              setActiveTab('pulse');
+              setIsMobileMenuOpen(false);
+            }}
+            className={`w-full flex items-center gap-2 px-3 py-2.5 rounded-lg text-sm font-medium ${
+              activeTab === 'pulse' ? 'bg-slate-100 text-slate-900 font-semibold' : 'text-slate-600'
+            }`}
+          >
+            <Activity className="w-4 h-4 text-[#137333]" />
+            Hiring Pulse
           </a>
 
           <a

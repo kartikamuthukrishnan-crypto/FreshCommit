@@ -16,6 +16,7 @@ import { sanitizeJobPosting, sanitizeJobTitle } from './utils/jobSanitizer';
 const JobDirectoryView = lazy(() => import('./components/JobDirectoryView').then((m) => ({ default: m.JobDirectoryView })));
 const AdminPanel = lazy(() => import('./components/AdminPanel').then((m) => ({ default: m.AdminPanel })));
 const SalaryGuideView = lazy(() => import('./components/OriginalGuides').then((m) => ({ default: m.SalaryGuideView })));
+const HiringPulseView = lazy(() => import('./components/HiringPulseView').then((m) => ({ default: m.HiringPulseView })));
 const AdSensePolicyView = lazy(() => import('./components/OriginalGuides').then((m) => ({ default: m.AdSensePolicyView })));
 const CareerInsightsView = lazy(() => import('./components/OriginalGuides').then((m) => ({ default: m.CareerInsightsView })));
 const InteractiveToolsView = lazy(() => import('./components/InteractiveTools').then((m) => ({ default: m.InteractiveToolsView })));
@@ -279,6 +280,7 @@ export default function App() {
       if (path === '/contact' || path === '/contact-us' || path.endsWith('/contact')) return 'contact';
       if (path === '/companies' || path.startsWith('/companies') || path.startsWith('/company')) return 'companies';
       if (path === '/salary-guide' || path === '/salary' || path.endsWith('/salary-guide')) return 'salary-guide';
+      if (path === '/pulse' || path === '/hiring-pulse' || path.endsWith('/pulse')) return 'pulse';
       if (
         path === '/insights' ||
         path === '/career-insights' ||
@@ -308,6 +310,7 @@ export default function App() {
       if (view === 'jobs-directory' || view === 'directory') return 'jobs-directory';
       if (view === 'companies' || view === 'company' || Boolean(companyParam)) return 'companies';
       if (view === 'salary-guide' || view === 'salary') return 'salary-guide';
+      if (view === 'pulse' || view === 'hiring-pulse') return 'pulse';
       if (view === 'insights' || view === 'career-insights' || view === 'guides' || view === 'blog' || view === 'articles') return 'insights';
       if (view === 'tools' || view === 'career-tools' || view === 'calculator') return 'tools';
       if (view === 'blueprints' || view === 'project-blueprints') return 'blueprints';
@@ -329,6 +332,7 @@ export default function App() {
       if (hash === 'blueprints' || hash === 'project-blueprints') return 'blueprints';
       if (hash === 'insights' || hash === 'career-insights' || hash === 'guides' || hash === 'blog' || hash === 'articles') return 'insights';
       if (hash === 'salary' || hash === 'salary-guide') return 'salary-guide';
+      if (hash === 'pulse' || hash === 'hiring-pulse') return 'pulse';
       if (hash === 'about' || hash === 'about-us') return 'about';
       if (hash === 'contact' || hash === 'contact-us') return 'contact';
       if (hash === 'policy' || hash === 'adsense-policy') return 'adsense-policy';
@@ -356,6 +360,8 @@ export default function App() {
         return 'FAANG & Tech Unicorn Early Career Hubs (2026) – FreshCommits';
       case 'salary-guide':
         return '2026 Tech Salary Guide & Compensation Benchmarks – FreshCommits';
+      case 'pulse':
+        return 'FreshCommits Weekly SWE & Hiring Pulse';
       case 'insights':
         return 'Engineering Career Insights & Practical Guides – FreshCommits';
       case 'tools':
@@ -630,6 +636,7 @@ export default function App() {
         'jobs-directory': '/jobs',
         companies: '/companies',
         'salary-guide': '/salary-guide',
+        pulse: '/pulse',
         insights: '/career-insights',
         tools: '/career-tools',
         blueprints: '/project-blueprints',
@@ -1674,6 +1681,27 @@ export default function App() {
           {/* VIEW 2: ORIGINAL SALARY BENCHMARKS & GUIDES */}
           {activeTab === 'salary-guide' && <SalaryGuideView />}
 
+          {/* VIEW: WEEKLY HIRING PULSE (/pulse) */}
+          {activeTab === 'pulse' && (
+            <HiringPulseView
+              onNavigateJobs={(searchQuery) => {
+                if (searchQuery !== undefined) {
+                  updateFilters({
+                    searchQuery,
+                    selectedHub: 'All',
+                    selectedCategory: 'All',
+                    workMode: 'All',
+                    experience: 'All',
+                    workAuth: 'All',
+                    postedWithin: 'any',
+                    savedOnly: false,
+                  });
+                }
+                handleTabChange('jobs-directory');
+              }}
+            />
+          )}
+
           {/* VIEW 3: CAREER INSIGHTS & ENGINEERING ARTICLES */}
           {activeTab === 'insights' && (
             <CareerInsightsView
@@ -1850,6 +1878,17 @@ export default function App() {
               className="text-[#5f6368] hover:text-[#202124] transition-colors"
             >
               Salary Benchmarks
+            </a>
+            <a
+              href="/pulse"
+              id="footer-link-pulse"
+              onClick={(e) => {
+                e.preventDefault();
+                handleTabChange('pulse');
+              }}
+              className="text-[#5f6368] hover:text-[#202124] transition-colors"
+            >
+              Weekly Hiring Pulse
             </a>
             <a
               href="/about"
