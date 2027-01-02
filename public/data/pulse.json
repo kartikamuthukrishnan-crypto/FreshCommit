@@ -1,7 +1,7 @@
 {
   "isoWeek": "2026-W53",
   "weekLabel": "Week 53, 2026",
-  "generatedAt": "2027-01-02T05:19:23.265Z",
+  "generatedAt": "2027-01-02T06:00:25.122Z",
   "syncDate": "2027-01-02",
   "dateRange": {
     "earliestPosted": "2026-11-18",
@@ -11,24 +11,24 @@
   "historyWeeksRecorded": 1,
   "deltas": null,
   "kpis": {
-    "activeJobs": 183,
-    "uniqueEmployers": 51,
-    "disclosedPayCount": 135,
-    "disclosedPaySharePct": 73.8,
-    "overallMedianBaseMidpoint": 165853,
-    "overallMedianSampleSize": 135,
+    "activeJobs": 195,
+    "uniqueEmployers": 52,
+    "disclosedPayCount": 141,
+    "disclosedPaySharePct": 72.3,
+    "overallMedianBaseMidpoint": 164300,
+    "overallMedianSampleSize": 141,
     "workMode": {
       "remote": {
         "count": 29,
-        "pct": 15.8
+        "pct": 14.9
       },
       "hybrid": {
-        "count": 22,
-        "pct": 12
+        "count": 25,
+        "pct": 12.8
       },
       "onsite": {
-        "count": 132,
-        "pct": 72.1
+        "count": 141,
+        "pct": 72.3
       }
     }
   },
@@ -52,48 +52,48 @@
       "label": "Python",
       "group": "languages",
       "groupLabel": "Languages",
-      "count": 109,
-      "sharePct": 59.6
-    },
-    {
-      "key": "go",
-      "label": "Go",
-      "group": "languages",
-      "groupLabel": "Languages",
-      "count": 55,
-      "sharePct": 30.1
+      "count": 119,
+      "sharePct": 61
     },
     {
       "key": "cpp",
       "label": "C++",
       "group": "languages",
       "groupLabel": "Languages",
-      "count": 49,
-      "sharePct": 26.8
+      "count": 57,
+      "sharePct": 29.2
+    },
+    {
+      "key": "go",
+      "label": "Go",
+      "group": "languages",
+      "groupLabel": "Languages",
+      "count": 56,
+      "sharePct": 28.7
     },
     {
       "key": "aws",
       "label": "AWS",
       "group": "cloud_devops",
       "groupLabel": "Cloud & DevOps",
-      "count": 31,
-      "sharePct": 16.9
+      "count": 32,
+      "sharePct": 16.4
     },
     {
       "key": "kubernetes",
       "label": "Kubernetes",
       "group": "cloud_devops",
       "groupLabel": "Cloud & DevOps",
-      "count": 31,
-      "sharePct": 16.9
+      "count": 32,
+      "sharePct": 16.4
     },
     {
       "key": "sql",
       "label": "SQL",
       "group": "languages",
       "groupLabel": "Languages",
-      "count": 29,
-      "sharePct": 15.8
+      "count": 32,
+      "sharePct": 16.4
     },
     {
       "key": "java",
@@ -101,23 +101,39 @@
       "group": "languages",
       "groupLabel": "Languages",
       "count": 26,
-      "sharePct": 14.2
-    },
-    {
-      "key": "javascript",
-      "label": "JavaScript",
-      "group": "languages",
-      "groupLabel": "Languages",
-      "count": 23,
-      "sharePct": 12.6
+      "sharePct": 13.3
     },
     {
       "key": "linux",
       "label": "Linux",
       "group": "cloud_devops",
       "groupLabel": "Cloud & DevOps",
-      "count": 23,
-      "sharePct": 12.6
+      "count": 26,
+      "sharePct": 13.3
+    },
+    {
+      "key": "cicd",
+      "label": "CI/CD Pipelines",
+      "group": "cloud_devops",
+      "groupLabel": "Cloud & DevOps",
+      "count": 25,
+      "sharePct": 12.8
+    },
+    {
+      "key": "rust",
+      "label": "Rust",
+      "group": "languages",
+      "groupLabel": "Languages",
+      "count": 25,
+      "sharePct": 12.8
+    },
+    {
+      "key": "javascript",
+      "label": "JavaScript",
+      "group": "languages",
+      "groupLabel": "Languages",
+      "count": 24,
+      "sharePct": 12.3
     },
     {
       "key": "react",
@@ -125,23 +141,15 @@
       "group": "frameworks_data",
       "groupLabel": "Frameworks & Data",
       "count": 23,
-      "sharePct": 12.6
+      "sharePct": 11.8
     },
     {
-      "key": "rust",
-      "label": "Rust",
+      "key": "c",
+      "label": "C",
       "group": "languages",
       "groupLabel": "Languages",
-      "count": 23,
-      "sharePct": 12.6
-    },
-    {
-      "key": "cicd",
-      "label": "CI/CD Pipelines",
-      "group": "cloud_devops",
-      "groupLabel": "Cloud & DevOps",
-      "count": 22,
-      "sharePct": 12
+      "count": 19,
+      "sharePct": 9.7
     },
     {
       "key": "typescript",
@@ -149,7 +157,7 @@
       "group": "languages",
       "groupLabel": "Languages",
       "count": 19,
-      "sharePct": 10.4
+      "sharePct": 9.7
     },
     {
       "key": "spark",
@@ -157,7 +165,15 @@
       "group": "frameworks_data",
       "groupLabel": "Frameworks & Data",
       "count": 18,
-      "sharePct": 9.8
+      "sharePct": 9.2
+    },
+    {
+      "key": "git",
+      "label": "Git",
+      "group": "cloud_devops",
+      "groupLabel": "Cloud & DevOps",
+      "count": 17,
+      "sharePct": 8.7
     },
     {
       "key": "terraform",
@@ -165,14 +181,6 @@
       "group": "cloud_devops",
       "groupLabel": "Cloud & DevOps",
       "count": 17,
-      "sharePct": 9.3
-    },
-    {
-      "key": "git",
-      "label": "Git",
-      "group": "cloud_devops",
-      "groupLabel": "Cloud & DevOps",
-      "count": 16,
       "sharePct": 8.7
     },
     {
@@ -181,7 +189,7 @@
       "group": "cloud_devops",
       "groupLabel": "Cloud & DevOps",
       "count": 14,
-      "sharePct": 7.7
+      "sharePct": 7.2
     },
     {
       "key": "postgres",
@@ -189,15 +197,7 @@
       "group": "frameworks_data",
       "groupLabel": "Frameworks & Data",
       "count": 14,
-      "sharePct": 7.7
-    },
-    {
-      "key": "c",
-      "label": "C",
-      "group": "languages",
-      "groupLabel": "Languages",
-      "count": 13,
-      "sharePct": 7.1
+      "sharePct": 7.2
     },
     {
       "key": "kotlin",
@@ -205,7 +205,7 @@
       "group": "languages",
       "groupLabel": "Languages",
       "count": 10,
-      "sharePct": 5.5
+      "sharePct": 5.1
     },
     {
       "key": "pytorch",
@@ -213,15 +213,15 @@
       "group": "frameworks_data",
       "groupLabel": "Frameworks & Data",
       "count": 10,
-      "sharePct": 5.5
+      "sharePct": 5.1
     },
     {
       "key": "azure",
       "label": "Microsoft Azure",
       "group": "cloud_devops",
       "groupLabel": "Cloud & DevOps",
-      "count": 8,
-      "sharePct": 4.4
+      "count": 9,
+      "sharePct": 4.6
     },
     {
       "key": "nodejs",
@@ -229,7 +229,7 @@
       "group": "frameworks_data",
       "groupLabel": "Frameworks & Data",
       "count": 8,
-      "sharePct": 4.4
+      "sharePct": 4.1
     },
     {
       "key": "ruby",
@@ -237,7 +237,7 @@
       "group": "languages",
       "groupLabel": "Languages",
       "count": 8,
-      "sharePct": 4.4
+      "sharePct": 4.1
     },
     {
       "key": "bash",
@@ -245,7 +245,7 @@
       "group": "languages",
       "groupLabel": "Languages",
       "count": 7,
-      "sharePct": 3.8
+      "sharePct": 3.6
     },
     {
       "key": "docker",
@@ -253,7 +253,7 @@
       "group": "cloud_devops",
       "groupLabel": "Cloud & DevOps",
       "count": 7,
-      "sharePct": 3.8
+      "sharePct": 3.6
     },
     {
       "key": "tensorflow",
@@ -261,7 +261,15 @@
       "group": "frameworks_data",
       "groupLabel": "Frameworks & Data",
       "count": 7,
-      "sharePct": 3.8
+      "sharePct": 3.6
+    },
+    {
+      "key": "csharp",
+      "label": "C#",
+      "group": "languages",
+      "groupLabel": "Languages",
+      "count": 6,
+      "sharePct": 3.1
     },
     {
       "key": "datadog",
@@ -269,7 +277,7 @@
       "group": "cloud_devops",
       "groupLabel": "Cloud & DevOps",
       "count": 6,
-      "sharePct": 3.3
+      "sharePct": 3.1
     },
     {
       "key": "scala",
@@ -277,15 +285,15 @@
       "group": "languages",
       "groupLabel": "Languages",
       "count": 6,
-      "sharePct": 3.3
+      "sharePct": 3.1
     },
     {
-      "key": "csharp",
-      "label": "C#",
-      "group": "languages",
-      "groupLabel": "Languages",
+      "key": "fastapi",
+      "label": "FastAPI",
+      "group": "frameworks_data",
+      "groupLabel": "Frameworks & Data",
       "count": 5,
-      "sharePct": 2.7
+      "sharePct": 2.6
     },
     {
       "key": "graphql",
@@ -293,7 +301,7 @@
       "group": "frameworks_data",
       "groupLabel": "Frameworks & Data",
       "count": 5,
-      "sharePct": 2.7
+      "sharePct": 2.6
     },
     {
       "key": "kafka",
@@ -301,7 +309,7 @@
       "group": "frameworks_data",
       "groupLabel": "Frameworks & Data",
       "count": 5,
-      "sharePct": 2.7
+      "sharePct": 2.6
     },
     {
       "key": "prometheus",
@@ -309,7 +317,7 @@
       "group": "cloud_devops",
       "groupLabel": "Cloud & DevOps",
       "count": 5,
-      "sharePct": 2.7
+      "sharePct": 2.6
     },
     {
       "key": "airflow",
@@ -317,15 +325,7 @@
       "group": "frameworks_data",
       "groupLabel": "Frameworks & Data",
       "count": 4,
-      "sharePct": 2.2
-    },
-    {
-      "key": "fastapi",
-      "label": "FastAPI",
-      "group": "frameworks_data",
-      "groupLabel": "Frameworks & Data",
-      "count": 4,
-      "sharePct": 2.2
+      "sharePct": 2.1
     },
     {
       "key": "grpc",
@@ -333,7 +333,7 @@
       "group": "frameworks_data",
       "groupLabel": "Frameworks & Data",
       "count": 4,
-      "sharePct": 2.2
+      "sharePct": 2.1
     },
     {
       "key": "redis",
@@ -341,7 +341,7 @@
       "group": "frameworks_data",
       "groupLabel": "Frameworks & Data",
       "count": 4,
-      "sharePct": 2.2
+      "sharePct": 2.1
     },
     {
       "key": "ansible",
@@ -349,7 +349,15 @@
       "group": "cloud_devops",
       "groupLabel": "Cloud & DevOps",
       "count": 3,
-      "sharePct": 1.6
+      "sharePct": 1.5
+    },
+    {
+      "key": "django",
+      "label": "Django",
+      "group": "frameworks_data",
+      "groupLabel": "Frameworks & Data",
+      "count": 3,
+      "sharePct": 1.5
     },
     {
       "key": "github_actions",
@@ -357,7 +365,7 @@
       "group": "cloud_devops",
       "groupLabel": "Cloud & DevOps",
       "count": 3,
-      "sharePct": 1.6
+      "sharePct": 1.5
     },
     {
       "key": "snowflake",
@@ -365,15 +373,15 @@
       "group": "frameworks_data",
       "groupLabel": "Frameworks & Data",
       "count": 3,
-      "sharePct": 1.6
+      "sharePct": 1.5
     },
     {
-      "key": "django",
-      "label": "Django",
+      "key": "databricks",
+      "label": "Databricks",
       "group": "frameworks_data",
       "groupLabel": "Frameworks & Data",
       "count": 2,
-      "sharePct": 1.1
+      "sharePct": 1
     },
     {
       "key": "gitlab_ci",
@@ -381,7 +389,7 @@
       "group": "cloud_devops",
       "groupLabel": "Cloud & DevOps",
       "count": 2,
-      "sharePct": 1.1
+      "sharePct": 1
     },
     {
       "key": "mongodb",
@@ -389,7 +397,7 @@
       "group": "frameworks_data",
       "groupLabel": "Frameworks & Data",
       "count": 2,
-      "sharePct": 1.1
+      "sharePct": 1
     },
     {
       "key": "nextjs",
@@ -397,7 +405,7 @@
       "group": "frameworks_data",
       "groupLabel": "Frameworks & Data",
       "count": 2,
-      "sharePct": 1.1
+      "sharePct": 1
     },
     {
       "key": "swift",
@@ -405,47 +413,39 @@
       "group": "languages",
       "groupLabel": "Languages",
       "count": 2,
-      "sharePct": 1.1
-    },
-    {
-      "key": "databricks",
-      "label": "Databricks",
-      "group": "frameworks_data",
-      "groupLabel": "Frameworks & Data",
-      "count": 1,
-      "sharePct": 0.5
+      "sharePct": 1
     }
   ],
   "credentials": [
     {
       "key": "bs_degree",
       "label": "Bachelor's Degree (CS / STEM)",
-      "count": 68,
-      "sharePct": 37.2
+      "count": 78,
+      "sharePct": 40
     },
     {
       "key": "ms_degree",
       "label": "Master's Degree (MS / MEng)",
-      "count": 46,
-      "sharePct": 25.1
+      "count": 50,
+      "sharePct": 25.6
     },
     {
       "key": "dod_clearance",
       "label": "Security Clearance Eligibility (Secret / TS)",
       "count": 45,
-      "sharePct": 24.6
+      "sharePct": 23.1
     },
     {
       "key": "phd",
       "label": "PhD / Doctoral Track",
-      "count": 31,
-      "sharePct": 16.9
+      "count": 34,
+      "sharePct": 17.4
     },
     {
       "key": "itar",
       "label": "ITAR / U.S. Person Export Control",
-      "count": 9,
-      "sharePct": 4.9
+      "count": 19,
+      "sharePct": 9.7
     },
     {
       "key": "cloud_cert",
@@ -456,111 +456,111 @@
   ],
   "domainTopics": [
     {
-      "key": "ai_ml",
-      "label": "AI / ML & LLM Engineering",
-      "count": 84,
-      "sharePct": 45.9
-    },
-    {
       "key": "testing_qa",
       "label": "Automated Testing & Quality",
-      "count": 84,
-      "sharePct": 45.9
+      "count": 93,
+      "sharePct": 47.7
     },
     {
       "key": "defense_autonomy",
       "label": "Defense, Robotics & Autonomy",
-      "count": 81,
-      "sharePct": 44.3
+      "count": 89,
+      "sharePct": 45.6
+    },
+    {
+      "key": "ai_ml",
+      "label": "AI / ML & LLM Engineering",
+      "count": 84,
+      "sharePct": 43.1
     },
     {
       "key": "observability_sre",
       "label": "Observability, SRE & Reliability",
-      "count": 56,
-      "sharePct": 30.6
+      "count": 59,
+      "sharePct": 30.3
     },
     {
       "key": "distributed_systems",
       "label": "Distributed Systems & Scale",
-      "count": 55,
-      "sharePct": 30.1
+      "count": 57,
+      "sharePct": 29.2
     },
     {
       "key": "apis_devtools",
       "label": "APIs & Developer Infrastructure",
-      "count": 30,
-      "sharePct": 16.4
+      "count": 31,
+      "sharePct": 15.9
     },
     {
       "key": "security",
       "label": "Security & Application Safety",
       "count": 20,
-      "sharePct": 10.9
+      "sharePct": 10.3
     },
     {
       "key": "fintech_payments",
       "label": "FinTech, Payments & Ledger",
       "count": 18,
-      "sharePct": 9.8
+      "sharePct": 9.2
     },
     {
       "key": "data_pipelines",
       "label": "Data Pipelines & Streaming",
-      "count": 11,
-      "sharePct": 6
+      "count": 12,
+      "sharePct": 6.2
     },
     {
       "key": "compliance_privacy",
       "label": "Data Privacy & Standards (SOC 2 / HIPAA / GDPR)",
       "count": 5,
-      "sharePct": 2.7
+      "sharePct": 2.6
     }
   ],
   "roleFamilies": [
     {
       "label": "Backend & Systems",
-      "count": 54,
-      "sharePct": 29.5
+      "count": 56,
+      "sharePct": 28.7
     },
     {
       "label": "Infrastructure, Cloud & SRE",
-      "count": 43,
-      "sharePct": 23.5
+      "count": 44,
+      "sharePct": 22.6
     },
     {
       "label": "AI / ML & Data Engineering",
-      "count": 38,
-      "sharePct": 20.8
+      "count": 40,
+      "sharePct": 20.5
+    },
+    {
+      "label": "Embedded, Robotics & Firmware",
+      "count": 16,
+      "sharePct": 8.2
     },
     {
       "label": "Security Engineering",
       "count": 14,
-      "sharePct": 7.7
-    },
-    {
-      "label": "Embedded, Robotics & Firmware",
-      "count": 13,
-      "sharePct": 7.1
+      "sharePct": 7.2
     },
     {
       "label": "QA, Test & Automation",
-      "count": 9,
-      "sharePct": 4.9
+      "count": 13,
+      "sharePct": 6.7
     },
     {
       "label": "Forward Deployed & Solutions",
       "count": 5,
-      "sharePct": 2.7
+      "sharePct": 2.6
     },
     {
       "label": "Full Stack & Product",
       "count": 4,
-      "sharePct": 2.2
+      "sharePct": 2.1
     },
     {
       "label": "Mobile Engineering",
       "count": 2,
-      "sharePct": 1.1
+      "sharePct": 1
     },
     {
       "label": "Frontend & Web",
@@ -571,14 +571,14 @@
   "compensation": {
     "currency": "USD",
     "unit": "YEAR",
-    "totalDisclosedSampleSize": 135,
+    "totalDisclosedSampleSize": 141,
     "bySeniority": [
       {
         "label": "Entry Level",
-        "sampleSize": 135,
-        "min": 146000,
-        "medianMidpoint": 165853,
-        "max": 192000,
+        "sampleSize": 141,
+        "min": 144500,
+        "medianMidpoint": 164300,
+        "max": 190000,
         "floorMin": 76800,
         "ceilingMax": 500000,
         "currency": "USD",
@@ -599,10 +599,10 @@
       },
       {
         "label": "Embedded, Robotics & Firmware",
-        "sampleSize": 10,
-        "min": 166000,
-        "medianMidpoint": 193250,
-        "max": 220500,
+        "sampleSize": 11,
+        "min": 165000,
+        "medianMidpoint": 192000,
+        "max": 219000,
         "floorMin": 119328,
         "ceilingMax": 247500,
         "currency": "USD",
@@ -610,8 +610,8 @@
       },
       {
         "label": "AI / ML & Data Engineering",
-        "sampleSize": 24,
-        "min": 158650,
+        "sampleSize": 25,
+        "min": 157300,
         "medianMidpoint": 180000,
         "max": 200000,
         "floorMin": 79269,
@@ -654,11 +654,11 @@
       },
       {
         "label": "QA, Test & Automation",
-        "sampleSize": 7,
+        "sampleSize": 11,
         "min": 101000,
         "medianMidpoint": 118000,
         "max": 135000,
-        "floorMin": 101000,
+        "floorMin": 95000,
         "ceilingMax": 224000,
         "currency": "USD",
         "unit": "YEAR"
@@ -669,62 +669,62 @@
     {
       "location": "SF Bay Area, CA",
       "count": 75,
-      "sharePct": 41
+      "sharePct": 38.5
+    },
+    {
+      "location": "Greater Los Angeles / OC, CA",
+      "count": 28,
+      "sharePct": 14.4
     },
     {
       "location": "Remote (US)",
       "count": 26,
-      "sharePct": 14.2
-    },
-    {
-      "location": "Greater Los Angeles / OC, CA",
-      "count": 24,
-      "sharePct": 13.1
+      "sharePct": 13.3
     },
     {
       "location": "New York City, NY",
       "count": 20,
-      "sharePct": 10.9
+      "sharePct": 10.3
     },
     {
       "location": "Seattle Metro, WA",
-      "count": 12,
-      "sharePct": 6.6
+      "count": 14,
+      "sharePct": 7.2
     },
     {
       "location": "Fort Collins, Colorado",
       "count": 11,
-      "sharePct": 6
+      "sharePct": 5.6
     },
     {
       "location": "Denver / Boulder, CO",
       "count": 11,
-      "sharePct": 6
+      "sharePct": 5.6
     },
     {
       "location": "Boston Metro, MA",
       "count": 7,
-      "sharePct": 3.8
+      "sharePct": 3.6
     },
     {
       "location": "Ann Arbor / Detroit, MI",
-      "count": 3,
-      "sharePct": 1.6
+      "count": 5,
+      "sharePct": 2.6
     },
     {
       "location": "Phoenix Metro, AZ",
       "count": 2,
-      "sharePct": 1.1
+      "sharePct": 1
+    },
+    {
+      "location": "Middle River, MD",
+      "count": 2,
+      "sharePct": 1
     },
     {
       "location": "Washington, District of Columbia",
       "count": 2,
-      "sharePct": 1.1
-    },
-    {
-      "location": "Atlanta, GA",
-      "count": 2,
-      "sharePct": 1.1
+      "sharePct": 1
     }
   ],
   "topEmployers": [
@@ -756,6 +756,24 @@
       "remoteCount": 0
     },
     {
+      "company": "Rocket Lab",
+      "logo": "https://www.google.com/s2/favicons?domain=rocketlabusa.com&sz=128",
+      "website": "https://rocketlabusa.com",
+      "atsProvider": "Greenhouse",
+      "activeCount": 10,
+      "disclosedPayCount": 6,
+      "remoteCount": 0
+    },
+    {
+      "company": "Woven by Toyota",
+      "logo": "https://www.google.com/s2/favicons?domain=woven.toyota&sz=128",
+      "website": "https://woven.toyota",
+      "atsProvider": "Lever",
+      "activeCount": 7,
+      "disclosedPayCount": 0,
+      "remoteCount": 0
+    },
+    {
       "company": "Baseten",
       "logo": "https://www.google.com/s2/favicons?domain=baseten.co&sz=128",
       "website": "https://baseten.co",
@@ -783,9 +801,9 @@
       "remoteCount": 0
     },
     {
-      "company": "Rocket Lab",
-      "logo": "https://www.google.com/s2/favicons?domain=rocketlabusa.com&sz=128",
-      "website": "https://rocketlabusa.com",
+      "company": "SpaceX",
+      "logo": "https://www.google.com/s2/favicons?domain=spacex.com&sz=128",
+      "website": "https://spacex.com",
       "atsProvider": "Greenhouse",
       "activeCount": 5,
       "disclosedPayCount": 3,
@@ -798,15 +816,6 @@
       "atsProvider": "Greenhouse",
       "activeCount": 5,
       "disclosedPayCount": 5,
-      "remoteCount": 0
-    },
-    {
-      "company": "Woven by Toyota",
-      "logo": "https://www.google.com/s2/favicons?domain=woven.toyota&sz=128",
-      "website": "https://woven.toyota",
-      "atsProvider": "Lever",
-      "activeCount": 5,
-      "disclosedPayCount": 0,
       "remoteCount": 0
     },
     {
@@ -853,29 +862,20 @@
       "activeCount": 3,
       "disclosedPayCount": 3,
       "remoteCount": 0
-    },
-    {
-      "company": "DoorDash",
-      "logo": "https://www.google.com/s2/favicons?domain=doordash.com&sz=128",
-      "website": "https://doordash.com",
-      "atsProvider": "Greenhouse",
-      "activeCount": 3,
-      "disclosedPayCount": 3,
-      "remoteCount": 0
     }
   ],
   "history": [
     {
       "isoWeek": "2026-W53",
-      "activeJobs": 183,
-      "uniqueEmployers": 51,
-      "disclosedPaySharePct": 73.8,
-      "medianBaseMidpoint": 165853
+      "activeJobs": 195,
+      "uniqueEmployers": 52,
+      "disclosedPaySharePct": 72.3,
+      "medianBaseMidpoint": 164300
     }
   ],
   "methodology": {
     "sourceUrl": "https://www.freshcommits.com/jobs",
-    "sampleScope": "183 active US entry-level, new grad, and internship software engineering requisitions across 51 verified direct-ATS employers (posted 2026-11-18 to 2026-12-31).",
+    "sampleScope": "195 active US entry-level, new grad, and internship software engineering requisitions across 52 verified direct-ATS employers (posted 2026-11-18 to 2026-12-31).",
     "hygieneFilters": [
       "Active-only filter: excluded 0 expired or dead-link records before aggregation.",
       "Self-mention exclusion: skipped counting tools matching the employer’s own company name (e.g., Databricks mentioning Databricks, MongoDB mentioning MongoDB).",
