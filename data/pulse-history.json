@@ -1,14 +1,14 @@
 [
   {
     "isoWeek": "2026-W53",
-    "recordedAt": "2027-01-02T06:00:25.122Z",
-    "activeJobs": 195,
+    "recordedAt": "2027-01-02T13:36:11.249Z",
+    "activeJobs": 205,
     "uniqueEmployers": 52,
-    "disclosedPayCount": 141,
-    "disclosedPaySharePct": 72.3,
-    "medianBaseMidpoint": 164300,
-    "remotePct": 14.9,
-    "hybridPct": 12.8,
-    "onsitePct": 72.3
+    "disclosedPayCount": 150,
+    "disclosedPaySharePct": 73.2,
+    "medianBaseMidpoint": 161750,
+    "remotePct": 14.1,
+    "hybridPct": 12.2,
+    "onsitePct": 73.7
   }
 ]
