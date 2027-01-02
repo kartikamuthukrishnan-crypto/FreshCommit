@@ -40,8 +40,8 @@ jobs:
       - name: Run 6-Hour ATS Job Sync & Lifecycle Check
         env:
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
-          MAX_NEW_JOBS_PER_RUN: '25'
-          MAX_PER_COMPANY: '3'
+          MAX_NEW_JOBS_PER_RUN: '60'
+          MAX_PER_COMPANY: '5'
           MAX_AGE_DAYS: '45'
         run: node scripts/sync-ats-jobs.mjs
 

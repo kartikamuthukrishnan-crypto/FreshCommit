@@ -892,7 +892,7 @@ export default function App() {
 
   // Pagination State
   const [currentPage, setCurrentPage] = useState<number>(1);
-  const [pageSize, setPageSize] = useState<number>(12);
+  const [pageSize, setPageSize] = useState<number>(24);
 
   useEffect(() => {
     setCurrentPage(1);
@@ -1404,10 +1404,10 @@ export default function App() {
                         className="px-2.5 py-1 bg-white border border-[#dadce0] rounded-lg text-xs font-medium text-[#3c4043] focus:outline-none focus:border-[#1a73e8]"
                         title="Jobs per page"
                       >
-                        <option value={9}>9</option>
                         <option value={12}>12</option>
-                        <option value={18}>18</option>
                         <option value={24}>24</option>
+                        <option value={36}>36</option>
+                        <option value={48}>48</option>
                       </select>
                     </div>
                   )}

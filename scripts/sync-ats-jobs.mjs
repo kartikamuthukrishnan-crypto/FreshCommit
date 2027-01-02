@@ -17,10 +17,10 @@ const FIRESTORE_DB = 'ai-studio-juniordevhubentr-9fce9c23-e540-412e-ae3f-aca1eaf
 const FIRESTORE_BASE = `https://firestore.googleapis.com/v1/projects/${FIRESTORE_PROJECT}/databases/${FIRESTORE_DB}/documents`;
 
 const DRY_RUN = process.env.DRY_RUN === 'true';
-const MAX_NEW_JOBS_PER_RUN = Math.max(1, parseInt(process.env.MAX_NEW_JOBS_PER_RUN || '25', 10));
-const MAX_PER_COMPANY = Math.max(1, parseInt(process.env.MAX_PER_COMPANY || '3', 10));
+const MAX_NEW_JOBS_PER_RUN = Math.max(1, parseInt(process.env.MAX_NEW_JOBS_PER_RUN || '60', 10));
+const MAX_PER_COMPANY = Math.max(1, parseInt(process.env.MAX_PER_COMPANY || '5', 10));
 const MAX_AGE_DAYS = Math.max(7, parseInt(process.env.MAX_AGE_DAYS || '45', 10));
-const FETCH_TIMEOUT_MS = 9000;
+const FETCH_TIMEOUT_MS = 18000;
 const CONCURRENCY = 6;
 
 const BROWSER_UA =
@@ -484,7 +484,7 @@ function isUsOrRemoteAllowed(locationStr, isRemote) {
   const lower = loc.toLowerCase();
 
   const nonUsCitiesOrCountries =
-    /\b(?:india|bengaluru|bangalore|hyderabad|pune|mumbai|chennai|delhi|gurgaon|noida|uk|united kingdom|london|manchester|canada|toronto|vancouver|montreal|waterloo|germany|berlin|munich|france|paris|ireland|dublin|poland|warsaw|krakow|spain|madrid|barcelona|netherlands|amsterdam|australia|sydney|melbourne|singapore|japan|tokyo|china|beijing|shanghai|brazil|sao paulo|mexico|israel|tel aviv|switzerland|zurich|sweden|stockholm|romania|bucharest|czech|prague|portugal|lisbon|taiwan|taipei|korea|seoul)\b/i;
+    /\b(?:india|bengaluru|bangalore|hyderabad|pune|mumbai|chennai|delhi|gurgaon|noida|uk|united kingdom|london|manchester|canada|toronto|vancouver|montreal|waterloo|germany|berlin|munich|france|paris|ireland|dublin|poland|warsaw|krakow|spain|madrid|barcelona|netherlands|amsterdam|australia|sydney|melbourne|singapore|japan|tokyo|china|beijing|shanghai|brazil|sao paulo|mexico|israel|tel aviv|switzerland|zurich|sweden|stockholm|romania|bucharest|czech|prague|portugal|lisbon|taiwan|taipei|korea|seoul|costa rica|colombia|argentina|chile|peru|uruguay|philippines|manila|vietnam|estonia|lithuania|latvia|ukraine|hungary|austria|belgium|italy|denmark|norway|finland|turkey|south africa|egypt|nigeria|pakistan|bangladesh|thailand|indonesia|malaysia|hong kong|new zealand|emea|apac|latam)\b/i;
 
   const explicitUs =
     /\b(?:united states|usa|u\.s\.|us\b|san francisco|new york|nyc|seattle|austin|boston|chicago|los angeles|mountain view|palo alto|menlo park|sunnyvale|santa clara|san jose|redmond|bellevue|denver|atlanta|miami|dallas|houston|washington,?\s*dc|arlington|raleigh|durham|san diego|portland|pittsburgh|philadelphia|phoenix|salt lake|cambridge,\s*ma|,\s*(?:al|ak|az|ar|ca|co|ct|de|fl|ga|hi|id|il|in|ia|ks|ky|la|me|md|ma|mi|mn|ms|mo|mt|ne|nv|nh|nj|nm|ny|nc|nd|oh|ok|or|pa|ri|sc|sd|tn|tx|ut|vt|va|wa|wv|wi|wy)\b)\b/i;

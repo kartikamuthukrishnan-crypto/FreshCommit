@@ -64,7 +64,7 @@ export const JobDirectoryView: React.FC<JobDirectoryViewProps> = ({
   });
   const [viewMode, setViewMode] = useState<ViewModeOption>('list');
   const [currentPage, setCurrentPage] = useState(1);
-  const jobsPerPage = 15;
+  const jobsPerPage = 25;
 
   const updateFilters = (patch: Partial<JobFilterState>) => {
     setFilterState((prev) => ({ ...prev, ...patch }));
